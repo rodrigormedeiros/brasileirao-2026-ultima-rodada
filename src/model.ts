@@ -40,7 +40,7 @@ export function lineupMetrics(current:Lineup|undefined,history:HistoryRound[]){
  const previous=valid.find(h=>h.round===37);const pending=!(current?.official||current?.simulated)||current.players.length!==11||new Set(current.players.map(p=>p.id)).size!==11;
  const sufficient=new Set(valid.map(h=>h.round)).size===5;const last=pending||!previous?null:current!.players.filter(p=>previous.players.some(q=>q.id===p.id)).length;
  const core=pending||!sufficient?null:current!.players.filter(p=>(counts.get(p.id)||0)>=3).length;
- return {last,core,counts,previous:previous?.players||[],profile:pending?'PENDENTE':core===null?'DADOS INSUFICIENTES':core===11?'FORÇA MÁXIMA':core>=8?'TITULAR':core>=4?'MISTO':'RESERVA'};
+ return {last,core,counts,previous:previous?.players||[],profile:pending?'PENDENTE':core===null?'DADOS INSUFICIENTES':core===11?'FORÇA MÁXIMA':core>=7?'TITULAR':core>=4?'MISTO':'RESERVA'};
 }
 export type Log={id:string;time:string;text:string;kind:'real'|'sim'};
 export function scoreEvents(old:Match[],next:Match[],kind:'real'|'sim',time=new Date().toISOString()):Log[]{return next.flatMap(m=>{if(kind==='real'&&!['in','post','interrupted'].includes(m.state))return [];const p=old.find(x=>x.id===m.id);if(!p||p.hg===null||p.ag===null||m.hg===null||m.ag===null||(p.hg===m.hg&&p.ag===m.ag))return [];const correction=m.hg<p.hg||m.ag<p.ag;return [{id:`${time}-${m.id}-${m.hg}-${m.ag}-${kind}`,time,kind,text:`${correction?'Gol anulado / correção':'Gol / alteração de placar'}: ${m.home} ${p.hg} × ${p.ag} ${m.away} → ${m.hg} × ${m.ag}`} ]})}

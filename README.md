@@ -80,7 +80,7 @@ Na base da 37ª rodada, Flamengo, Palmeiras, Cruzeiro e Fluminense têm posiçõ
 
 O histórico real das rodadas 33–37 foi obtido pela ESPN, identificado pelos confrontos da CBF e salvo em `data/lineup-history.json`. Os vinte clubes têm cinco rodadas completas, cada uma com onze titulares identificados pelo ID do atleta e `starter === true`. Reservas que entraram durante o jogo são excluídos.
 
-O primeiro indicador mede quantos titulares atuais também iniciaram a 37ª rodada. O segundo mede quantos iniciaram pelo menos três das cinco rodadas históricas. Perfis: 11 força máxima; 8–10 titular; 4–7 misto; 0–3 reserva. É frequência estatística, não avaliação da qualidade.
+O primeiro indicador mede quantos titulares atuais também iniciaram a 37ª rodada. O segundo mede quantos iniciaram pelo menos três das cinco rodadas históricas. Perfis: 11 força máxima; 7–10 titular; 4–6 misto; 0–3 reserva. É frequência estatística, não avaliação da qualidade.
 
 Consultas automáticas das escalações atuais começam às 20h30 de Brasília. Há consulta a cada dois minutos até o início de cada partida, inclusive depois dos onze confirmados, para captar mudanças tardias. Os dados obtidos são conservados e o botão de detalhes permite consultar novamente.
 
@@ -101,7 +101,7 @@ npm test
 npm run build
 ```
 
-65 testes automatizados cobrem classificação, cenários coletivos, Grêmio/Mirassol, redistribuição de vagas, desempates, não acumulação de pontos, gol/anulação, não duplicação de eventos, separação real/simulado, escalações pendentes, IDs, titulares, limiar de três jogos, cache, falha temporária e HTTP 429.
+66 testes automatizados cobrem classificação, cenários coletivos, Grêmio/Mirassol, redistribuição de vagas, desempates, não acumulação de pontos, gol/anulação, não duplicação de eventos, separação real/simulado, escalações pendentes, IDs, titulares, limiar de três jogos, cache, falha temporária e HTTP 429.
 
 A interface foi verificada em Full HD: dez partidas e vinte clubes simultâneos, simulação individual, atualização real durante simulação, restauração, mudança de posição e situação, destaque de células, detalhes de escalação e temas claro/escuro. Várias simulações abertas  podem exigir rolagem. O cadastro foi validado nos três arquivos da central e em seus dois registros de aplicativos.
 
