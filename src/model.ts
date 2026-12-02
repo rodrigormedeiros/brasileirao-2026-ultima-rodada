@@ -77,7 +77,7 @@ export function analyzeCertainty(base:Team[],matches:Match[],rules:Rules,h2h:H2H
  // Enumerate their bounded positions and the target position. Other clubs are
  // interchangeable for qualification allocation; impossible orders are included
  // conservatively, never removed to manufacture certainty.
- const special=[...new Set([...rules.continental,rules.cupChampion,rules.cupRunner])].filter(id=>answer.has(id));
+ const special=[...new Set([...rules.continental,rules.cupChampion,rules.cupRunner,...rules.ineligible])].filter(id=>answer.has(id));
  const ids=base.map(t=>t.id);
  for(const target of ids){const info=answer.get(target)!;let attempts=0,overflow=false;
  for(let pos=info.minPosition;pos<=info.maxPosition;pos++){
