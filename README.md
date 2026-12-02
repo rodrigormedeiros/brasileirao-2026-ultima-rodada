@@ -1,12 +1,20 @@
-# Brasileirão 2026 — última rodada
+# Brasileirão 2026
 
 Aplicação local em React, TypeScript, Vite e Node.js, em português. Os dez confrontos e a classificação dos vinte clubes foram conferidos em 02/12/2026. Não usa IA, tokens, servidor contratado ou chave de API.
 
-## Instalar em outro computador
+## Abrir sem instalar nada
+
+**[Acessar o aplicativo online](https://rodrigormedeiros.github.io/brasileirao-2026-ultima-rodada/)**
+
+Hospedado gratuitamente no GitHub Pages. Basta abrir o link no navegador, inclusive no celular. Não é necessário instalar Node.js nem manter o computador do autor ligado. Cada visitante tem suas próprias simulações e preferências. O site consulta ESPN e 365Scores diretamente pelo navegador; a versão local consulta ESPN e ge.
+
+Para publicar alterações: `npm run build:pages`, manter `docs/.nojekyll`, adicionar a pasta `docs` ao commit e enviar à branch `main`. O GitHub Pages publica o diretório `/docs`.
+
+## Instalar em outro computador (opcional)
 
 Instale o [Node.js 24 LTS](https://nodejs.org/), [baixe o projeto como ZIP](https://github.com/rodrigormedeiros/brasileirao-2026-ultima-rodada/archive/refs/heads/main.zip) e extraia a pasta. Dê dois cliques em `iniciar.bat`: na primeira execução ele instala as dependências com npm e inicia o aplicativo. Acesse **http://127.0.0.1:8786**. Mantenha a janela aberta. Não é necessária uma conta da ESPN ou uma chave de API.
 
-O endereço `127.0.0.1` é do computador de quem executa o programa. Este repositório não hospeda um serviço público. A integração automática com a Central de Aplicativos é opcional e específica do ambiente original.
+O endereço `127.0.0.1` é do computador de quem executa o programa. A versão pública fica no GitHub Pages; a instalação local abaixo é opcional. A integração automática com a Central de Aplicativos é opcional e específica do ambiente original.
 
 ## Abrir no Windows
 
@@ -40,11 +48,13 @@ Os comandos equivalentes sem npm, com dependências instaladas, são `node serve
 - Clique no nome de um clube para consultar seus onze titulares e os indicadores. Sem escalação oficial aparece **PENDENTE**. Não se presume motivo de ausência.
 - O checkbox **Entrada manual**, ao lado de **Jogos da rodada**, habilita resultados reais informados por você como contingência. A exportação de backup fica no rodapé. A distribuição de vagas é automática, sem controles para simular campeões.
 - Palmeiras campeão da Libertadores e Boca Juniors campeão da Sul-Americana são fatos fixos. A ordem dos finalistas Palmeiras e Grêmio na Copa do Brasil produz a mesma distribuição neste contexto, considerando o título continental do Palmeiras; por isso não há seletor dessa final na interface.
-- O painel de acontecimentos distingue **REAL** e **SIM** e guarda até 300 registros.
+- O painel de acontecimentos guarda até 300 registros **reais**, exclusivamente de partidas iniciadas. Simulações, entrada manual e correções em pré-jogo não são registradas. O histórico anterior de testes foi limpo.
 
 ## Atualização e destaques
 
-ESPN e ge são consultados em paralelo. Cada resposta válida chega à interface imediatamente, sem esperar pela outra fonte, por um fluxo HTTP local. O primeiro placar atualizado é adotado; a fonte de cada alteração aparece na partida. Uma fonte atrasada não reduz automaticamente o placar. Correção pela fonte que informou o placar é aceita; redução divergente de outra fonte aguarda confirmação e recebe aviso na partida. Sem um timestamp oficial comum, não é possível garantir qual divergência representa um gol anulado, por isso o aviso é preservado até reconciliação.
+ESPN e ge (local) ou ESPN e 365Scores (GitHub Pages) são consultados em paralelo. Cada resposta válida chega à interface imediatamente, sem esperar pela outra fonte, por um fluxo HTTP local. O primeiro placar atualizado é adotado; a fonte de cada alteração aparece na partida. Uma fonte atrasada não reduz automaticamente o placar. Correção pela fonte que informou o placar é aceita; redução divergente de outra fonte aguarda confirmação e recebe aviso na partida. Sem um timestamp oficial comum, não é possível garantir qual divergência representa um gol anulado, por isso o aviso é preservado até reconciliação.
+
+O cabeçalho mostra uma contagem regressiva até 02/12/2026 às 21h30 de Brasília. Na simulação, o placar real permanece em cima e os campos menores do placar simulado ficam alinhados logo abaixo.
 
 Padrão: 30 segundos. As opções 5, 10 e 15 segundos estão disponíveis, mas as duas fontes têm **mínimo efetivo de 30 segundos** por cautela, pois os endpoints não têm cota contratual pública identificada. A interface explica isso; não promete latência de 5 segundos. Há atualização manual e pausa.
 
@@ -89,7 +99,7 @@ npm test
 npm run build
 ```
 
-44 testes automatizados cobrem classificação, cenários coletivos, Grêmio/Mirassol, redistribuição de vagas, desempates, não acumulação de pontos, gol/anulação, não duplicação de eventos, separação real/simulado, escalações pendentes, IDs, titulares, limiar de três jogos, cache, falha temporária e HTTP 429.
+49 testes automatizados cobrem classificação, cenários coletivos, Grêmio/Mirassol, redistribuição de vagas, desempates, não acumulação de pontos, gol/anulação, não duplicação de eventos, separação real/simulado, escalações pendentes, IDs, titulares, limiar de três jogos, cache, falha temporária e HTTP 429.
 
 A interface foi verificada em Full HD: dez partidas e vinte clubes simultâneos, simulação individual, atualização real durante simulação, restauração, mudança de posição e situação, destaque de células, detalhes de escalação e temas claro/escuro. Várias simulações abertas  podem exigir rolagem. O cadastro foi validado nos três arquivos da central e em seus dois registros de aplicativos.
 

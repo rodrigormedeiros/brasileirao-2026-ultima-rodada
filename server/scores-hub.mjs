@@ -44,7 +44,7 @@ export function createScoresHub({providers,initial,expected,persist=async()=>{}}
   let persistence=Promise.resolve();
   const listeners=new Set(),observations={};
   const statuses=Object.fromEntries(providers.map(p=>[p.id,{id:p.id,name:p.id==='espn'?'ESPN':p.name,status:'pending',updatedAt:null}]));
-  const snapshot=()=>({matches:current,updatedAt,source:'ESPN + ge',sources:Object.values(statuses)});
+  const snapshot=()=>({matches:current,updatedAt,source:providers.map(p=>p.label||p.name).join(' + '),sources:Object.values(statuses)});
   function emit(){const data=snapshot();for(const listener of listeners){try{listener(data)}catch{}}}
   function valid(matches){
     if(matches.length!==expected.length||new Set(matches.map(m=>m.id)).size!==expected.length)throw Error('Quantidade de partidas inválida');

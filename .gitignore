@@ -12,3 +12,5 @@ __pycache__/
 *.bak
 .env.*
 !.env.example
+
+# GitHub Pages has its own generated output; committed only for publication.

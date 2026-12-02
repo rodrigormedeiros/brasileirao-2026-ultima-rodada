@@ -7,7 +7,8 @@
     "dev": "node server/index.mjs",
     "start": "node server/index.mjs --production",
     "build": "tsc --noEmit && vite build",
-    "test": "tsx --test tests/*.test.ts"
+    "test": "tsx --test tests/*.test.ts",
+    "build:pages": "tsc --noEmit && vite build --mode pages --base=/brasileirao-2026-ultima-rodada/ --outDir=docs"
   },
   "dependencies": {
     "express": "^5.1.0",

@@ -49,3 +49,17 @@ O endpoint não fornece minuto detalhado, escalações ou cartões. Campos ausen
 Acesso testado sem chave ou custo. Não foi identificada cota pública contratual nem SLA. Cache preventivo de 30 s: até 120 chamadas/hora ao ge, além das até 120 chamadas/hora à ESPN. A frequência de 5–15 s continua limitada ao mínimo efetivo de 30 s para ambas as fontes. Não houve medição de latência durante partida ao vivo.
 
 O backend entrega cada resposta por `/api/scores/stream`, em NDJSON, assim que ela chega. Fontes em falha não interrompem a outra; o cabeçalho informa disponibilidade individual no tooltip. Divergências ficam identificadas no jogo. Uma redução conflitante de outra fonte aguarda confirmação posterior ao placar aceito; a própria fonte que informou o placar pode corrigi-lo. Esse procedimento reduz regressões por atraso, mas não substitui um timestamp oficial compartilhado, que os endpoints não oferecem.
+
+## GitHub Pages — ESPN + 365Scores, sem backend
+
+A versão pública usa duas fontes que responderam HTTP 200 com `Access-Control-Allow-Origin: *`: ESPN e 365Scores. O ge não envia esse cabeçalho para o domínio GitHub Pages, portanto continua disponível no backend local e é substituído por 365Scores na versão pública. Não há proxy público de terceiros, chave privada ou dependência de computador pessoal ligado.
+
+Endpoint 365Scores validado para os dez confrontos:
+
+https://webws.365scores.com/web/games/?appTypeId=5&langId=10&timezoneName=America%2FSao_Paulo&userCountryId=21&competitions=113&startDate=02%2F12%2F2026&endDate=02%2F12%2F2026&showOdds=false&withTop=false
+
+Identificação da competição conferida no site oficial: https://www.365scores.com/pt-br/football/league/brasileirao-serie-a-113
+
+O normalizador confere competição 113, rodada 38, horário ISO e IDs dos confrontos. Placar `-1` de jogo programado significa pendente, nunca gol negativo. StatusGroup 2 corresponde ao pré-jogo; 4 ao encerramento (validado em resultados da rodada anterior). Há snapshot real reduzido em `data/365-scoreboard-snapshot.json` e testes de mapeamento, início e encerramento.
+
+A consulta é feita a cada 30 segundos por navegador ativo, com timeout e cache próprios. Não foi identificada cota contratual nem garantia de disponibilidade para o endpoint público. O cabeçalho HTTP de cache observado foi `public, max-age=12`. Mais visitantes representam mais consultas aos provedores. A base da 37ª rodada e o histórico 33–37 são distribuídos como dados estáticos junto com o site. As escalações oficiais são consultadas via ESPN; escalações prováveis do 365Scores não são utilizadas como oficiais.
