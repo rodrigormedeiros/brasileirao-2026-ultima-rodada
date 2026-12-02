@@ -117,4 +117,4 @@ Para alterar um resultado, use Simular. Os placares reais permanecem separados e
 
 Não foi possível validar latência durante partidas em andamento, pois os dez jogos estavam não iniciados na execução dos testes. A indisponibilidade foi exercitada com respostas simuladas exclusivamente nos testes, nunca apresentada como dado esportivo real.
 
-A prévia do Corinthians está marcada como SIMULADA e não oficial, conforme imagem enviada para teste. Cartões são consultados no resumo da ESPN após o início, a cada 60 segundos, com duas consultas simultâneas; dependem da disponibilidade da fonte e podem chegar depois dos gols. Dados ausentes não são tratados como zero.
+A prévia de teste do Corinthians está desativada. Com o app aberto, as escalações são consultadas automaticamente a cada dois minutos desde 20h30 (uma hora antes), inclusive após a primeira confirmação, até o início de cada jogo. Cartões são consultados no resumo da ESPN após o início, a cada 60 segundos, com duas consultas simultâneas; dependem da disponibilidade da fonte e podem chegar depois dos gols. Dados ausentes não são tratados como zero.

@@ -37,8 +37,8 @@ function App(){
  async function details(id:string){setSelected(id);setLoadingDetails(true);setDetailError('');const m=matches.find(m=>m.home===id||m.away===id);if(!m)return;try{const d=await api('/api/lineups/'+m.id);setLineups(old=>({...old,...d.lineups}));const h=await api('/api/history/'+id);setHistories(old=>({...old,[id]:h.history}));if(h.note)setDetailError(h.note)}catch(e){setDetailError((e as Error).message)}finally{setLoadingDetails(false)}}
  // Stop automatic lineup requests after each real match starts; simulation never changes this policy.
  useEffect(()=>{if(!matches.length)return;let cancelled=false,loading=false,timer:number|undefined;
- async function load(){if(cancelled||loading)return;loading=true;try{for(const item of liveRef.current){if(cancelled)return;const m=liveRef.current.find(x=>x.id===item.id)||item;if(m.state!=='pre')continue;if(lineupRef.current[m.home]?.official&&lineupRef.current[m.away]?.official)continue;try{const d=await api('/api/lineups/'+m.id);if(!cancelled)setLineups(old=>({...old,...d.lineups}))}catch{}}}finally{loading=false}}
- const start=window.setTimeout(()=>{load();timer=window.setInterval(load,120000)},Math.max(0,Date.parse('2026-12-02T20:45:00-03:00')-Date.now()));
+ async function load(){if(cancelled||loading)return;loading=true;try{for(const item of liveRef.current){if(cancelled)return;const m=liveRef.current.find(x=>x.id===item.id)||item;if(m.state!=='pre')continue;try{const d=await api('/api/lineups/'+m.id);if(!cancelled)setLineups(old=>({...old,...d.lineups}))}catch{}}}finally{loading=false}}
+ const start=window.setTimeout(()=>{load();timer=window.setInterval(load,120000)},Math.max(0,Date.parse('2026-12-02T20:30:00-03:00')-Date.now()));
  return()=>{cancelled=true;window.clearTimeout(start);if(timer)window.clearInterval(timer)}},[matches.length]);
  const cardFinalized=useRef<Record<string,boolean>>({});const cardsLoading=useRef(false),cardChecks=useRef<Record<string,number>>({});
  useEffect(()=>{let cancelled=false;
