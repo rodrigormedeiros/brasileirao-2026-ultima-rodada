@@ -46,7 +46,7 @@ Os comandos equivalentes sem npm, com dependências instaladas, são `node serve
 - **Restaurar** remove uma alteração individual; **Restaurar todos os placares reais** encerra a simulação e mostra os resultados reais mais recentes.
 - Os resultados reais continuam atualizando durante as simulações. Nunca sobrescrevem um placar simulado.
 - Clique no nome de um clube para consultar seus onze titulares e os indicadores. Sem escalação oficial aparece **PENDENTE**. Não se presume motivo de ausência.
-- O checkbox **Entrada manual**, ao lado de **Jogos da rodada**, habilita resultados reais informados por você como contingência. A exportação de backup fica no rodapé. A distribuição de vagas é automática, sem controles para simular campeões.
+- A edição de placares está disponível em **Simular**, em cada partida. Não há entrada manual separada nem painel de configurações. A exportação de backup fica no rodapé.
 - Palmeiras campeão da Libertadores e Boca Juniors campeão da Sul-Americana são fatos fixos. A ordem dos finalistas Palmeiras e Grêmio na Copa do Brasil produz a mesma distribuição neste contexto, considerando o título continental do Palmeiras; por isso não há seletor dessa final na interface.
 - O painel de acontecimentos guarda até 300 registros **reais**, exclusivamente de partidas iniciadas. Simulações, entrada manual e correções em pré-jogo não são registradas. O histórico anterior de testes foi limpo.
 
@@ -111,6 +111,6 @@ Cartões e motivos de ausência dependem da cobertura da fonte. Quando cartões 
 
 O ge foi validado para placares e status básico em uma chamada com os dez jogos. Esse endpoint não informa minutos detalhados, cartões ou escalações; esses dados continuam vindo da ESPN. Se somente o ge funcionar, eles podem ficar indisponíveis ou conservar a última informação conhecida.
 
-O modo manual permite informar placares reais como contingência; os indicadores de minuto e status continuam sendo os da fonte. Resultados inseridos manualmente contam para a tabela mesmo antes do início e são identificados pelo aviso de entrada manual.
+Para alterar um resultado, use Simular. Os placares reais permanecem separados e continuam atualizando.
 
 Não foi possível validar latência durante partidas em andamento, pois os dez jogos estavam não iniciados na execução dos testes. A indisponibilidade foi exercitada com respostas simuladas exclusivamente nos testes, nunca apresentada como dado esportivo real.
