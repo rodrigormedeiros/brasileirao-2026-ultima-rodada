@@ -101,7 +101,7 @@ npm test
 npm run build
 ```
 
-63 testes automatizados cobrem classificação, cenários coletivos, Grêmio/Mirassol, redistribuição de vagas, desempates, não acumulação de pontos, gol/anulação, não duplicação de eventos, separação real/simulado, escalações pendentes, IDs, titulares, limiar de três jogos, cache, falha temporária e HTTP 429.
+65 testes automatizados cobrem classificação, cenários coletivos, Grêmio/Mirassol, redistribuição de vagas, desempates, não acumulação de pontos, gol/anulação, não duplicação de eventos, separação real/simulado, escalações pendentes, IDs, titulares, limiar de três jogos, cache, falha temporária e HTTP 429.
 
 A interface foi verificada em Full HD: dez partidas e vinte clubes simultâneos, simulação individual, atualização real durante simulação, restauração, mudança de posição e situação, destaque de células, detalhes de escalação e temas claro/escuro. Várias simulações abertas  podem exigir rolagem. O cadastro foi validado nos três arquivos da central e em seus dois registros de aplicativos.
 
@@ -120,3 +120,5 @@ Não foi possível validar latência durante partidas em andamento, pois os dez 
 A prévia de teste do Corinthians está desativada. Com o app aberto, as escalações são consultadas automaticamente a cada dois minutos desde 20h30 (uma hora antes), inclusive após a primeira confirmação, até o início de cada jogo. Cartões são consultados no resumo da ESPN após o início, a cada 60 segundos, com duas consultas simultâneas; dependem da disponibilidade da fonte e podem chegar depois dos gols. Dados ausentes não são tratados como zero.
 
 Ensaio isolado da rodada validado: início em 0×0, gol, correção pelo VAR, cartões, falha, recuperação e encerramento. Respostas de placar com horário anterior à consulta de cartões não sobrescrevem esses cartões. Nenhum resultado fictício do ensaio é gravado no app ou no histórico real.
+
+Os titulares são exibidos por posição informada pela ESPN: goleiro, lateral direito, zagueiros da direita para a esquerda, lateral esquerdo, volantes, meias e atacantes. Formações diferentes mantêm suas posições reais; posições ausentes ficam ao final, sem atribuição presumida.
