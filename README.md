@@ -42,7 +42,7 @@ Os comandos equivalentes sem npm, com dependências instaladas, são `node serve
 
 ## Uso
 
-- **Simular** abre o placar editável de uma partida. A simulação é iniciada no placar real mais recente. Os botões +/− e os campos numéricos alteram a classificação imediatamente, sem permitir placar abaixo do real atual. O botão − fica desabilitado no limite do placar real; a mesma proteção vale para digitação e para novos gols reais recebidos durante a simulação. Várias partidas podem ser simuladas juntas, inclusive antes do início.
+- **Simular** abre o placar editável de uma partida. A simulação é iniciada no placar real mais recente. Somente os botões +/− alteram a classificação; os valores não aceitam digitação e não podem ficar abaixo do placar real atual. O botão − fica desabilitado no limite do placar real; a proteção também vale para novos gols reais recebidos durante a simulação. Várias partidas podem ser simuladas juntas, inclusive antes do início.
 - **Restaurar** remove uma alteração individual; **Restaurar todos os placares reais** encerra a simulação e mostra os resultados reais mais recentes.
 - Os resultados reais continuam atualizando durante as simulações. Nunca sobrescrevem um placar simulado.
 - Clique no nome de um clube para consultar seus onze titulares e os indicadores. Sem escalação oficial aparece **PENDENTE**. Não se presume motivo de ausência.
