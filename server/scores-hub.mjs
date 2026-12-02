@@ -3,7 +3,7 @@ const rank={pre:0,in:1,interrupted:1,post:2};
 const sameScore=(a,b)=>a?.hg===b?.hg&&a?.ag===b?.ag;
 
 // Preserve ESPN-only fields when ge wins the score race.
-function metadata(current,incoming){
+function metadata(current,incoming,observedAt){
   const next={...current};
   const progressing=(rank[incoming.state]??0)>=(rank[current.state]??0);
   if(progressing){
@@ -15,7 +15,7 @@ function metadata(current,incoming){
     }
   }
   for(const key of ['redHome','redAway','yellowHome','yellowAway']){
-    if(Number.isInteger(incoming[key])&&incoming[key]>=0)next[key]=incoming[key];
+    if((!current.cardsUpdatedAt||observedAt>=current.cardsUpdatedAt)&&Number.isInteger(incoming[key])&&incoming[key]>=0)next[key]=incoming[key];
   }
   return next;
 }
@@ -24,7 +24,7 @@ export function mergeScores(current,incoming,source,observedAt,observations){
   return current.map(previous=>{
     const candidate=incoming.find(m=>m.id===previous.id);
     if(!candidate)return previous;
-    let next=metadata(previous,candidate);
+    let next=metadata(previous,candidate,observedAt);
     const hasScore=candidate.hg!==null&&candidate.ag!==null;
     if(!hasScore)return next;
     if(candidate.state==='pre'&&previous.state!=='pre')return {...next,conflict:{source,hg:candidate.hg,ag:candidate.ag,reason:'Fonte ainda em pré-jogo'}};

@@ -82,7 +82,7 @@ O histórico real das rodadas 33–37 foi obtido pela ESPN, identificado pelos c
 
 O primeiro indicador mede quantos titulares atuais também iniciaram a 37ª rodada. O segundo mede quantos iniciaram pelo menos três das cinco rodadas históricas. Perfis: 11 força máxima; 8–10 titular; 4–7 misto; 0–3 reserva. É frequência estatística, não avaliação da qualidade.
 
-Consultas automáticas das escalações atuais começam às 20h45 de Brasília. Enquanto a partida não tiver começado e faltarem confirmações, há consulta a cada dois minutos. Depois de obter os onze oficiais dos dois clubes ou assim que a partida começar, a consulta periódica daquela partida cessa. Os dados obtidos são conservados. O botão de detalhes permite consultar novamente. Mudanças tardias posteriores à confirmação exigem essa consulta manual.
+Consultas automáticas das escalações atuais começam às 20h30 de Brasília. Há consulta a cada dois minutos até o início de cada partida, inclusive depois dos onze confirmados, para captar mudanças tardias. Os dados obtidos são conservados e o botão de detalhes permite consultar novamente.
 
 Para refazer o histórico: `node server/sync-history.mjs`. Esse processo pode levar alguns minutos, pois respeita a fila de requisições. Ele cruza IDs de eventos ESPN com mandante/visitante da tabela oficial, sem inferir rodadas pela ordem cronológica.
 
@@ -101,7 +101,7 @@ npm test
 npm run build
 ```
 
-58 testes automatizados cobrem classificação, cenários coletivos, Grêmio/Mirassol, redistribuição de vagas, desempates, não acumulação de pontos, gol/anulação, não duplicação de eventos, separação real/simulado, escalações pendentes, IDs, titulares, limiar de três jogos, cache, falha temporária e HTTP 429.
+63 testes automatizados cobrem classificação, cenários coletivos, Grêmio/Mirassol, redistribuição de vagas, desempates, não acumulação de pontos, gol/anulação, não duplicação de eventos, separação real/simulado, escalações pendentes, IDs, titulares, limiar de três jogos, cache, falha temporária e HTTP 429.
 
 A interface foi verificada em Full HD: dez partidas e vinte clubes simultâneos, simulação individual, atualização real durante simulação, restauração, mudança de posição e situação, destaque de células, detalhes de escalação e temas claro/escuro. Várias simulações abertas  podem exigir rolagem. O cadastro foi validado nos três arquivos da central e em seus dois registros de aplicativos.
 
@@ -118,3 +118,5 @@ Para alterar um resultado, use Simular. Os placares reais permanecem separados e
 Não foi possível validar latência durante partidas em andamento, pois os dez jogos estavam não iniciados na execução dos testes. A indisponibilidade foi exercitada com respostas simuladas exclusivamente nos testes, nunca apresentada como dado esportivo real.
 
 A prévia de teste do Corinthians está desativada. Com o app aberto, as escalações são consultadas automaticamente a cada dois minutos desde 20h30 (uma hora antes), inclusive após a primeira confirmação, até o início de cada jogo. Cartões são consultados no resumo da ESPN após o início, a cada 60 segundos, com duas consultas simultâneas; dependem da disponibilidade da fonte e podem chegar depois dos gols. Dados ausentes não são tratados como zero.
+
+Ensaio isolado da rodada validado: início em 0×0, gol, correção pelo VAR, cartões, falha, recuperação e encerramento. Respostas de placar com horário anterior à consulta de cartões não sobrescrevem esses cartões. Nenhum resultado fictício do ensaio é gravado no app ou no histórico real.
