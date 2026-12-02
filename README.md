@@ -44,7 +44,9 @@ Os comandos equivalentes sem npm, com dependências instaladas, são `node serve
 
 ## Atualização e destaques
 
-Padrão: 30 segundos. As opções 5, 10 e 15 segundos estão disponíveis, mas a ESPN tem **mínimo efetivo de 30 segundos** por cautela, pois não publica uma cota para os endpoints usados. A interface explica isso; não promete latência de 5 segundos. Há atualização manual e pausa.
+ESPN e ge são consultados em paralelo. Cada resposta válida chega à interface imediatamente, sem esperar pela outra fonte, por um fluxo HTTP local. O primeiro placar atualizado é adotado; a fonte de cada alteração aparece na partida. Uma fonte atrasada não reduz automaticamente o placar. Correção pela fonte que informou o placar é aceita; redução divergente de outra fonte aguarda confirmação e recebe aviso na partida. Sem um timestamp oficial comum, não é possível garantir qual divergência representa um gol anulado, por isso o aviso é preservado até reconciliação.
+
+Padrão: 30 segundos. As opções 5, 10 e 15 segundos estão disponíveis, mas as duas fontes têm **mínimo efetivo de 30 segundos** por cautela, pois os endpoints não têm cota contratual pública identificada. A interface explica isso; não promete latência de 5 segundos. Há atualização manual e pausa.
 
 Toda atualização bem-sucedida destaca o cabeçalho por aproximadamente cinco segundos, mesmo sem mudanças. Gols, correções de placar, pontos, vitórias, saldo, gols pró, posição e situação destacam somente os elementos alterados. Linhas mudam de posição com transição. Os efeitos ficam sempre ativos, conforme a preferência posterior do usuário. `prefers-reduced-motion` troca animações por destaque estático. Não há alerta sonoro.
 
@@ -68,7 +70,7 @@ O histórico real das rodadas 33–37 foi obtido pela ESPN, identificado pelos c
 
 O primeiro indicador mede quantos titulares atuais também iniciaram a 37ª rodada. O segundo mede quantos iniciaram pelo menos três das cinco rodadas históricas. Perfis: 11 força máxima; 8–10 titular; 4–7 misto; 0–3 reserva. É frequência estatística, não avaliação da qualidade.
 
-Consultas automáticas das escalações atuais começam às 20h45 de Brasília. Enquanto faltarem confirmações, há consulta a cada dois minutos; depois de obter os onze oficiais dos dois clubes, a consulta periódica daquela partida cessa. O botão de detalhes permite consultar novamente. Mudanças tardias posteriores à confirmação exigem essa consulta manual.
+Consultas automáticas das escalações atuais começam às 20h45 de Brasília. Enquanto a partida não tiver começado e faltarem confirmações, há consulta a cada dois minutos. Depois de obter os onze oficiais dos dois clubes ou assim que a partida começar, a consulta periódica daquela partida cessa. Os dados obtidos são conservados. O botão de detalhes permite consultar novamente. Mudanças tardias posteriores à confirmação exigem essa consulta manual.
 
 Para refazer o histórico: `node server/sync-history.mjs`. Esse processo pode levar alguns minutos, pois respeita a fila de requisições. Ele cruza IDs de eventos ESPN com mandante/visitante da tabela oficial, sem inferir rodadas pela ordem cronológica.
 
@@ -78,7 +80,7 @@ Base, preferências, últimos resultados, simulações, histórico e configuraç
 
 O backend escuta somente `127.0.0.1`. Nenhuma chave privada é enviada ao navegador. `.env.example` documenta a porta; o arquivo não é carregado automaticamente. Para outra porta no PowerShell, defina `$env:PORT=8787` antes de iniciar. Se alterar a porta, atualize também o cadastro da central.
 
-Para trocar a fonte, implemente o contrato do objeto `espnProvider` em `server/provider.mjs`: `name`, `minimumInterval`, `scores()`, `summary()` e `schedule()`, mantendo o formato normalizado ou adaptando o normalizador no backend. A interface e o motor de classificação não precisam conhecer os endpoints externos. Ajuste os caches e a frequência mínima ao contrato da nova fonte. Chaves devem ficar apenas no ambiente do backend.
+Para trocar a fonte, implemente o contrato do objeto `espnProvider` em `server/provider.mjs`: `name`, `minimumInterval`, `scores()`, `summary()` e `schedule()`, mantendo o formato normalizado ou adaptando o normalizador no backend. O adaptador do ge fica em `server/ge-provider.mjs`. A seleção concorrente e a reconciliação ficam em `server/scores-hub.mjs`; novos provedores de placar podem seguir o contrato `id`, `name`, `scores()` e `updatedAt`. A interface e o motor de classificação não precisam conhecer os endpoints externos. Ajuste os caches e a frequência mínima ao contrato da nova fonte. Chaves devem ficar apenas no ambiente do backend.
 
 ## Testes e validação
 
@@ -87,15 +89,17 @@ npm test
 npm run build
 ```
 
-34 testes automatizados cobrem classificação, cenários coletivos, Grêmio/Mirassol, redistribuição de vagas, desempates, não acumulação de pontos, gol/anulação, não duplicação de eventos, separação real/simulado, escalações pendentes, IDs, titulares, limiar de três jogos, cache, falha temporária e HTTP 429.
+44 testes automatizados cobrem classificação, cenários coletivos, Grêmio/Mirassol, redistribuição de vagas, desempates, não acumulação de pontos, gol/anulação, não duplicação de eventos, separação real/simulado, escalações pendentes, IDs, titulares, limiar de três jogos, cache, falha temporária e HTTP 429.
 
 A interface foi verificada em Full HD: dez partidas e vinte clubes simultâneos, simulação individual, atualização real durante simulação, restauração, mudança de posição e situação, destaque de células, detalhes de escalação e temas claro/escuro. Várias simulações abertas  podem exigir rolagem. O cadastro foi validado nos três arquivos da central e em seus dois registros de aplicativos.
 
 ## Limitações conhecidas
 
-O endpoint ESPN é público, mas não é uma API contratada nem tem SLA/cota pública garantida. Pode atrasar, bloquear ou alterar o formato; veja `FONTES.md`. Acesso bem-sucedido não equivale a licença de redistribuição. O aplicativo foi preparado para uso pessoal local.
+Os endpoints ESPN e ge são públicos, mas não são APIs contratadas nem têm SLA/cota pública garantida. Pode atrasar, bloquear ou alterar o formato; veja `FONTES.md`. Acesso bem-sucedido não equivale a licença de redistribuição. O aplicativo foi preparado para uso pessoal local.
 
 Cartões e motivos de ausência dependem da cobertura da fonte. Quando cartões da rodada faltam, o motor não presume zero para resolver empate; marca a ordenação como provisória. Em simulações de gols são preservados os cartões acumulados da base e os cartões reais conhecidos da rodada, sem acrescentar cartões hipotéticos; desempates que dependem deles ficam provisórios. A simulação pré-jogo usa a hipótese explícita de nenhum cartão adicional. Grêmio 1 × 0 Mirassol, sem novos cartões, coloca Mirassol à frente: ambos com 10 vermelhos, Mirassol com 95 amarelos e Grêmio com 96. A interface informa quando os cartões estão sendo usados no desempate e mostra os totais no tooltip do clube. Lesão, suspensão ou opção técnica não são deduzidas de uma ausência. Não há feed automático de motivos confirmados nesta versão.
+
+O ge foi validado para placares e status básico em uma chamada com os dez jogos. Esse endpoint não informa minutos detalhados, cartões ou escalações; esses dados continuam vindo da ESPN. Se somente o ge funcionar, eles podem ficar indisponíveis ou conservar a última informação conhecida.
 
 O modo manual permite informar placares reais como contingência; os indicadores de minuto e status continuam sendo os da fonte. Resultados inseridos manualmente contam para a tabela mesmo antes do início e são identificados pelo aviso de entrada manual.
 

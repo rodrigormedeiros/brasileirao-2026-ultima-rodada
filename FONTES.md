@@ -1,6 +1,6 @@
 # Fontes e validação — 02/12/2026
 
-## ESPN — integração utilizada
+## ESPN — integração de placares e detalhes
 
 Testes programáticos reais retornaram HTTP 200, JSON válido, temporada 2026 e dez partidas esperadas. Não é necessário cadastro ou chave.
 
@@ -11,7 +11,7 @@ Testes programáticos reais retornaram HTTP 200, JSON válido, temporada 2026 e 
 
 O repositório contém um snapshot reduzido e real do pré-jogo em `data/scoreboard-snapshot.json`, necessário ao funcionamento inicial e aos testes. Respostas brutas e documentos de pesquisa não são publicados. A escalação atual de Grêmio/Mirassol ainda não tinha os onze atletas; esse retorno é corretamente tratado como pendente. Resumos históricos retornaram `rosters[].roster[].starter` e IDs dos atletas. Foram conferidos cinco históricos para os vinte clubes.
 
-Não foi encontrada uma cota pública contratual para esses endpoints. Não se promete acesso irrestrito, licença de redistribuição ou disponibilidade. Não há cobrança/chave no acesso testado. Cache de placares: 30 s; resumo: 60 s; calendário: 24 h; fila global com pelo menos 1 s entre inícios de chamadas e uma chamada ativa por vez. O padrão exige até 120 consultas de placar/hora. Escalações acrescentam no máximo dez consultas por ciclo de dois minutos enquanto ainda faltarem confirmações. Em erro, a tentativa seguinte aguarda o intervalo do painel.
+Não foi encontrada uma cota pública contratual para esses endpoints. Não se promete acesso irrestrito, licença de redistribuição ou disponibilidade. Não há cobrança/chave no acesso testado. Cache de placares: 30 s; resumo: 60 s; calendário: 24 h; fila por host com pelo menos 1 s entre inícios de chamadas e uma chamada ativa por host. ESPN e ge executam em paralelo. O padrão exige até 120 consultas de placar/hora. Escalações acrescentam no máximo dez consultas por ciclo de dois minutos enquanto ainda faltarem confirmações. Em erro, a tentativa seguinte aguarda o intervalo do painel.
 
 ## CBF — base e regras oficiais
 
@@ -30,8 +30,22 @@ Boca Juniors campeão da Sul-Americana foi confirmado pelo usuário. Por ser clu
 |---|---|
 | Sofascore | Endpoint de eventos da data testado: `https://www.sofascore.com/api/v1/sport/football/scheduled-events/2026-12-02`. Retornou HTTP 403. Não foram tentados contornos do bloqueio. |
 | CBF | Site e PDFs acessíveis programaticamente; usados para validação. Não foi localizada API pública contratada de placares/minutos/escalações que substituísse a ESPN. |
-| ge | Cobertura da rodada localizada na pesquisa; sem integração programática validada para os campos necessários. Não é fallback automático. |
+| ge | Segunda fonte integrada e consultada em paralelo; endpoint e campos descritos abaixo. |
 | Flashscore | Não foi validada API pública gratuita utilizável para esta aplicação. Não é fallback automático. |
 | API-Football | [Plano gratuito divulgado](https://www.api-football.com/pricing/): 100 requisições/dia, com cadastro/chave. Não houve teste autenticado nem contratação. A 30 s, uma requisição por ciclo esgotaria 100 chamadas em 50 minutos, antes das consultas adicionais. Cobertura e acesso da temporada devem ser conferidos antes de migrar. |
 
 Não foi medida latência real de gol. Todos os placares consultados estavam em pré-jogo. O aplicativo conserva entrada manual como contingência e nunca mostra dados fictícios como resultados reais.
+
+## ge — segunda fonte online integrada
+
+Endpoint validado programaticamente com HTTP 200 e os dez confrontos corretos:
+
+https://api.globoesporte.globo.com/tabela/d1a37fa4-e948-43a6-ba53-ab24ab3a45b1/fase/fase-unica-campeonato-brasileiro-2026/rodada/38/jogos/
+
+A identificação da tabela e da fase foi conferida no HTML de https://ge.globo.com/futebol/brasileirao-serie-a/. Foram validados IDs dos vinte clubes, data, mandante/visitante, `placar_oficial_mandante`, `placar_oficial_visitante`, `jogo_ja_comecou` e o identificador `ENCERRADA` da transmissão em uma rodada anterior. `data/ge-team-map.json` mapeia IDs por fonte; a interface mantém IDs canônicos. O snapshot real de validação está em `data/ge-scoreboard-snapshot.json`.
+
+O endpoint não fornece minuto detalhado, escalações ou cartões. Campos ausentes não sobrescrevem detalhes válidos da ESPN. Não se infere cartão zero de um campo ausente. Placares nulos do pré-jogo não são gols fictícios e não fazem placar válido regredir.
+
+Acesso testado sem chave ou custo. Não foi identificada cota pública contratual nem SLA. Cache preventivo de 30 s: até 120 chamadas/hora ao ge, além das até 120 chamadas/hora à ESPN. A frequência de 5–15 s continua limitada ao mínimo efetivo de 30 s para ambas as fontes. Não houve medição de latência durante partida ao vivo.
+
+O backend entrega cada resposta por `/api/scores/stream`, em NDJSON, assim que ela chega. Fontes em falha não interrompem a outra; o cabeçalho informa disponibilidade individual no tooltip. Divergências ficam identificadas no jogo. Uma redução conflitante de outra fonte aguarda confirmação posterior ao placar aceito; a própria fonte que informou o placar pode corrigi-lo. Esse procedimento reduz regressões por atraso, mas não substitui um timestamp oficial compartilhado, que os endpoints não oferecem.

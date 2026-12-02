@@ -1,5 +1,5 @@
 export type Team={id:string;name:string;logo:string;pts:number;wins:number;gf:number;ga:number;played:number;rank:number;red?:number;yellow?:number};
-export type Match={id:string;home:string;away:string;hg:number|null;ag:number|null;state:string;status:string;minute:string;date:string;redHome?:number;redAway?:number;yellowHome?:number;yellowAway?:number;cardState?:string};
+export type Match={id:string;home:string;away:string;hg:number|null;ag:number|null;state:string;status:string;minute:string;date:string;redHome?:number;redAway?:number;yellowHome?:number;yellowAway?:number;cardState?:string;scoreSource?:string;scoreObservedAt?:string;conflict?:{source:string;hg:number|null;ag:number|null;reason:string}};
 export type Score={hg:number;ag:number};
 export type Rules={groups:number;pre:number;sula:number;continental:string[];cupChampion:string;cupRunner:string;provisional:boolean;ineligible:string[]};
 export type Row=Team & {pos:number;delta:number;situation:string;provisional:boolean;cardAssumption?:boolean;tieBreak?:string};
