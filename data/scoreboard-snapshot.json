@@ -1,0 +1,401 @@
+{
+  "leagues": [
+    {
+      "season": {
+        "year": 2026
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": "401841338",
+      "date": "2026-12-03T00:30Z",
+      "status": {
+        "clock": 0.0,
+        "displayClock": "0'",
+        "type": {
+          "id": "1",
+          "name": "STATUS_SCHEDULED",
+          "state": "pre",
+          "completed": false,
+          "description": "Scheduled",
+          "detail": "Wed, December 2nd at 7:30 PM EST",
+          "shortDetail": "Scheduled"
+        }
+      },
+      "competitions": [
+        {
+          "competitors": [
+            {
+              "homeAway": "home",
+              "team": {
+                "id": "3458"
+              },
+              "score": "0",
+              "statistics": []
+            },
+            {
+              "homeAway": "away",
+              "team": {
+                "id": "2026"
+              },
+              "score": "0",
+              "statistics": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401841339",
+      "date": "2026-12-03T00:30Z",
+      "status": {
+        "clock": 0.0,
+        "displayClock": "0'",
+        "type": {
+          "id": "1",
+          "name": "STATUS_SCHEDULED",
+          "state": "pre",
+          "completed": false,
+          "description": "Scheduled",
+          "detail": "Wed, December 2nd at 7:30 PM EST",
+          "shortDetail": "Scheduled"
+        }
+      },
+      "competitions": [
+        {
+          "competitors": [
+            {
+              "homeAway": "home",
+              "team": {
+                "id": "9967"
+              },
+              "score": "0",
+              "statistics": []
+            },
+            {
+              "homeAway": "away",
+              "team": {
+                "id": "7632"
+              },
+              "score": "0",
+              "statistics": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401841340",
+      "date": "2026-12-03T00:30Z",
+      "status": {
+        "clock": 0.0,
+        "displayClock": "0'",
+        "type": {
+          "id": "1",
+          "name": "STATUS_SCHEDULED",
+          "state": "pre",
+          "completed": false,
+          "description": "Scheduled",
+          "detail": "Wed, December 2nd at 7:30 PM EST",
+          "shortDetail": "Scheduled"
+        }
+      },
+      "competitions": [
+        {
+          "competitors": [
+            {
+              "homeAway": "home",
+              "team": {
+                "id": "2022"
+              },
+              "score": "0",
+              "statistics": []
+            },
+            {
+              "homeAway": "away",
+              "team": {
+                "id": "1936"
+              },
+              "score": "0",
+              "statistics": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401841341",
+      "date": "2026-12-03T00:30Z",
+      "status": {
+        "clock": 0.0,
+        "displayClock": "0'",
+        "type": {
+          "id": "1",
+          "name": "STATUS_SCHEDULED",
+          "state": "pre",
+          "completed": false,
+          "description": "Scheduled",
+          "detail": "Wed, December 2nd at 7:30 PM EST",
+          "shortDetail": "Scheduled"
+        }
+      },
+      "competitions": [
+        {
+          "competitors": [
+            {
+              "homeAway": "home",
+              "team": {
+                "id": "819"
+              },
+              "score": "0",
+              "statistics": []
+            },
+            {
+              "homeAway": "away",
+              "team": {
+                "id": "9318"
+              },
+              "score": "0",
+              "statistics": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401841347",
+      "date": "2026-12-03T00:30Z",
+      "status": {
+        "clock": 0.0,
+        "displayClock": "0'",
+        "type": {
+          "id": "1",
+          "name": "STATUS_SCHEDULED",
+          "state": "pre",
+          "completed": false,
+          "description": "Scheduled",
+          "detail": "Wed, December 2nd at 7:30 PM EST",
+          "shortDetail": "Scheduled"
+        }
+      },
+      "competitions": [
+        {
+          "competitors": [
+            {
+              "homeAway": "home",
+              "team": {
+                "id": "6273"
+              },
+              "score": "0",
+              "statistics": []
+            },
+            {
+              "homeAway": "away",
+              "team": {
+                "id": "9169"
+              },
+              "score": "0",
+              "statistics": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401841343",
+      "date": "2026-12-03T00:30Z",
+      "status": {
+        "clock": 0.0,
+        "displayClock": "0'",
+        "type": {
+          "id": "1",
+          "name": "STATUS_SCHEDULED",
+          "state": "pre",
+          "completed": false,
+          "description": "Scheduled",
+          "detail": "Wed, December 2nd at 7:30 PM EST",
+          "shortDetail": "Scheduled"
+        }
+      },
+      "competitions": [
+        {
+          "competitors": [
+            {
+              "homeAway": "home",
+              "team": {
+                "id": "2029"
+              },
+              "score": "0",
+              "statistics": []
+            },
+            {
+              "homeAway": "away",
+              "team": {
+                "id": "3456"
+              },
+              "score": "0",
+              "statistics": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401841344",
+      "date": "2026-12-03T00:30Z",
+      "status": {
+        "clock": 0.0,
+        "displayClock": "0'",
+        "type": {
+          "id": "1",
+          "name": "STATUS_SCHEDULED",
+          "state": "pre",
+          "completed": false,
+          "description": "Scheduled",
+          "detail": "Wed, December 2nd at 7:30 PM EST",
+          "shortDetail": "Scheduled"
+        }
+      },
+      "competitions": [
+        {
+          "competitors": [
+            {
+              "homeAway": "home",
+              "team": {
+                "id": "6079"
+              },
+              "score": "0",
+              "statistics": []
+            },
+            {
+              "homeAway": "away",
+              "team": {
+                "id": "3445"
+              },
+              "score": "0",
+              "statistics": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401841345",
+      "date": "2026-12-03T00:30Z",
+      "status": {
+        "clock": 0.0,
+        "displayClock": "0'",
+        "type": {
+          "id": "1",
+          "name": "STATUS_SCHEDULED",
+          "state": "pre",
+          "completed": false,
+          "description": "Scheduled",
+          "detail": "Wed, December 2nd at 7:30 PM EST",
+          "shortDetail": "Scheduled"
+        }
+      },
+      "competitions": [
+        {
+          "competitors": [
+            {
+              "homeAway": "home",
+              "team": {
+                "id": "4936"
+              },
+              "score": "0",
+              "statistics": []
+            },
+            {
+              "homeAway": "away",
+              "team": {
+                "id": "874"
+              },
+              "score": "0",
+              "statistics": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401841346",
+      "date": "2026-12-03T00:30Z",
+      "status": {
+        "clock": 0.0,
+        "displayClock": "0'",
+        "type": {
+          "id": "1",
+          "name": "STATUS_SCHEDULED",
+          "state": "pre",
+          "completed": false,
+          "description": "Scheduled",
+          "detail": "Wed, December 2nd at 7:30 PM EST",
+          "shortDetail": "Scheduled"
+        }
+      },
+      "competitions": [
+        {
+          "competitors": [
+            {
+              "homeAway": "home",
+              "team": {
+                "id": "2674"
+              },
+              "score": "0",
+              "statistics": []
+            },
+            {
+              "homeAway": "away",
+              "team": {
+                "id": "6086"
+              },
+              "score": "0",
+              "statistics": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401841342",
+      "date": "2026-12-03T00:30Z",
+      "status": {
+        "clock": 0.0,
+        "displayClock": "0'",
+        "type": {
+          "id": "1",
+          "name": "STATUS_SCHEDULED",
+          "state": "pre",
+          "completed": false,
+          "description": "Scheduled",
+          "detail": "Wed, December 2nd at 7:30 PM EST",
+          "shortDetail": "Scheduled"
+        }
+      },
+      "competitions": [
+        {
+          "competitors": [
+            {
+              "homeAway": "home",
+              "team": {
+                "id": "3454"
+              },
+              "score": "0",
+              "statistics": []
+            },
+            {
+              "homeAway": "away",
+              "team": {
+                "id": "3457"
+              },
+              "score": "0",
+              "statistics": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

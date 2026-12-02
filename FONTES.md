@@ -1,0 +1,37 @@
+# Fontes e validação — 02/12/2026
+
+## ESPN — integração utilizada
+
+Testes programáticos reais retornaram HTTP 200, JSON válido, temporada 2026 e dez partidas esperadas. Não é necessário cadastro ou chave.
+
+- Placares em uma requisição: https://site.api.espn.com/apis/site/v2/sports/soccer/bra.1/scoreboard?dates=20261202&limit=100
+- Classificação usada para cruzamento: https://site.web.api.espn.com/apis/v2/sports/soccer/bra.1/standings?season=2026
+- Escalação por evento: https://site.api.espn.com/apis/site/v2/sports/soccer/bra.1/summary?event=401841347
+- Calendário por clube: https://site.api.espn.com/apis/site/v2/sports/soccer/bra.1/teams/6273/schedule?season=2026
+
+O repositório contém um snapshot reduzido e real do pré-jogo em `data/scoreboard-snapshot.json`, necessário ao funcionamento inicial e aos testes. Respostas brutas e documentos de pesquisa não são publicados. A escalação atual de Grêmio/Mirassol ainda não tinha os onze atletas; esse retorno é corretamente tratado como pendente. Resumos históricos retornaram `rosters[].roster[].starter` e IDs dos atletas. Foram conferidos cinco históricos para os vinte clubes.
+
+Não foi encontrada uma cota pública contratual para esses endpoints. Não se promete acesso irrestrito, licença de redistribuição ou disponibilidade. Não há cobrança/chave no acesso testado. Cache de placares: 30 s; resumo: 60 s; calendário: 24 h; fila global com pelo menos 1 s entre inícios de chamadas e uma chamada ativa por vez. O padrão exige até 120 consultas de placar/hora. Escalações acrescentam no máximo dez consultas por ciclo de dois minutos enquanto ainda faltarem confirmações. Em erro, a tentativa seguinte aguarda o intervalo do painel.
+
+## CBF — base e regras oficiais
+
+- [Classificação oficial](https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-a/2026?documento=Documentos+Gerais): vinte clubes com 37 jogos; pontos, vitórias, gols e cartões.
+- [Regulamento Série A 2026](https://stcbfsiteprdimgbrs.blob.core.windows.net/img-site/cdn/REC_Brasileiro_Serie_A_2026_c984f8cf05.pdf): artigos 6–8 (vagas e descenso), artigo 15 (desempates).
+- [Tabela detalhada atualizada em 30/11](https://stcbfsiteprdimgbrs.blob.core.windows.net/img-site/cdn/Tabela_Detalhada_BSA_2026_30_11_7c33cba441.pdf): confrontos, referências, resultados anteriores e rodada final. Os confrontos normalizados ficam em `data/official-fixtures.json`.
+- [Regulamento Copa do Brasil](https://stcbfsiteprdimgbrs.blob.core.windows.net/img-site/cdn/REC_Copa_do_Brasil_2026_66989a5426.pdf): transferência de vagas de campeão/vice, sobreposição e impedimento por rebaixamento.
+- [Palmeiras campeão da Libertadores](https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro-serie-a/a/palmeiras-e-campeao-da-conmebol-libertadores-pela-quarta-vez).
+- [Final Palmeiras × Grêmio em 06/12](https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil/copa-brasil-masculino/gremio-e-palmeiras-decidem-copa-do-brasil-2026-no-dia-6-de-dezembro-as-16-h).
+
+Boca Juniors campeão da Sul-Americana foi confirmado pelo usuário. Por ser clube argentino, não acrescenta uma vaga de campeão continental brasileiro ao motor. Esse título e o do Palmeiras não são controles de simulação na interface.
+
+## Alternativas avaliadas
+
+| Fonte | Resultado / adequação |
+|---|---|
+| Sofascore | Endpoint de eventos da data testado: `https://www.sofascore.com/api/v1/sport/football/scheduled-events/2026-12-02`. Retornou HTTP 403. Não foram tentados contornos do bloqueio. |
+| CBF | Site e PDFs acessíveis programaticamente; usados para validação. Não foi localizada API pública contratada de placares/minutos/escalações que substituísse a ESPN. |
+| ge | Cobertura da rodada localizada na pesquisa; sem integração programática validada para os campos necessários. Não é fallback automático. |
+| Flashscore | Não foi validada API pública gratuita utilizável para esta aplicação. Não é fallback automático. |
+| API-Football | [Plano gratuito divulgado](https://www.api-football.com/pricing/): 100 requisições/dia, com cadastro/chave. Não houve teste autenticado nem contratação. A 30 s, uma requisição por ciclo esgotaria 100 chamadas em 50 minutos, antes das consultas adicionais. Cobertura e acesso da temporada devem ser conferidos antes de migrar. |
+
+Não foi medida latência real de gol. Todos os placares consultados estavam em pré-jogo. O aplicativo conserva entrada manual como contingência e nunca mostra dados fictícios como resultados reais.

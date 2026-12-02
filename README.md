@@ -1,0 +1,102 @@
+# Brasileirão 2026 — última rodada
+
+Aplicação local em React, TypeScript, Vite e Node.js, em português. Os dez confrontos e a classificação dos vinte clubes foram conferidos em 02/12/2026. Não usa IA, tokens, servidor contratado ou chave de API.
+
+## Instalar em outro computador
+
+Instale o [Node.js 24 LTS](https://nodejs.org/), [baixe o projeto como ZIP](https://github.com/rodrigormedeiros/brasileirao-2026-ultima-rodada/archive/refs/heads/main.zip) e extraia a pasta. Dê dois cliques em `iniciar.bat`: na primeira execução ele instala as dependências com npm e inicia o aplicativo. Acesse **http://127.0.0.1:8786**. Mantenha a janela aberta. Não é necessária uma conta da ESPN ou uma chave de API.
+
+O endereço `127.0.0.1` é do computador de quem executa o programa. Este repositório não hospeda um serviço público. A integração automática com a Central de Aplicativos é opcional e específica do ambiente original.
+
+## Abrir no Windows
+
+Na **Central de Aplicativos → Projetos pessoais**, abra **Brasileirão 2026 — Última rodada**. A central inicia o backend sob demanda. O cadastro usa a porta **8786**, sem conflito com o Bolão da Copa.
+
+Também é possível dar dois cliques em **iniciar.bat** nesta pasta. Mantenha a janela aberta; Ctrl+C encerra o processo. No computador original, as dependências já foram instaladas. Em uma cópia nova, o iniciador instala as dependências com npm. O iniciador reconhece o Node do runtime do Codex ou um Node instalado normalmente.
+
+Endereço: **http://127.0.0.1:8786**.
+
+Em outro computador, instale Node.js 24 LTS com npm e execute nesta pasta:
+
+```powershell
+npm install
+npm run dev
+```
+
+Para a versão de produção:
+
+```powershell
+npm run build
+npm start
+```
+
+Os comandos equivalentes sem npm, com dependências instaladas, são `node server/index.mjs`, `node node_modules/typescript/bin/tsc --noEmit`, `node node_modules/vite/bin/vite.js build` e `node node_modules/tsx/dist/cli.mjs --test tests/*.test.ts`.
+
+## Uso
+
+- **Simular** abre o placar editável de uma partida. Os botões +/− e os campos numéricos alteram a classificação imediatamente. Várias partidas podem ser simuladas juntas, inclusive antes do início.
+- **Restaurar** remove uma alteração individual; **Restaurar todos os placares reais** encerra a simulação e mostra os resultados reais mais recentes.
+- Os resultados reais continuam atualizando durante as simulações. Nunca sobrescrevem um placar simulado.
+- Clique no nome de um clube para consultar seus onze titulares e os indicadores. Sem escalação oficial aparece **PENDENTE**. Não se presume motivo de ausência.
+- O checkbox **Entrada manual**, ao lado de **Jogos da rodada**, habilita resultados reais informados por você como contingência. A exportação de backup fica no rodapé. A distribuição de vagas é automática, sem controles para simular campeões.
+- Palmeiras campeão da Libertadores e Boca Juniors campeão da Sul-Americana são fatos fixos. A ordem dos finalistas Palmeiras e Grêmio na Copa do Brasil produz a mesma distribuição neste contexto, considerando o título continental do Palmeiras; por isso não há seletor dessa final na interface.
+- O painel de acontecimentos distingue **REAL** e **SIM** e guarda até 300 registros.
+
+## Atualização e destaques
+
+Padrão: 30 segundos. As opções 5, 10 e 15 segundos estão disponíveis, mas a ESPN tem **mínimo efetivo de 30 segundos** por cautela, pois não publica uma cota para os endpoints usados. A interface explica isso; não promete latência de 5 segundos. Há atualização manual e pausa.
+
+Toda atualização bem-sucedida destaca o cabeçalho por aproximadamente cinco segundos, mesmo sem mudanças. Gols, correções de placar, pontos, vitórias, saldo, gols pró, posição e situação destacam somente os elementos alterados. Linhas mudam de posição com transição. Os efeitos ficam sempre ativos, conforme a preferência posterior do usuário. `prefers-reduced-motion` troca animações por destaque estático. Não há alerta sonoro.
+
+Falhas mantêm o último placar válido e exibem aviso. O horário do cabeçalho corresponde à última obtenção bem-sucedida na fonte, com segundos e fuso de Brasília; cache não inventa uma nova atualização na fonte. Requisições são deduplicadas, com timeout e fila. Não há substituição por zero em caso de falha.
+
+## Base, critérios e vagas
+
+`data/base.json` é a base imutável da 37ª rodada, com pontos, vitórias, gols, posição e cartões da CBF, cruzada com ESPN. A classificação é sempre reconstruída dessa base. Jogos não iniciados não pontuam; jogos iniciados empatados somam um ponto; vitória soma três pontos e uma vitória.
+
+O motor aplica pontos, vitórias, saldo, gols pró, confronto direto entre exatamente dois clubes (pontos e saldo dos dois jogos), vermelhos e amarelos. Empate ainda não resolvido depende de sorteio e é marcado como provisório. Dados faltantes impedem afirmar um desempate definitivo; a posição original apenas estabiliza a apresentação. Não se considera confronto direto entre três ou mais clubes.
+
+As regras ficam em `src/model.ts`, separadas do componente de interface. A distribuição considera quatro vagas diretas e uma preliminar da liga, os títulos continentais, campeão/vice da Copa do Brasil, sobreposições e inelegibilidade dos rebaixados. As seis vagas de Sula são dos melhores ainda não classificados à Libertadores. Não existe G8 fixo.
+
+Com os resultados e títulos configurados, os testes confirmam: Grêmio rebaixado leva Libertadores até o 8º e Sula até o 14º; permanecendo, sua vaga direta fica com ele e a faixa de Sula alcança o 13º. Essas faixas são consequências do cenário, não constantes do motor. Etiquetas continentais têm asterisco provisório até o encerramento das condições esportivas.
+
+`data/h2h.json` contém os 370 resultados oficiais anteriores à rodada final. `data/official-fixtures.json` registra referências e confrontos da tabela CBF. O número de referência identifica a rodada, evitando confundir jogos remarcados com outra rodada.
+
+## Escalações
+
+O histórico real das rodadas 33–37 foi obtido pela ESPN, identificado pelos confrontos da CBF e salvo em `data/lineup-history.json`. Os vinte clubes têm cinco rodadas completas, cada uma com onze titulares identificados pelo ID do atleta e `starter === true`. Reservas que entraram durante o jogo são excluídos.
+
+O primeiro indicador mede quantos titulares atuais também iniciaram a 37ª rodada. O segundo mede quantos iniciaram pelo menos três das cinco rodadas históricas. Perfis: 11 força máxima; 8–10 titular; 4–7 misto; 0–3 reserva. É frequência estatística, não avaliação da qualidade.
+
+Consultas automáticas das escalações atuais começam às 20h45 de Brasília. Enquanto faltarem confirmações, há consulta a cada dois minutos; depois de obter os onze oficiais dos dois clubes, a consulta periódica daquela partida cessa. O botão de detalhes permite consultar novamente. Mudanças tardias posteriores à confirmação exigem essa consulta manual.
+
+Para refazer o histórico: `node server/sync-history.mjs`. Esse processo pode levar alguns minutos, pois respeita a fila de requisições. Ele cruza IDs de eventos ESPN com mandante/visitante da tabela oficial, sem inferir rodadas pela ordem cronológica.
+
+## Persistência e integração
+
+Base, preferências, últimos resultados, simulações, histórico e configurações ficam em `localStorage` do navegador. A base e o histórico também são distribuídos em arquivos; o backend salva cache em `data/cache`. Não limpe os dados do navegador se quiser preservar as simulações. A exportação de backup gera JSON; não há importação automática pela interface.
+
+O backend escuta somente `127.0.0.1`. Nenhuma chave privada é enviada ao navegador. `.env.example` documenta a porta; o arquivo não é carregado automaticamente. Para outra porta no PowerShell, defina `$env:PORT=8787` antes de iniciar. Se alterar a porta, atualize também o cadastro da central.
+
+Para trocar a fonte, implemente o contrato do objeto `espnProvider` em `server/provider.mjs`: `name`, `minimumInterval`, `scores()`, `summary()` e `schedule()`, mantendo o formato normalizado ou adaptando o normalizador no backend. A interface e o motor de classificação não precisam conhecer os endpoints externos. Ajuste os caches e a frequência mínima ao contrato da nova fonte. Chaves devem ficar apenas no ambiente do backend.
+
+## Testes e validação
+
+```powershell
+npm test
+npm run build
+```
+
+34 testes automatizados cobrem classificação, cenários coletivos, Grêmio/Mirassol, redistribuição de vagas, desempates, não acumulação de pontos, gol/anulação, não duplicação de eventos, separação real/simulado, escalações pendentes, IDs, titulares, limiar de três jogos, cache, falha temporária e HTTP 429.
+
+A interface foi verificada em Full HD: dez partidas e vinte clubes simultâneos, simulação individual, atualização real durante simulação, restauração, mudança de posição e situação, destaque de células, detalhes de escalação e temas claro/escuro. Várias simulações abertas  podem exigir rolagem. O cadastro foi validado nos três arquivos da central e em seus dois registros de aplicativos.
+
+## Limitações conhecidas
+
+O endpoint ESPN é público, mas não é uma API contratada nem tem SLA/cota pública garantida. Pode atrasar, bloquear ou alterar o formato; veja `FONTES.md`. Acesso bem-sucedido não equivale a licença de redistribuição. O aplicativo foi preparado para uso pessoal local.
+
+Cartões e motivos de ausência dependem da cobertura da fonte. Quando cartões da rodada faltam, o motor não presume zero para resolver empate; marca a ordenação como provisória. Em simulações de gols são preservados os cartões acumulados da base e os cartões reais conhecidos da rodada, sem acrescentar cartões hipotéticos; desempates que dependem deles ficam provisórios. A simulação pré-jogo usa a hipótese explícita de nenhum cartão adicional. Grêmio 1 × 0 Mirassol, sem novos cartões, coloca Mirassol à frente: ambos com 10 vermelhos, Mirassol com 95 amarelos e Grêmio com 96. A interface informa quando os cartões estão sendo usados no desempate e mostra os totais no tooltip do clube. Lesão, suspensão ou opção técnica não são deduzidas de uma ausência. Não há feed automático de motivos confirmados nesta versão.
+
+O modo manual permite informar placares reais como contingência; os indicadores de minuto e status continuam sendo os da fonte. Resultados inseridos manualmente contam para a tabela mesmo antes do início e são identificados pelo aviso de entrada manual.
+
+Não foi possível validar latência durante partidas em andamento, pois os dez jogos estavam não iniciados na execução dos testes. A indisponibilidade foi exercitada com respostas simuladas exclusivamente nos testes, nunca apresentada como dado esportivo real.

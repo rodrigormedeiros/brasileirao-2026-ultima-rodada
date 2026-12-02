@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.env
+data/cache/
+test-results/
+playwright-report/
+
+# Pesquisa original e arquivos específicos deste computador
+research/
+__pycache__/
+*.log
+*.bak
+.env.*
+!.env.example

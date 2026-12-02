@@ -1,0 +1,4942 @@
+{
+  "819": [
+    {
+      "round": 37,
+      "players": [
+        {
+          "id": "278802",
+          "name": "Andrew"
+        },
+        {
+          "id": "254145",
+          "name": "Vitão"
+        },
+        {
+          "id": "252316",
+          "name": "Léo Ortiz"
+        },
+        {
+          "id": "203077",
+          "name": "Ayrton Lucas"
+        },
+        {
+          "id": "246844",
+          "name": "Emerson Royal"
+        },
+        {
+          "id": "202533",
+          "name": "Erick Pulgar"
+        },
+        {
+          "id": "234715",
+          "name": "Lucas Paquetá"
+        },
+        {
+          "id": "414769",
+          "name": "Joaquin Freitas"
+        },
+        {
+          "id": "235017",
+          "name": "Pedro"
+        },
+        {
+          "id": "208700",
+          "name": "Jorge Carrascal"
+        },
+        {
+          "id": "234765",
+          "name": "Luiz Araújo"
+        }
+      ]
+    },
+    {
+      "round": 36,
+      "players": [
+        {
+          "id": "215388",
+          "name": "Agustín Rossi"
+        },
+        {
+          "id": "170369",
+          "name": "Danilo"
+        },
+        {
+          "id": "252316",
+          "name": "Léo Ortiz"
+        },
+        {
+          "id": "125514",
+          "name": "Alex Sandro"
+        },
+        {
+          "id": "188368",
+          "name": "Guillermo Varela"
+        },
+        {
+          "id": "179767",
+          "name": "Giorgian de Arrascaeta"
+        },
+        {
+          "id": "165778",
+          "name": "Jorginho"
+        },
+        {
+          "id": "234715",
+          "name": "Lucas Paquetá"
+        },
+        {
+          "id": "235017",
+          "name": "Pedro"
+        },
+        {
+          "id": "253937",
+          "name": "Samuel Lino"
+        },
+        {
+          "id": "277352",
+          "name": "Gonzalo Plata"
+        }
+      ]
+    },
+    {
+      "round": 35,
+      "players": [
+        {
+          "id": "215388",
+          "name": "Agustín Rossi"
+        },
+        {
+          "id": "145405",
+          "name": "Léo Pereira"
+        },
+        {
+          "id": "252316",
+          "name": "Léo Ortiz"
+        },
+        {
+          "id": "125514",
+          "name": "Alex Sandro"
+        },
+        {
+          "id": "188368",
+          "name": "Guillermo Varela"
+        },
+        {
+          "id": "179767",
+          "name": "Giorgian de Arrascaeta"
+        },
+        {
+          "id": "165778",
+          "name": "Jorginho"
+        },
+        {
+          "id": "202533",
+          "name": "Erick Pulgar"
+        },
+        {
+          "id": "235017",
+          "name": "Pedro"
+        },
+        {
+          "id": "253937",
+          "name": "Samuel Lino"
+        },
+        {
+          "id": "208700",
+          "name": "Jorge Carrascal"
+        }
+      ]
+    },
+    {
+      "round": 34,
+      "players": [
+        {
+          "id": "215388",
+          "name": "Agustín Rossi"
+        },
+        {
+          "id": "145405",
+          "name": "Léo Pereira"
+        },
+        {
+          "id": "252316",
+          "name": "Léo Ortiz"
+        },
+        {
+          "id": "203077",
+          "name": "Ayrton Lucas"
+        },
+        {
+          "id": "188368",
+          "name": "Guillermo Varela"
+        },
+        {
+          "id": "179767",
+          "name": "Giorgian de Arrascaeta"
+        },
+        {
+          "id": "165778",
+          "name": "Jorginho"
+        },
+        {
+          "id": "202533",
+          "name": "Erick Pulgar"
+        },
+        {
+          "id": "235017",
+          "name": "Pedro"
+        },
+        {
+          "id": "253937",
+          "name": "Samuel Lino"
+        },
+        {
+          "id": "208700",
+          "name": "Jorge Carrascal"
+        }
+      ]
+    },
+    {
+      "round": 33,
+      "players": [
+        {
+          "id": "215388",
+          "name": "Agustín Rossi"
+        },
+        {
+          "id": "145405",
+          "name": "Léo Pereira"
+        },
+        {
+          "id": "252316",
+          "name": "Léo Ortiz"
+        },
+        {
+          "id": "246844",
+          "name": "Emerson Royal"
+        },
+        {
+          "id": "188368",
+          "name": "Guillermo Varela"
+        },
+        {
+          "id": "179767",
+          "name": "Giorgian de Arrascaeta"
+        },
+        {
+          "id": "202533",
+          "name": "Erick Pulgar"
+        },
+        {
+          "id": "165778",
+          "name": "Jorginho"
+        },
+        {
+          "id": "235017",
+          "name": "Pedro"
+        },
+        {
+          "id": "253937",
+          "name": "Samuel Lino"
+        },
+        {
+          "id": "277352",
+          "name": "Gonzalo Plata"
+        }
+      ]
+    }
+  ],
+  "874": [
+    {
+      "round": 36,
+      "players": [
+        {
+          "id": "257051",
+          "name": "Hugo Souza"
+        },
+        {
+          "id": "168981",
+          "name": "Gustavo Henrique"
+        },
+        {
+          "id": "361471",
+          "name": "João Pedro"
+        },
+        {
+          "id": "195756",
+          "name": "Fabrizio Angileri"
+        },
+        {
+          "id": "272533",
+          "name": "Mateuzinho"
+        },
+        {
+          "id": "171652",
+          "name": "Vitinho"
+        },
+        {
+          "id": "236099",
+          "name": "Raniele"
+        },
+        {
+          "id": "338898",
+          "name": "Breno Bidon"
+        },
+        {
+          "id": "159255",
+          "name": "Memphis Depay"
+        },
+        {
+          "id": "287774",
+          "name": "Matheus Bidu"
+        },
+        {
+          "id": "347456",
+          "name": "Kaio"
+        }
+      ]
+    },
+    {
+      "round": 34,
+      "players": [
+        {
+          "id": "257051",
+          "name": "Hugo Souza"
+        },
+        {
+          "id": "168981",
+          "name": "Gustavo Henrique"
+        },
+        {
+          "id": "194090",
+          "name": "André Ramalho"
+        },
+        {
+          "id": "195756",
+          "name": "Fabrizio Angileri"
+        },
+        {
+          "id": "359849",
+          "name": "Pedro Milans"
+        },
+        {
+          "id": "270562",
+          "name": "Rodrigo Garro"
+        },
+        {
+          "id": "338898",
+          "name": "Breno Bidon"
+        },
+        {
+          "id": "409662",
+          "name": "André"
+        },
+        {
+          "id": "266666",
+          "name": "Yuri Alberto"
+        },
+        {
+          "id": "287774",
+          "name": "Matheus Bidu"
+        },
+        {
+          "id": "347456",
+          "name": "Kaio"
+        }
+      ]
+    },
+    {
+      "round": 37,
+      "players": [
+        {
+          "id": "257051",
+          "name": "Hugo Souza"
+        },
+        {
+          "id": "168981",
+          "name": "Gustavo Henrique"
+        },
+        {
+          "id": "194090",
+          "name": "André Ramalho"
+        },
+        {
+          "id": "195756",
+          "name": "Fabrizio Angileri"
+        },
+        {
+          "id": "272533",
+          "name": "Mateuzinho"
+        },
+        {
+          "id": "159255",
+          "name": "Memphis Depay"
+        },
+        {
+          "id": "338898",
+          "name": "Breno Bidon"
+        },
+        {
+          "id": "148189",
+          "name": "André Carrillo"
+        },
+        {
+          "id": "266666",
+          "name": "Yuri Alberto"
+        },
+        {
+          "id": "287774",
+          "name": "Matheus Bidu"
+        },
+        {
+          "id": "347456",
+          "name": "Kaio"
+        }
+      ]
+    },
+    {
+      "round": 35,
+      "players": [
+        {
+          "id": "257051",
+          "name": "Hugo Souza"
+        },
+        {
+          "id": "168981",
+          "name": "Gustavo Henrique"
+        },
+        {
+          "id": "361471",
+          "name": "João Pedro"
+        },
+        {
+          "id": "195756",
+          "name": "Fabrizio Angileri"
+        },
+        {
+          "id": "272533",
+          "name": "Mateuzinho"
+        },
+        {
+          "id": "171652",
+          "name": "Vitinho"
+        },
+        {
+          "id": "148189",
+          "name": "André Carrillo"
+        },
+        {
+          "id": "338898",
+          "name": "Breno Bidon"
+        },
+        {
+          "id": "159255",
+          "name": "Memphis Depay"
+        },
+        {
+          "id": "287774",
+          "name": "Matheus Bidu"
+        },
+        {
+          "id": "347456",
+          "name": "Kaio"
+        }
+      ]
+    },
+    {
+      "round": 33,
+      "players": [
+        {
+          "id": "257051",
+          "name": "Hugo Souza"
+        },
+        {
+          "id": "168981",
+          "name": "Gustavo Henrique"
+        },
+        {
+          "id": "194090",
+          "name": "André Ramalho"
+        },
+        {
+          "id": "195756",
+          "name": "Fabrizio Angileri"
+        },
+        {
+          "id": "272533",
+          "name": "Mateuzinho"
+        },
+        {
+          "id": "270562",
+          "name": "Rodrigo Garro"
+        },
+        {
+          "id": "338898",
+          "name": "Breno Bidon"
+        },
+        {
+          "id": "409662",
+          "name": "André"
+        },
+        {
+          "id": "266666",
+          "name": "Yuri Alberto"
+        },
+        {
+          "id": "287774",
+          "name": "Matheus Bidu"
+        },
+        {
+          "id": "347456",
+          "name": "Kaio"
+        }
+      ]
+    }
+  ],
+  "1936": [
+    {
+      "round": 33,
+      "players": [
+        {
+          "id": "361392",
+          "name": "Kauan"
+        },
+        {
+          "id": "200562",
+          "name": "Guillermo Maripán"
+        },
+        {
+          "id": "222664",
+          "name": "Juninho"
+        },
+        {
+          "id": "295006",
+          "name": "Bruno Gomes"
+        },
+        {
+          "id": "213239",
+          "name": "Thiago Maia"
+        },
+        {
+          "id": "229574",
+          "name": "Ronaldo"
+        },
+        {
+          "id": "304656",
+          "name": "Matheus Bahia"
+        },
+        {
+          "id": "309131",
+          "name": "Brian Aguirre"
+        },
+        {
+          "id": "270260",
+          "name": "Alerrando"
+        },
+        {
+          "id": "285029",
+          "name": "Alexander Bernabei"
+        },
+        {
+          "id": "165232",
+          "name": "Alan Patrick"
+        }
+      ]
+    },
+    {
+      "round": 37,
+      "players": [
+        {
+          "id": "361392",
+          "name": "Kauan"
+        },
+        {
+          "id": "200562",
+          "name": "Guillermo Maripán"
+        },
+        {
+          "id": "222664",
+          "name": "Juninho"
+        },
+        {
+          "id": "295006",
+          "name": "Bruno Gomes"
+        },
+        {
+          "id": "213239",
+          "name": "Thiago Maia"
+        },
+        {
+          "id": "286704",
+          "name": "Rodrigo Villagra"
+        },
+        {
+          "id": "304656",
+          "name": "Matheus Bahia"
+        },
+        {
+          "id": "309131",
+          "name": "Brian Aguirre"
+        },
+        {
+          "id": "417352",
+          "name": "João Bezerra"
+        },
+        {
+          "id": "165232",
+          "name": "Alan Patrick"
+        },
+        {
+          "id": "287903",
+          "name": "Vitinho"
+        }
+      ]
+    },
+    {
+      "round": 35,
+      "players": [
+        {
+          "id": "361392",
+          "name": "Kauan"
+        },
+        {
+          "id": "76818",
+          "name": "Gabriel Mercado"
+        },
+        {
+          "id": "222664",
+          "name": "Juninho"
+        },
+        {
+          "id": "295006",
+          "name": "Bruno Gomes"
+        },
+        {
+          "id": "188485",
+          "name": "Bruno Henrique"
+        },
+        {
+          "id": "286704",
+          "name": "Rodrigo Villagra"
+        },
+        {
+          "id": "319790",
+          "name": "Victor Gabriel"
+        },
+        {
+          "id": "309131",
+          "name": "Brian Aguirre"
+        },
+        {
+          "id": "165232",
+          "name": "Alan Patrick"
+        },
+        {
+          "id": "287903",
+          "name": "Vitinho"
+        },
+        {
+          "id": "270260",
+          "name": "Alerrando"
+        }
+      ]
+    },
+    {
+      "round": 34,
+      "players": [
+        {
+          "id": "361392",
+          "name": "Kauan"
+        },
+        {
+          "id": "76818",
+          "name": "Gabriel Mercado"
+        },
+        {
+          "id": "222664",
+          "name": "Juninho"
+        },
+        {
+          "id": "295006",
+          "name": "Bruno Gomes"
+        },
+        {
+          "id": "213239",
+          "name": "Thiago Maia"
+        },
+        {
+          "id": "286704",
+          "name": "Rodrigo Villagra"
+        },
+        {
+          "id": "304656",
+          "name": "Matheus Bahia"
+        },
+        {
+          "id": "309131",
+          "name": "Brian Aguirre"
+        },
+        {
+          "id": "270260",
+          "name": "Alerrando"
+        },
+        {
+          "id": "270246",
+          "name": "Johan Carbonero"
+        },
+        {
+          "id": "287903",
+          "name": "Vitinho"
+        }
+      ]
+    },
+    {
+      "round": 36,
+      "players": [
+        {
+          "id": "361392",
+          "name": "Kauan"
+        },
+        {
+          "id": "76818",
+          "name": "Gabriel Mercado"
+        },
+        {
+          "id": "222664",
+          "name": "Juninho"
+        },
+        {
+          "id": "295006",
+          "name": "Bruno Gomes"
+        },
+        {
+          "id": "286704",
+          "name": "Rodrigo Villagra"
+        },
+        {
+          "id": "229574",
+          "name": "Ronaldo"
+        },
+        {
+          "id": "304656",
+          "name": "Matheus Bahia"
+        },
+        {
+          "id": "309131",
+          "name": "Brian Aguirre"
+        },
+        {
+          "id": "270260",
+          "name": "Alerrando"
+        },
+        {
+          "id": "270246",
+          "name": "Johan Carbonero"
+        },
+        {
+          "id": "287903",
+          "name": "Vitinho"
+        }
+      ]
+    }
+  ],
+  "2022": [
+    {
+      "round": 35,
+      "players": [
+        {
+          "id": "337996",
+          "name": "Otávio Costa"
+        },
+        {
+          "id": "176810",
+          "name": "Lucas Villalba"
+        },
+        {
+          "id": "236111",
+          "name": "Fabrício Bruno"
+        },
+        {
+          "id": "238734",
+          "name": "Gabriel Rojas"
+        },
+        {
+          "id": "212077",
+          "name": "William"
+        },
+        {
+          "id": "216098",
+          "name": "Matheus Pereira"
+        },
+        {
+          "id": "77577",
+          "name": "Lucas Romero"
+        },
+        {
+          "id": "402423",
+          "name": "Zé Lucas"
+        },
+        {
+          "id": "280978",
+          "name": "Kaio Jorge"
+        },
+        {
+          "id": "210135",
+          "name": "Gerson"
+        },
+        {
+          "id": "297070",
+          "name": "Marquinhos"
+        }
+      ]
+    },
+    {
+      "round": 37,
+      "players": [
+        {
+          "id": "337996",
+          "name": "Otávio Costa"
+        },
+        {
+          "id": "363020",
+          "name": "Jonathan Jesus"
+        },
+        {
+          "id": "236111",
+          "name": "Fabrício Bruno"
+        },
+        {
+          "id": "176810",
+          "name": "Lucas Villalba"
+        },
+        {
+          "id": "403572",
+          "name": "Kauã Moraes Silva"
+        },
+        {
+          "id": "216098",
+          "name": "Matheus Pereira"
+        },
+        {
+          "id": "268221",
+          "name": "Matheus Henrique"
+        },
+        {
+          "id": "402423",
+          "name": "Zé Lucas"
+        },
+        {
+          "id": "280978",
+          "name": "Kaio Jorge"
+        },
+        {
+          "id": "227737",
+          "name": "Bruno Rodrigues"
+        },
+        {
+          "id": "210135",
+          "name": "Gerson"
+        }
+      ]
+    },
+    {
+      "round": 36,
+      "players": [
+        {
+          "id": "337996",
+          "name": "Otávio Costa"
+        },
+        {
+          "id": "363020",
+          "name": "Jonathan Jesus"
+        },
+        {
+          "id": "236111",
+          "name": "Fabrício Bruno"
+        },
+        {
+          "id": "238734",
+          "name": "Gabriel Rojas"
+        },
+        {
+          "id": "108342",
+          "name": "Fagner"
+        },
+        {
+          "id": "216098",
+          "name": "Matheus Pereira"
+        },
+        {
+          "id": "268221",
+          "name": "Matheus Henrique"
+        },
+        {
+          "id": "402423",
+          "name": "Zé Lucas"
+        },
+        {
+          "id": "370814",
+          "name": "Neyser Villareal"
+        },
+        {
+          "id": "227737",
+          "name": "Bruno Rodrigues"
+        },
+        {
+          "id": "297070",
+          "name": "Marquinhos"
+        }
+      ]
+    },
+    {
+      "round": 34,
+      "players": [
+        {
+          "id": "337996",
+          "name": "Otávio Costa"
+        },
+        {
+          "id": "236111",
+          "name": "Fabrício Bruno"
+        },
+        {
+          "id": "363020",
+          "name": "Jonathan Jesus"
+        },
+        {
+          "id": "238734",
+          "name": "Gabriel Rojas"
+        },
+        {
+          "id": "108342",
+          "name": "Fagner"
+        },
+        {
+          "id": "227737",
+          "name": "Bruno Rodrigues"
+        },
+        {
+          "id": "402423",
+          "name": "Zé Lucas"
+        },
+        {
+          "id": "77577",
+          "name": "Lucas Romero"
+        },
+        {
+          "id": "280978",
+          "name": "Kaio Jorge"
+        },
+        {
+          "id": "210135",
+          "name": "Gerson"
+        },
+        {
+          "id": "371534",
+          "name": "Keny Arroyo"
+        }
+      ]
+    },
+    {
+      "round": 33,
+      "players": [
+        {
+          "id": "337996",
+          "name": "Otávio Costa"
+        },
+        {
+          "id": "286558",
+          "name": "João Marcelo"
+        },
+        {
+          "id": "363020",
+          "name": "Jonathan Jesus"
+        },
+        {
+          "id": "176810",
+          "name": "Lucas Villalba"
+        },
+        {
+          "id": "212077",
+          "name": "William"
+        },
+        {
+          "id": "216098",
+          "name": "Matheus Pereira"
+        },
+        {
+          "id": "402423",
+          "name": "Zé Lucas"
+        },
+        {
+          "id": "77577",
+          "name": "Lucas Romero"
+        },
+        {
+          "id": "280978",
+          "name": "Kaio Jorge"
+        },
+        {
+          "id": "210135",
+          "name": "Gerson"
+        },
+        {
+          "id": "371534",
+          "name": "Keny Arroyo"
+        }
+      ]
+    }
+  ],
+  "2026": [
+    {
+      "round": 35,
+      "players": [
+        {
+          "id": "199013",
+          "name": "Rafael"
+        },
+        {
+          "id": "201531",
+          "name": "Robert Arboleda"
+        },
+        {
+          "id": "383055",
+          "name": "Luis Osorio"
+        },
+        {
+          "id": "196855",
+          "name": "Rafael Tolói"
+        },
+        {
+          "id": "319168",
+          "name": "Pablo Maia"
+        },
+        {
+          "id": "196824",
+          "name": "Danielzinho"
+        },
+        {
+          "id": "252800",
+          "name": "Iago"
+        },
+        {
+          "id": "376489",
+          "name": "Pedro Lima"
+        },
+        {
+          "id": "162558",
+          "name": "Jonathan Calleri"
+        },
+        {
+          "id": "130711",
+          "name": "Lucas Moura"
+        },
+        {
+          "id": "236596",
+          "name": "Artur"
+        }
+      ]
+    },
+    {
+      "round": 33,
+      "players": [
+        {
+          "id": "199013",
+          "name": "Rafael"
+        },
+        {
+          "id": "201531",
+          "name": "Robert Arboleda"
+        },
+        {
+          "id": "285010",
+          "name": "Sabino"
+        },
+        {
+          "id": "357362",
+          "name": "Newton"
+        },
+        {
+          "id": "319168",
+          "name": "Pablo Maia"
+        },
+        {
+          "id": "301516",
+          "name": "Damián Bobadilla"
+        },
+        {
+          "id": "199065",
+          "name": "Wendell"
+        },
+        {
+          "id": "376489",
+          "name": "Pedro Lima"
+        },
+        {
+          "id": "162558",
+          "name": "Jonathan Calleri"
+        },
+        {
+          "id": "130711",
+          "name": "Lucas Moura"
+        },
+        {
+          "id": "190483",
+          "name": "Luciano"
+        }
+      ]
+    },
+    {
+      "round": 37,
+      "players": [
+        {
+          "id": "199013",
+          "name": "Rafael"
+        },
+        {
+          "id": "383055",
+          "name": "Luis Osorio"
+        },
+        {
+          "id": "201531",
+          "name": "Robert Arboleda"
+        },
+        {
+          "id": "252800",
+          "name": "Iago"
+        },
+        {
+          "id": "376489",
+          "name": "Pedro Lima"
+        },
+        {
+          "id": "190483",
+          "name": "Luciano"
+        },
+        {
+          "id": "319168",
+          "name": "Pablo Maia"
+        },
+        {
+          "id": "301516",
+          "name": "Damián Bobadilla"
+        },
+        {
+          "id": "162558",
+          "name": "Jonathan Calleri"
+        },
+        {
+          "id": "130711",
+          "name": "Lucas Moura"
+        },
+        {
+          "id": "236596",
+          "name": "Artur"
+        }
+      ]
+    },
+    {
+      "round": 36,
+      "players": [
+        {
+          "id": "199013",
+          "name": "Rafael"
+        },
+        {
+          "id": "201531",
+          "name": "Robert Arboleda"
+        },
+        {
+          "id": "383055",
+          "name": "Luis Osorio"
+        },
+        {
+          "id": "357362",
+          "name": "Newton"
+        },
+        {
+          "id": "301516",
+          "name": "Damián Bobadilla"
+        },
+        {
+          "id": "402686",
+          "name": "Djhordney Ferreira"
+        },
+        {
+          "id": "319168",
+          "name": "Pablo Maia"
+        },
+        {
+          "id": "252800",
+          "name": "Iago"
+        },
+        {
+          "id": "376489",
+          "name": "Pedro Lima"
+        },
+        {
+          "id": "162558",
+          "name": "Jonathan Calleri"
+        },
+        {
+          "id": "190483",
+          "name": "Luciano"
+        }
+      ]
+    },
+    {
+      "round": 34,
+      "players": [
+        {
+          "id": "199013",
+          "name": "Rafael"
+        },
+        {
+          "id": "196855",
+          "name": "Rafael Tolói"
+        },
+        {
+          "id": "201531",
+          "name": "Robert Arboleda"
+        },
+        {
+          "id": "357362",
+          "name": "Newton"
+        },
+        {
+          "id": "252800",
+          "name": "Iago"
+        },
+        {
+          "id": "376489",
+          "name": "Pedro Lima"
+        },
+        {
+          "id": "301516",
+          "name": "Damián Bobadilla"
+        },
+        {
+          "id": "402686",
+          "name": "Djhordney Ferreira"
+        },
+        {
+          "id": "130711",
+          "name": "Lucas Moura"
+        },
+        {
+          "id": "236596",
+          "name": "Artur"
+        },
+        {
+          "id": "190483",
+          "name": "Luciano"
+        }
+      ]
+    }
+  ],
+  "2029": [
+    {
+      "round": 36,
+      "players": [
+        {
+          "id": "276741",
+          "name": "Carlos Miguel"
+        },
+        {
+          "id": "118395",
+          "name": "Gustavo Gómez"
+        },
+        {
+          "id": "361457",
+          "name": "Luiz Benedetti"
+        },
+        {
+          "id": "257050",
+          "name": "Bruno Fuchs"
+        },
+        {
+          "id": "234016",
+          "name": "Marlon Freitas"
+        },
+        {
+          "id": "210143",
+          "name": "Andreas Pereira"
+        },
+        {
+          "id": "382965",
+          "name": "Arthur Gabriel"
+        },
+        {
+          "id": "315619",
+          "name": "Agustín Giay"
+        },
+        {
+          "id": "329383",
+          "name": "Vitor Roque"
+        },
+        {
+          "id": "239566",
+          "name": "Jhon Arias"
+        },
+        {
+          "id": "311743",
+          "name": "José Manuel López"
+        }
+      ]
+    },
+    {
+      "round": 37,
+      "players": [
+        {
+          "id": "201622",
+          "name": "Marcelo Lomba"
+        },
+        {
+          "id": "361457",
+          "name": "Luiz Benedetti"
+        },
+        {
+          "id": "421487",
+          "name": "Kone Zie Mohamed"
+        },
+        {
+          "id": "109962",
+          "name": "Emiliano Martínez"
+        },
+        {
+          "id": "402701",
+          "name": "Luis Felipe"
+        },
+        {
+          "id": "387989",
+          "name": "Larson"
+        },
+        {
+          "id": "288669",
+          "name": "Khellven"
+        },
+        {
+          "id": "152812",
+          "name": "Felipe Anderson"
+        },
+        {
+          "id": "412292",
+          "name": "Heittor"
+        },
+        {
+          "id": "361658",
+          "name": "Fabiano"
+        },
+        {
+          "id": "402695",
+          "name": "Erick Machado"
+        }
+      ]
+    },
+    {
+      "round": 35,
+      "players": [
+        {
+          "id": "276741",
+          "name": "Carlos Miguel"
+        },
+        {
+          "id": "222631",
+          "name": "Alexander Barboza"
+        },
+        {
+          "id": "361457",
+          "name": "Luiz Benedetti"
+        },
+        {
+          "id": "257050",
+          "name": "Bruno Fuchs"
+        },
+        {
+          "id": "186776",
+          "name": "Lucas Evangelista"
+        },
+        {
+          "id": "210143",
+          "name": "Andreas Pereira"
+        },
+        {
+          "id": "234016",
+          "name": "Marlon Freitas"
+        },
+        {
+          "id": "382965",
+          "name": "Arthur Gabriel"
+        },
+        {
+          "id": "288669",
+          "name": "Khellven"
+        },
+        {
+          "id": "329383",
+          "name": "Vitor Roque"
+        },
+        {
+          "id": "301653",
+          "name": "Ramón Sosa"
+        }
+      ]
+    },
+    {
+      "round": 34,
+      "players": [
+        {
+          "id": "276741",
+          "name": "Carlos Miguel"
+        },
+        {
+          "id": "118395",
+          "name": "Gustavo Gómez"
+        },
+        {
+          "id": "257050",
+          "name": "Bruno Fuchs"
+        },
+        {
+          "id": "252609",
+          "name": "Murilo"
+        },
+        {
+          "id": "234016",
+          "name": "Marlon Freitas"
+        },
+        {
+          "id": "210143",
+          "name": "Andreas Pereira"
+        },
+        {
+          "id": "382965",
+          "name": "Arthur Gabriel"
+        },
+        {
+          "id": "288669",
+          "name": "Khellven"
+        },
+        {
+          "id": "329383",
+          "name": "Vitor Roque"
+        },
+        {
+          "id": "239566",
+          "name": "Jhon Arias"
+        },
+        {
+          "id": "289046",
+          "name": "Maurício"
+        }
+      ]
+    },
+    {
+      "round": 33,
+      "players": [
+        {
+          "id": "276741",
+          "name": "Carlos Miguel"
+        },
+        {
+          "id": "118395",
+          "name": "Gustavo Gómez"
+        },
+        {
+          "id": "222631",
+          "name": "Alexander Barboza"
+        },
+        {
+          "id": "252609",
+          "name": "Murilo"
+        },
+        {
+          "id": "186776",
+          "name": "Lucas Evangelista"
+        },
+        {
+          "id": "234016",
+          "name": "Marlon Freitas"
+        },
+        {
+          "id": "254007",
+          "name": "Joaquín Piquerez"
+        },
+        {
+          "id": "315619",
+          "name": "Agustín Giay"
+        },
+        {
+          "id": "311743",
+          "name": "José Manuel López"
+        },
+        {
+          "id": "210143",
+          "name": "Andreas Pereira"
+        },
+        {
+          "id": "239566",
+          "name": "Jhon Arias"
+        }
+      ]
+    }
+  ],
+  "2674": [
+    {
+      "round": 33,
+      "players": [
+        {
+          "id": "322630",
+          "name": "Diogenes"
+        },
+        {
+          "id": "198546",
+          "name": "Luan Peres"
+        },
+        {
+          "id": "403721",
+          "name": "João Alencar"
+        },
+        {
+          "id": "279454",
+          "name": "Álvaro Barreal"
+        },
+        {
+          "id": "182187",
+          "name": "Rodinei"
+        },
+        {
+          "id": "130372",
+          "name": "Philippe Coutinho"
+        },
+        {
+          "id": "270486",
+          "name": "Christian Oliva"
+        },
+        {
+          "id": "399297",
+          "name": "Gustavo Henrique"
+        },
+        {
+          "id": "182522",
+          "name": "Gabriel Barbosa"
+        },
+        {
+          "id": "198940",
+          "name": "Everton"
+        },
+        {
+          "id": "399179",
+          "name": "Gabriel Bontempo"
+        }
+      ]
+    },
+    {
+      "round": 37,
+      "players": [
+        {
+          "id": "322630",
+          "name": "Diogenes"
+        },
+        {
+          "id": "403721",
+          "name": "João Alencar"
+        },
+        {
+          "id": "173621",
+          "name": "Willian Arão"
+        },
+        {
+          "id": "198546",
+          "name": "Luan Peres"
+        },
+        {
+          "id": "182187",
+          "name": "Rodinei"
+        },
+        {
+          "id": "132948",
+          "name": "Neymar"
+        },
+        {
+          "id": "216254",
+          "name": "Arthur"
+        },
+        {
+          "id": "399297",
+          "name": "Gustavo Henrique"
+        },
+        {
+          "id": "182522",
+          "name": "Gabriel Barbosa"
+        },
+        {
+          "id": "198940",
+          "name": "Everton"
+        },
+        {
+          "id": "399179",
+          "name": "Gabriel Bontempo"
+        }
+      ]
+    },
+    {
+      "round": 36,
+      "players": [
+        {
+          "id": "322630",
+          "name": "Diogenes"
+        },
+        {
+          "id": "173621",
+          "name": "Willian Arão"
+        },
+        {
+          "id": "403721",
+          "name": "João Alencar"
+        },
+        {
+          "id": "198546",
+          "name": "Luan Peres"
+        },
+        {
+          "id": "182187",
+          "name": "Rodinei"
+        },
+        {
+          "id": "132948",
+          "name": "Neymar"
+        },
+        {
+          "id": "216254",
+          "name": "Arthur"
+        },
+        {
+          "id": "130372",
+          "name": "Philippe Coutinho"
+        },
+        {
+          "id": "182522",
+          "name": "Gabriel Barbosa"
+        },
+        {
+          "id": "198940",
+          "name": "Everton"
+        },
+        {
+          "id": "399179",
+          "name": "Gabriel Bontempo"
+        }
+      ]
+    },
+    {
+      "round": 35,
+      "players": [
+        {
+          "id": "322630",
+          "name": "Diogenes"
+        },
+        {
+          "id": "173621",
+          "name": "Willian Arão"
+        },
+        {
+          "id": "403721",
+          "name": "João Alencar"
+        },
+        {
+          "id": "198546",
+          "name": "Luan Peres"
+        },
+        {
+          "id": "182187",
+          "name": "Rodinei"
+        },
+        {
+          "id": "132948",
+          "name": "Neymar"
+        },
+        {
+          "id": "216254",
+          "name": "Arthur"
+        },
+        {
+          "id": "399297",
+          "name": "Gustavo Henrique"
+        },
+        {
+          "id": "182522",
+          "name": "Gabriel Barbosa"
+        },
+        {
+          "id": "198940",
+          "name": "Everton"
+        },
+        {
+          "id": "130372",
+          "name": "Philippe Coutinho"
+        }
+      ]
+    },
+    {
+      "round": 34,
+      "players": [
+        {
+          "id": "322630",
+          "name": "Diogenes"
+        },
+        {
+          "id": "198546",
+          "name": "Luan Peres"
+        },
+        {
+          "id": "403721",
+          "name": "João Alencar"
+        },
+        {
+          "id": "279454",
+          "name": "Álvaro Barreal"
+        },
+        {
+          "id": "182187",
+          "name": "Rodinei"
+        },
+        {
+          "id": "130372",
+          "name": "Philippe Coutinho"
+        },
+        {
+          "id": "270486",
+          "name": "Christian Oliva"
+        },
+        {
+          "id": "399297",
+          "name": "Gustavo Henrique"
+        },
+        {
+          "id": "182522",
+          "name": "Gabriel Barbosa"
+        },
+        {
+          "id": "198940",
+          "name": "Everton"
+        },
+        {
+          "id": "399179",
+          "name": "Gabriel Bontempo"
+        }
+      ]
+    }
+  ],
+  "3445": [
+    {
+      "round": 37,
+      "players": [
+        {
+          "id": "158382",
+          "name": "Fábio"
+        },
+        {
+          "id": "281559",
+          "name": "Ignácio"
+        },
+        {
+          "id": "96254",
+          "name": "Thiago Silva"
+        },
+        {
+          "id": "173588",
+          "name": "René"
+        },
+        {
+          "id": "271557",
+          "name": "Guga"
+        },
+        {
+          "id": "199958",
+          "name": "Luciano Acosta"
+        },
+        {
+          "id": "307946",
+          "name": "Martinelli"
+        },
+        {
+          "id": "336622",
+          "name": "Hércules"
+        },
+        {
+          "id": "116395",
+          "name": "Rodrigo Castillo"
+        },
+        {
+          "id": "241466",
+          "name": "Agustín Canobbio"
+        },
+        {
+          "id": "177219",
+          "name": "Jefferson Savarino"
+        }
+      ]
+    },
+    {
+      "round": 36,
+      "players": [
+        {
+          "id": "158382",
+          "name": "Fábio"
+        },
+        {
+          "id": "96254",
+          "name": "Thiago Silva"
+        },
+        {
+          "id": "281559",
+          "name": "Ignácio"
+        },
+        {
+          "id": "173588",
+          "name": "René"
+        },
+        {
+          "id": "271557",
+          "name": "Guga"
+        },
+        {
+          "id": "199958",
+          "name": "Luciano Acosta"
+        },
+        {
+          "id": "238342",
+          "name": "Nonato"
+        },
+        {
+          "id": "336622",
+          "name": "Hércules"
+        },
+        {
+          "id": "124068",
+          "name": "Hulk"
+        },
+        {
+          "id": "241466",
+          "name": "Agustín Canobbio"
+        },
+        {
+          "id": "177219",
+          "name": "Jefferson Savarino"
+        }
+      ]
+    },
+    {
+      "round": 35,
+      "players": [
+        {
+          "id": "158382",
+          "name": "Fábio"
+        },
+        {
+          "id": "96254",
+          "name": "Thiago Silva"
+        },
+        {
+          "id": "281559",
+          "name": "Ignácio"
+        },
+        {
+          "id": "173588",
+          "name": "René"
+        },
+        {
+          "id": "271557",
+          "name": "Guga"
+        },
+        {
+          "id": "199958",
+          "name": "Luciano Acosta"
+        },
+        {
+          "id": "238342",
+          "name": "Nonato"
+        },
+        {
+          "id": "336622",
+          "name": "Hércules"
+        },
+        {
+          "id": "124068",
+          "name": "Hulk"
+        },
+        {
+          "id": "194039",
+          "name": "Yeferson Soteldo"
+        },
+        {
+          "id": "287633",
+          "name": "Kevin Serna"
+        }
+      ]
+    },
+    {
+      "round": 34,
+      "players": [
+        {
+          "id": "158382",
+          "name": "Fábio"
+        },
+        {
+          "id": "276023",
+          "name": "Juan Freytes"
+        },
+        {
+          "id": "96254",
+          "name": "Thiago Silva"
+        },
+        {
+          "id": "173588",
+          "name": "René"
+        },
+        {
+          "id": "271557",
+          "name": "Guga"
+        },
+        {
+          "id": "199958",
+          "name": "Luciano Acosta"
+        },
+        {
+          "id": "238342",
+          "name": "Nonato"
+        },
+        {
+          "id": "336622",
+          "name": "Hércules"
+        },
+        {
+          "id": "124068",
+          "name": "Hulk"
+        },
+        {
+          "id": "177219",
+          "name": "Jefferson Savarino"
+        },
+        {
+          "id": "241466",
+          "name": "Agustín Canobbio"
+        }
+      ]
+    },
+    {
+      "round": 33,
+      "players": [
+        {
+          "id": "158382",
+          "name": "Fábio"
+        },
+        {
+          "id": "96254",
+          "name": "Thiago Silva"
+        },
+        {
+          "id": "281559",
+          "name": "Ignácio"
+        },
+        {
+          "id": "173588",
+          "name": "René"
+        },
+        {
+          "id": "271557",
+          "name": "Guga"
+        },
+        {
+          "id": "175902",
+          "name": "Ganso"
+        },
+        {
+          "id": "238342",
+          "name": "Nonato"
+        },
+        {
+          "id": "336622",
+          "name": "Hércules"
+        },
+        {
+          "id": "124068",
+          "name": "Hulk"
+        },
+        {
+          "id": "241466",
+          "name": "Agustín Canobbio"
+        },
+        {
+          "id": "177219",
+          "name": "Jefferson Savarino"
+        }
+      ]
+    }
+  ],
+  "3454": [
+    {
+      "round": 33,
+      "players": [
+        {
+          "id": "205464",
+          "name": "Léo Jardim"
+        },
+        {
+          "id": "312657",
+          "name": "Lucas Freitas"
+        },
+        {
+          "id": "285142",
+          "name": "Gabriel Pereira"
+        },
+        {
+          "id": "196873",
+          "name": "Jair"
+        },
+        {
+          "id": "334756",
+          "name": "Cuiabano"
+        },
+        {
+          "id": "43711",
+          "name": "José Luis Rodríguez"
+        },
+        {
+          "id": "201717",
+          "name": "Thiago Mendes"
+        },
+        {
+          "id": "336485",
+          "name": "Alan Lescano"
+        },
+        {
+          "id": "275941",
+          "name": "Facundo Colidio"
+        },
+        {
+          "id": "285203",
+          "name": "Marino Hinestroza"
+        },
+        {
+          "id": "257744",
+          "name": "Brenner"
+        }
+      ]
+    },
+    {
+      "round": 34,
+      "players": [
+        {
+          "id": "205464",
+          "name": "Léo Jardim"
+        },
+        {
+          "id": "317383",
+          "name": "Alan Saldivia"
+        },
+        {
+          "id": "337099",
+          "name": "Robert"
+        },
+        {
+          "id": "285142",
+          "name": "Gabriel Pereira"
+        },
+        {
+          "id": "201717",
+          "name": "Thiago Mendes"
+        },
+        {
+          "id": "336485",
+          "name": "Alan Lescano"
+        },
+        {
+          "id": "271473",
+          "name": "Santiago Sosa"
+        },
+        {
+          "id": "334756",
+          "name": "Cuiabano"
+        },
+        {
+          "id": "43711",
+          "name": "José Luis Rodríguez"
+        },
+        {
+          "id": "257744",
+          "name": "Brenner"
+        },
+        {
+          "id": "330924",
+          "name": "Andrés Gómez"
+        }
+      ]
+    },
+    {
+      "round": 37,
+      "players": [
+        {
+          "id": "205464",
+          "name": "Léo Jardim"
+        },
+        {
+          "id": "312657",
+          "name": "Lucas Freitas"
+        },
+        {
+          "id": "285142",
+          "name": "Gabriel Pereira"
+        },
+        {
+          "id": "271473",
+          "name": "Santiago Sosa"
+        },
+        {
+          "id": "334756",
+          "name": "Cuiabano"
+        },
+        {
+          "id": "43711",
+          "name": "José Luis Rodríguez"
+        },
+        {
+          "id": "201717",
+          "name": "Thiago Mendes"
+        },
+        {
+          "id": "336485",
+          "name": "Alan Lescano"
+        },
+        {
+          "id": "257744",
+          "name": "Brenner"
+        },
+        {
+          "id": "330924",
+          "name": "Andrés Gómez"
+        },
+        {
+          "id": "292259",
+          "name": "Bruno Duarte"
+        }
+      ]
+    },
+    {
+      "round": 36,
+      "players": [
+        {
+          "id": "205464",
+          "name": "Léo Jardim"
+        },
+        {
+          "id": "337099",
+          "name": "Robert"
+        },
+        {
+          "id": "285142",
+          "name": "Gabriel Pereira"
+        },
+        {
+          "id": "271473",
+          "name": "Santiago Sosa"
+        },
+        {
+          "id": "334756",
+          "name": "Cuiabano"
+        },
+        {
+          "id": "234842",
+          "name": "Paulo Henrique"
+        },
+        {
+          "id": "201717",
+          "name": "Thiago Mendes"
+        },
+        {
+          "id": "336485",
+          "name": "Alan Lescano"
+        },
+        {
+          "id": "275941",
+          "name": "Facundo Colidio"
+        },
+        {
+          "id": "330924",
+          "name": "Andrés Gómez"
+        },
+        {
+          "id": "292259",
+          "name": "Bruno Duarte"
+        }
+      ]
+    },
+    {
+      "round": 35,
+      "players": [
+        {
+          "id": "205464",
+          "name": "Léo Jardim"
+        },
+        {
+          "id": "337099",
+          "name": "Robert"
+        },
+        {
+          "id": "317383",
+          "name": "Alan Saldivia"
+        },
+        {
+          "id": "334756",
+          "name": "Cuiabano"
+        },
+        {
+          "id": "43711",
+          "name": "José Luis Rodríguez"
+        },
+        {
+          "id": "271473",
+          "name": "Santiago Sosa"
+        },
+        {
+          "id": "201717",
+          "name": "Thiago Mendes"
+        },
+        {
+          "id": "336485",
+          "name": "Alan Lescano"
+        },
+        {
+          "id": "292259",
+          "name": "Bruno Duarte"
+        },
+        {
+          "id": "275941",
+          "name": "Facundo Colidio"
+        },
+        {
+          "id": "330924",
+          "name": "Andrés Gómez"
+        }
+      ]
+    }
+  ],
+  "3456": [
+    {
+      "round": 37,
+      "players": [
+        {
+          "id": "364880",
+          "name": "Pedro Luccas"
+        },
+        {
+          "id": "256018",
+          "name": "Jacy Maranhão"
+        },
+        {
+          "id": "319507",
+          "name": "Tiago"
+        },
+        {
+          "id": "243831",
+          "name": "Bruno Melo"
+        },
+        {
+          "id": "200826",
+          "name": "Tinga"
+        },
+        {
+          "id": "276240",
+          "name": "Nicolás Fonseca"
+        },
+        {
+          "id": "128368",
+          "name": "Sebastián Gómez"
+        },
+        {
+          "id": "188143",
+          "name": "Thiago Santos"
+        },
+        {
+          "id": "150215",
+          "name": "Josué Pesqueira"
+        },
+        {
+          "id": "216846",
+          "name": "Pedro Rocha"
+        },
+        {
+          "id": "236324",
+          "name": "Breno"
+        }
+      ]
+    },
+    {
+      "round": 36,
+      "players": [
+        {
+          "id": "364880",
+          "name": "Pedro Luccas"
+        },
+        {
+          "id": "124025",
+          "name": "Maicon"
+        },
+        {
+          "id": "243831",
+          "name": "Bruno Melo"
+        },
+        {
+          "id": "319507",
+          "name": "Tiago"
+        },
+        {
+          "id": "128368",
+          "name": "Sebastián Gómez"
+        },
+        {
+          "id": "188143",
+          "name": "Thiago Santos"
+        },
+        {
+          "id": "272437",
+          "name": "Felipe Jonatan"
+        },
+        {
+          "id": "200826",
+          "name": "Tinga"
+        },
+        {
+          "id": "150215",
+          "name": "Josué Pesqueira"
+        },
+        {
+          "id": "216846",
+          "name": "Pedro Rocha"
+        },
+        {
+          "id": "236324",
+          "name": "Breno"
+        }
+      ]
+    },
+    {
+      "round": 35,
+      "players": [
+        {
+          "id": "311037",
+          "name": "Pedro Rangel"
+        },
+        {
+          "id": "256018",
+          "name": "Jacy Maranhão"
+        },
+        {
+          "id": "319507",
+          "name": "Tiago"
+        },
+        {
+          "id": "243831",
+          "name": "Bruno Melo"
+        },
+        {
+          "id": "200826",
+          "name": "Tinga"
+        },
+        {
+          "id": "188143",
+          "name": "Thiago Santos"
+        },
+        {
+          "id": "128368",
+          "name": "Sebastián Gómez"
+        },
+        {
+          "id": "276240",
+          "name": "Nicolás Fonseca"
+        },
+        {
+          "id": "150215",
+          "name": "Josué Pesqueira"
+        },
+        {
+          "id": "216846",
+          "name": "Pedro Rocha"
+        },
+        {
+          "id": "236324",
+          "name": "Breno"
+        }
+      ]
+    },
+    {
+      "round": 34,
+      "players": [
+        {
+          "id": "364880",
+          "name": "Pedro Luccas"
+        },
+        {
+          "id": "256018",
+          "name": "Jacy Maranhão"
+        },
+        {
+          "id": "319507",
+          "name": "Tiago"
+        },
+        {
+          "id": "243831",
+          "name": "Bruno Melo"
+        },
+        {
+          "id": "200826",
+          "name": "Tinga"
+        },
+        {
+          "id": "276240",
+          "name": "Nicolás Fonseca"
+        },
+        {
+          "id": "128368",
+          "name": "Sebastián Gómez"
+        },
+        {
+          "id": "188143",
+          "name": "Thiago Santos"
+        },
+        {
+          "id": "150215",
+          "name": "Josué Pesqueira"
+        },
+        {
+          "id": "216846",
+          "name": "Pedro Rocha"
+        },
+        {
+          "id": "236324",
+          "name": "Breno"
+        }
+      ]
+    },
+    {
+      "round": 33,
+      "players": [
+        {
+          "id": "364880",
+          "name": "Pedro Luccas"
+        },
+        {
+          "id": "256018",
+          "name": "Jacy Maranhão"
+        },
+        {
+          "id": "319507",
+          "name": "Tiago"
+        },
+        {
+          "id": "243831",
+          "name": "Bruno Melo"
+        },
+        {
+          "id": "200826",
+          "name": "Tinga"
+        },
+        {
+          "id": "276240",
+          "name": "Nicolás Fonseca"
+        },
+        {
+          "id": "128368",
+          "name": "Sebastián Gómez"
+        },
+        {
+          "id": "188143",
+          "name": "Thiago Santos"
+        },
+        {
+          "id": "150215",
+          "name": "Josué Pesqueira"
+        },
+        {
+          "id": "216846",
+          "name": "Pedro Rocha"
+        },
+        {
+          "id": "236324",
+          "name": "Breno"
+        }
+      ]
+    }
+  ],
+  "3457": [
+    {
+      "round": 34,
+      "players": [
+        {
+          "id": "287941",
+          "name": "Lucas Arcanjo"
+        },
+        {
+          "id": "266676",
+          "name": "Luan Cândido"
+        },
+        {
+          "id": "271773",
+          "name": "Cacá"
+        },
+        {
+          "id": "252315",
+          "name": "Caique"
+        },
+        {
+          "id": "284450",
+          "name": "Jamerson"
+        },
+        {
+          "id": "315766",
+          "name": "Matheusinho"
+        },
+        {
+          "id": "218649",
+          "name": "Emmanuel Martínez"
+        },
+        {
+          "id": "269852",
+          "name": "Gabriel Baralhas"
+        },
+        {
+          "id": "218972",
+          "name": "Matheus"
+        },
+        {
+          "id": "256044",
+          "name": "Erick"
+        },
+        {
+          "id": "379359",
+          "name": "Renê"
+        }
+      ]
+    },
+    {
+      "round": 37,
+      "players": [
+        {
+          "id": "287941",
+          "name": "Lucas Arcanjo"
+        },
+        {
+          "id": "200206",
+          "name": "Emanuel Britez"
+        },
+        {
+          "id": "271773",
+          "name": "Cacá"
+        },
+        {
+          "id": "269915",
+          "name": "Ramon"
+        },
+        {
+          "id": "284450",
+          "name": "Jamerson"
+        },
+        {
+          "id": "218972",
+          "name": "Matheus"
+        },
+        {
+          "id": "252315",
+          "name": "Caique"
+        },
+        {
+          "id": "269852",
+          "name": "Gabriel Baralhas"
+        },
+        {
+          "id": "379359",
+          "name": "Renê"
+        },
+        {
+          "id": "379661",
+          "name": "Diego Tarzia"
+        },
+        {
+          "id": "256044",
+          "name": "Erick"
+        }
+      ]
+    },
+    {
+      "round": 35,
+      "players": [
+        {
+          "id": "287941",
+          "name": "Lucas Arcanjo"
+        },
+        {
+          "id": "200206",
+          "name": "Emanuel Britez"
+        },
+        {
+          "id": "271773",
+          "name": "Cacá"
+        },
+        {
+          "id": "284450",
+          "name": "Jamerson"
+        },
+        {
+          "id": "315766",
+          "name": "Matheusinho"
+        },
+        {
+          "id": "218972",
+          "name": "Matheus"
+        },
+        {
+          "id": "218649",
+          "name": "Emmanuel Martínez"
+        },
+        {
+          "id": "269852",
+          "name": "Gabriel Baralhas"
+        },
+        {
+          "id": "379359",
+          "name": "Renê"
+        },
+        {
+          "id": "379661",
+          "name": "Diego Tarzia"
+        },
+        {
+          "id": "256044",
+          "name": "Erick"
+        }
+      ]
+    },
+    {
+      "round": 33,
+      "players": [
+        {
+          "id": "287941",
+          "name": "Lucas Arcanjo"
+        },
+        {
+          "id": "271773",
+          "name": "Cacá"
+        },
+        {
+          "id": "402426",
+          "name": "Edenilson"
+        },
+        {
+          "id": "252315",
+          "name": "Caique"
+        },
+        {
+          "id": "200206",
+          "name": "Emanuel Britez"
+        },
+        {
+          "id": "402660",
+          "name": "Gean"
+        },
+        {
+          "id": "218649",
+          "name": "Emmanuel Martínez"
+        },
+        {
+          "id": "383950",
+          "name": "Zé Vitor"
+        },
+        {
+          "id": "379661",
+          "name": "Diego Tarzia"
+        },
+        {
+          "id": "256044",
+          "name": "Erick"
+        },
+        {
+          "id": "379359",
+          "name": "Renê"
+        }
+      ]
+    },
+    {
+      "round": 36,
+      "players": [
+        {
+          "id": "287941",
+          "name": "Lucas Arcanjo"
+        },
+        {
+          "id": "200206",
+          "name": "Emanuel Britez"
+        },
+        {
+          "id": "271773",
+          "name": "Cacá"
+        },
+        {
+          "id": "269915",
+          "name": "Ramon"
+        },
+        {
+          "id": "284450",
+          "name": "Jamerson"
+        },
+        {
+          "id": "218972",
+          "name": "Matheus"
+        },
+        {
+          "id": "218649",
+          "name": "Emmanuel Martínez"
+        },
+        {
+          "id": "269852",
+          "name": "Gabriel Baralhas"
+        },
+        {
+          "id": "379359",
+          "name": "Renê"
+        },
+        {
+          "id": "379661",
+          "name": "Diego Tarzia"
+        },
+        {
+          "id": "256044",
+          "name": "Erick"
+        }
+      ]
+    }
+  ],
+  "3458": [
+    {
+      "round": 35,
+      "players": [
+        {
+          "id": "322655",
+          "name": "Mycael"
+        },
+        {
+          "id": "270242",
+          "name": "Juan Felipe Aguirre"
+        },
+        {
+          "id": "309499",
+          "name": "Lucas Esquivel"
+        },
+        {
+          "id": "287688",
+          "name": "Gastón Benavídez"
+        },
+        {
+          "id": "94976",
+          "name": "Juan Portilla"
+        },
+        {
+          "id": "173351",
+          "name": "Jádson"
+        },
+        {
+          "id": "315789",
+          "name": "Filipinho"
+        },
+        {
+          "id": "197049",
+          "name": "Stiven Mendoza"
+        },
+        {
+          "id": "198761",
+          "name": "Gilberto"
+        },
+        {
+          "id": "296574",
+          "name": "Bruno Zapelli"
+        },
+        {
+          "id": "340596",
+          "name": "Kerwin Vargas"
+        }
+      ]
+    },
+    {
+      "round": 37,
+      "players": [
+        {
+          "id": "322655",
+          "name": "Mycael"
+        },
+        {
+          "id": "270242",
+          "name": "Juan Felipe Aguirre"
+        },
+        {
+          "id": "309499",
+          "name": "Lucas Esquivel"
+        },
+        {
+          "id": "360826",
+          "name": "Dantas"
+        },
+        {
+          "id": "361359",
+          "name": "João Cruz"
+        },
+        {
+          "id": "173351",
+          "name": "Jádson"
+        },
+        {
+          "id": "113352",
+          "name": "Luiz Gustavo"
+        },
+        {
+          "id": "197049",
+          "name": "Stiven Mendoza"
+        },
+        {
+          "id": "287688",
+          "name": "Gastón Benavídez"
+        },
+        {
+          "id": "340596",
+          "name": "Kerwin Vargas"
+        },
+        {
+          "id": "380327",
+          "name": "Leozinho"
+        }
+      ]
+    },
+    {
+      "round": 36,
+      "players": [
+        {
+          "id": "322655",
+          "name": "Mycael"
+        },
+        {
+          "id": "360826",
+          "name": "Dantas"
+        },
+        {
+          "id": "309499",
+          "name": "Lucas Esquivel"
+        },
+        {
+          "id": "381170",
+          "name": "Arthur Dias"
+        },
+        {
+          "id": "113352",
+          "name": "Luiz Gustavo"
+        },
+        {
+          "id": "173351",
+          "name": "Jádson"
+        },
+        {
+          "id": "197049",
+          "name": "Stiven Mendoza"
+        },
+        {
+          "id": "287688",
+          "name": "Gastón Benavídez"
+        },
+        {
+          "id": "340596",
+          "name": "Kerwin Vargas"
+        },
+        {
+          "id": "296574",
+          "name": "Bruno Zapelli"
+        },
+        {
+          "id": "380327",
+          "name": "Leozinho"
+        }
+      ]
+    },
+    {
+      "round": 34,
+      "players": [
+        {
+          "id": "322655",
+          "name": "Mycael"
+        },
+        {
+          "id": "270242",
+          "name": "Juan Felipe Aguirre"
+        },
+        {
+          "id": "381170",
+          "name": "Arthur Dias"
+        },
+        {
+          "id": "360826",
+          "name": "Dantas"
+        },
+        {
+          "id": "113352",
+          "name": "Luiz Gustavo"
+        },
+        {
+          "id": "173351",
+          "name": "Jádson"
+        },
+        {
+          "id": "309499",
+          "name": "Lucas Esquivel"
+        },
+        {
+          "id": "287688",
+          "name": "Gastón Benavídez"
+        },
+        {
+          "id": "268476",
+          "name": "Kevin Viveros"
+        },
+        {
+          "id": "340596",
+          "name": "Kerwin Vargas"
+        },
+        {
+          "id": "197049",
+          "name": "Stiven Mendoza"
+        }
+      ]
+    },
+    {
+      "round": 33,
+      "players": [
+        {
+          "id": "322655",
+          "name": "Mycael"
+        },
+        {
+          "id": "270242",
+          "name": "Juan Felipe Aguirre"
+        },
+        {
+          "id": "309499",
+          "name": "Lucas Esquivel"
+        },
+        {
+          "id": "381170",
+          "name": "Arthur Dias"
+        },
+        {
+          "id": "113352",
+          "name": "Luiz Gustavo"
+        },
+        {
+          "id": "94976",
+          "name": "Juan Portilla"
+        },
+        {
+          "id": "338881",
+          "name": "Leonardo Derik"
+        },
+        {
+          "id": "197049",
+          "name": "Stiven Mendoza"
+        },
+        {
+          "id": "268476",
+          "name": "Kevin Viveros"
+        },
+        {
+          "id": "361359",
+          "name": "João Cruz"
+        },
+        {
+          "id": "380327",
+          "name": "Leozinho"
+        }
+      ]
+    }
+  ],
+  "4936": [
+    {
+      "round": 34,
+      "players": [
+        {
+          "id": "206952",
+          "name": "Marcelo Rangel"
+        },
+        {
+          "id": "201793",
+          "name": "José Welison"
+        },
+        {
+          "id": "254447",
+          "name": "Duplexe Tchamba"
+        },
+        {
+          "id": "157743",
+          "name": "Marllon"
+        },
+        {
+          "id": "215815",
+          "name": "Marlon Lopes"
+        },
+        {
+          "id": "304826",
+          "name": "Marcelinho"
+        },
+        {
+          "id": "198362",
+          "name": "Patrick"
+        },
+        {
+          "id": "286532",
+          "name": "Leonel Picco"
+        },
+        {
+          "id": "301185",
+          "name": "Jajá"
+        },
+        {
+          "id": "359364",
+          "name": "David Francisco"
+        },
+        {
+          "id": "235385",
+          "name": "Gabriel Taliari"
+        }
+      ]
+    },
+    {
+      "round": 36,
+      "players": [
+        {
+          "id": "206952",
+          "name": "Marcelo Rangel"
+        },
+        {
+          "id": "201793",
+          "name": "José Welison"
+        },
+        {
+          "id": "254447",
+          "name": "Duplexe Tchamba"
+        },
+        {
+          "id": "319270",
+          "name": "Zé Ivaldo"
+        },
+        {
+          "id": "277092",
+          "name": "Mayk"
+        },
+        {
+          "id": "304826",
+          "name": "Marcelinho"
+        },
+        {
+          "id": "198362",
+          "name": "Patrick"
+        },
+        {
+          "id": "290028",
+          "name": "Edson Fernando"
+        },
+        {
+          "id": "301185",
+          "name": "Jajá"
+        },
+        {
+          "id": "359364",
+          "name": "David Francisco"
+        },
+        {
+          "id": "235385",
+          "name": "Gabriel Taliari"
+        }
+      ]
+    },
+    {
+      "round": 37,
+      "players": [
+        {
+          "id": "206952",
+          "name": "Marcelo Rangel"
+        },
+        {
+          "id": "201793",
+          "name": "José Welison"
+        },
+        {
+          "id": "254447",
+          "name": "Duplexe Tchamba"
+        },
+        {
+          "id": "319270",
+          "name": "Zé Ivaldo"
+        },
+        {
+          "id": "254464",
+          "name": "Antonio Galeano"
+        },
+        {
+          "id": "186832",
+          "name": "Yago Pikachu"
+        },
+        {
+          "id": "290028",
+          "name": "Edson Fernando"
+        },
+        {
+          "id": "286532",
+          "name": "Leonel Picco"
+        },
+        {
+          "id": "235385",
+          "name": "Gabriel Taliari"
+        },
+        {
+          "id": "359364",
+          "name": "David Francisco"
+        },
+        {
+          "id": "274517",
+          "name": "Gabriel Poveda"
+        }
+      ]
+    },
+    {
+      "round": 33,
+      "players": [
+        {
+          "id": "206952",
+          "name": "Marcelo Rangel"
+        },
+        {
+          "id": "254447",
+          "name": "Duplexe Tchamba"
+        },
+        {
+          "id": "157743",
+          "name": "Marllon"
+        },
+        {
+          "id": "215815",
+          "name": "Marlon Lopes"
+        },
+        {
+          "id": "304826",
+          "name": "Marcelinho"
+        },
+        {
+          "id": "201793",
+          "name": "José Welison"
+        },
+        {
+          "id": "198362",
+          "name": "Patrick"
+        },
+        {
+          "id": "286532",
+          "name": "Leonel Picco"
+        },
+        {
+          "id": "235385",
+          "name": "Gabriel Taliari"
+        },
+        {
+          "id": "301185",
+          "name": "Jajá"
+        },
+        {
+          "id": "359364",
+          "name": "David Francisco"
+        }
+      ]
+    },
+    {
+      "round": 35,
+      "players": [
+        {
+          "id": "206952",
+          "name": "Marcelo Rangel"
+        },
+        {
+          "id": "254447",
+          "name": "Duplexe Tchamba"
+        },
+        {
+          "id": "319270",
+          "name": "Zé Ivaldo"
+        },
+        {
+          "id": "201793",
+          "name": "José Welison"
+        },
+        {
+          "id": "277092",
+          "name": "Mayk"
+        },
+        {
+          "id": "304826",
+          "name": "Marcelinho"
+        },
+        {
+          "id": "198362",
+          "name": "Patrick"
+        },
+        {
+          "id": "286532",
+          "name": "Leonel Picco"
+        },
+        {
+          "id": "301185",
+          "name": "Jajá"
+        },
+        {
+          "id": "359364",
+          "name": "David Francisco"
+        },
+        {
+          "id": "235385",
+          "name": "Gabriel Taliari"
+        }
+      ]
+    }
+  ],
+  "6079": [
+    {
+      "round": 34,
+      "players": [
+        {
+          "id": "145092",
+          "name": "Tiago Volpi"
+        },
+        {
+          "id": "302225",
+          "name": "Guzmán Rodríguez"
+        },
+        {
+          "id": "334375",
+          "name": "Gustavo Marques"
+        },
+        {
+          "id": "229555",
+          "name": "Juninho Capixaba"
+        },
+        {
+          "id": "418512",
+          "name": "Ryan Augusto"
+        },
+        {
+          "id": "358167",
+          "name": "Wallace Yan"
+        },
+        {
+          "id": "307934",
+          "name": "Fabinho"
+        },
+        {
+          "id": "279941",
+          "name": "Ramires"
+        },
+        {
+          "id": "199680",
+          "name": "Eduardo Sasha"
+        },
+        {
+          "id": "333314",
+          "name": "Henry Mosquera"
+        },
+        {
+          "id": "248584",
+          "name": "Lucas Barbosa"
+        }
+      ]
+    },
+    {
+      "round": 37,
+      "players": [
+        {
+          "id": "145092",
+          "name": "Tiago Volpi"
+        },
+        {
+          "id": "334375",
+          "name": "Gustavo Marques"
+        },
+        {
+          "id": "257335",
+          "name": "Alix Vinicius"
+        },
+        {
+          "id": "229555",
+          "name": "Juninho Capixaba"
+        },
+        {
+          "id": "418512",
+          "name": "Ryan Augusto"
+        },
+        {
+          "id": "307934",
+          "name": "Fabinho"
+        },
+        {
+          "id": "357358",
+          "name": "Gustavinho"
+        },
+        {
+          "id": "279941",
+          "name": "Ramires"
+        },
+        {
+          "id": "287035",
+          "name": "Isidro Pitta"
+        },
+        {
+          "id": "267902",
+          "name": "Fernando"
+        },
+        {
+          "id": "248584",
+          "name": "Lucas Barbosa"
+        }
+      ]
+    },
+    {
+      "round": 36,
+      "players": [
+        {
+          "id": "145092",
+          "name": "Tiago Volpi"
+        },
+        {
+          "id": "334375",
+          "name": "Gustavo Marques"
+        },
+        {
+          "id": "257335",
+          "name": "Alix Vinicius"
+        },
+        {
+          "id": "229555",
+          "name": "Juninho Capixaba"
+        },
+        {
+          "id": "418512",
+          "name": "Ryan Augusto"
+        },
+        {
+          "id": "358167",
+          "name": "Wallace Yan"
+        },
+        {
+          "id": "307934",
+          "name": "Fabinho"
+        },
+        {
+          "id": "279941",
+          "name": "Ramires"
+        },
+        {
+          "id": "199680",
+          "name": "Eduardo Sasha"
+        },
+        {
+          "id": "333314",
+          "name": "Henry Mosquera"
+        },
+        {
+          "id": "248584",
+          "name": "Lucas Barbosa"
+        }
+      ]
+    },
+    {
+      "round": 35,
+      "players": [
+        {
+          "id": "145092",
+          "name": "Tiago Volpi"
+        },
+        {
+          "id": "302225",
+          "name": "Guzmán Rodríguez"
+        },
+        {
+          "id": "334375",
+          "name": "Gustavo Marques"
+        },
+        {
+          "id": "229555",
+          "name": "Juninho Capixaba"
+        },
+        {
+          "id": "253486",
+          "name": "Agustín Sant'Anna"
+        },
+        {
+          "id": "358167",
+          "name": "Wallace Yan"
+        },
+        {
+          "id": "307934",
+          "name": "Fabinho"
+        },
+        {
+          "id": "279941",
+          "name": "Ramires"
+        },
+        {
+          "id": "199680",
+          "name": "Eduardo Sasha"
+        },
+        {
+          "id": "267902",
+          "name": "Fernando"
+        },
+        {
+          "id": "335360",
+          "name": "José Herrera"
+        }
+      ]
+    },
+    {
+      "round": 33,
+      "players": [
+        {
+          "id": "239368",
+          "name": "Cleiton"
+        },
+        {
+          "id": "302225",
+          "name": "Guzmán Rodríguez"
+        },
+        {
+          "id": "257335",
+          "name": "Alix Vinicius"
+        },
+        {
+          "id": "229555",
+          "name": "Juninho Capixaba"
+        },
+        {
+          "id": "418512",
+          "name": "Ryan Augusto"
+        },
+        {
+          "id": "358167",
+          "name": "Wallace Yan"
+        },
+        {
+          "id": "279941",
+          "name": "Ramires"
+        },
+        {
+          "id": "307934",
+          "name": "Fabinho"
+        },
+        {
+          "id": "199680",
+          "name": "Eduardo Sasha"
+        },
+        {
+          "id": "267902",
+          "name": "Fernando"
+        },
+        {
+          "id": "248584",
+          "name": "Lucas Barbosa"
+        }
+      ]
+    }
+  ],
+  "6086": [
+    {
+      "round": 37,
+      "players": [
+        {
+          "id": "228401",
+          "name": "Gabriel Batista"
+        },
+        {
+          "id": "319530",
+          "name": "Arthur Chaves"
+        },
+        {
+          "id": "236098",
+          "name": "Kaio"
+        },
+        {
+          "id": "199734",
+          "name": "Alex Telles"
+        },
+        {
+          "id": "268700",
+          "name": "Vitinho"
+        },
+        {
+          "id": "297056",
+          "name": "Cristian Medina"
+        },
+        {
+          "id": "398719",
+          "name": "Victor Hugo"
+        },
+        {
+          "id": "306764",
+          "name": "Danilo Santos"
+        },
+        {
+          "id": "202374",
+          "name": "Tiquinho Soares"
+        },
+        {
+          "id": "379785",
+          "name": "Álvaro Montoro"
+        },
+        {
+          "id": "314841",
+          "name": "Matheus Martins"
+        }
+      ]
+    },
+    {
+      "round": 34,
+      "players": [
+        {
+          "id": "228401",
+          "name": "Gabriel Batista"
+        },
+        {
+          "id": "411648",
+          "name": "Gabriel Justino"
+        },
+        {
+          "id": "170362",
+          "name": "Fernando Marçal"
+        },
+        {
+          "id": "245291",
+          "name": "Nahuel Ferraresi"
+        },
+        {
+          "id": "297056",
+          "name": "Cristian Medina"
+        },
+        {
+          "id": "196849",
+          "name": "Edenilson"
+        },
+        {
+          "id": "398719",
+          "name": "Victor Hugo"
+        },
+        {
+          "id": "252544",
+          "name": "Paulo Victor"
+        },
+        {
+          "id": "268700",
+          "name": "Vitinho"
+        },
+        {
+          "id": "202374",
+          "name": "Tiquinho Soares"
+        },
+        {
+          "id": "272224",
+          "name": "Danilo"
+        }
+      ]
+    },
+    {
+      "round": 36,
+      "players": [
+        {
+          "id": "228401",
+          "name": "Gabriel Batista"
+        },
+        {
+          "id": "411648",
+          "name": "Gabriel Justino"
+        },
+        {
+          "id": "170362",
+          "name": "Fernando Marçal"
+        },
+        {
+          "id": "245291",
+          "name": "Nahuel Ferraresi"
+        },
+        {
+          "id": "297056",
+          "name": "Cristian Medina"
+        },
+        {
+          "id": "143883",
+          "name": "Allan"
+        },
+        {
+          "id": "199734",
+          "name": "Alex Telles"
+        },
+        {
+          "id": "268700",
+          "name": "Vitinho"
+        },
+        {
+          "id": "202374",
+          "name": "Tiquinho Soares"
+        },
+        {
+          "id": "314841",
+          "name": "Matheus Martins"
+        },
+        {
+          "id": "176733",
+          "name": "Hakim Ziyech"
+        }
+      ]
+    },
+    {
+      "round": 35,
+      "players": [
+        {
+          "id": "228401",
+          "name": "Gabriel Batista"
+        },
+        {
+          "id": "411648",
+          "name": "Gabriel Justino"
+        },
+        {
+          "id": "170362",
+          "name": "Fernando Marçal"
+        },
+        {
+          "id": "319530",
+          "name": "Arthur Chaves"
+        },
+        {
+          "id": "199734",
+          "name": "Alex Telles"
+        },
+        {
+          "id": "268700",
+          "name": "Vitinho"
+        },
+        {
+          "id": "398719",
+          "name": "Victor Hugo"
+        },
+        {
+          "id": "297056",
+          "name": "Cristian Medina"
+        },
+        {
+          "id": "196849",
+          "name": "Edenilson"
+        },
+        {
+          "id": "202374",
+          "name": "Tiquinho Soares"
+        },
+        {
+          "id": "314841",
+          "name": "Matheus Martins"
+        }
+      ]
+    },
+    {
+      "round": 33,
+      "players": [
+        {
+          "id": "228401",
+          "name": "Gabriel Batista"
+        },
+        {
+          "id": "170362",
+          "name": "Fernando Marçal"
+        },
+        {
+          "id": "245291",
+          "name": "Nahuel Ferraresi"
+        },
+        {
+          "id": "199734",
+          "name": "Alex Telles"
+        },
+        {
+          "id": "268700",
+          "name": "Vitinho"
+        },
+        {
+          "id": "297056",
+          "name": "Cristian Medina"
+        },
+        {
+          "id": "398719",
+          "name": "Victor Hugo"
+        },
+        {
+          "id": "297039",
+          "name": "Domingos"
+        },
+        {
+          "id": "224103",
+          "name": "Arthur Cabral"
+        },
+        {
+          "id": "314841",
+          "name": "Matheus Martins"
+        },
+        {
+          "id": "176733",
+          "name": "Hakim Ziyech"
+        }
+      ]
+    }
+  ],
+  "6273": [
+    {
+      "round": 34,
+      "players": [
+        {
+          "id": "317014",
+          "name": "Gabriel Grando"
+        },
+        {
+          "id": "146109",
+          "name": "Wálter Kannemann"
+        },
+        {
+          "id": "314603",
+          "name": "Gustavo Martins"
+        },
+        {
+          "id": "303030",
+          "name": "Erick Noriega"
+        },
+        {
+          "id": "399092",
+          "name": "Pedro Gabriel"
+        },
+        {
+          "id": "185994",
+          "name": "Marcos Rocha"
+        },
+        {
+          "id": "213879",
+          "name": "Dodi"
+        },
+        {
+          "id": "238449",
+          "name": "Mathías Villasanti"
+        },
+        {
+          "id": "95558",
+          "name": "Caio Paulista"
+        },
+        {
+          "id": "287664",
+          "name": "Mateus Tetê"
+        },
+        {
+          "id": "187100",
+          "name": "Martin Braithwaite"
+        }
+      ]
+    },
+    {
+      "round": 33,
+      "players": [
+        {
+          "id": "198983",
+          "name": "Weverton"
+        },
+        {
+          "id": "199101",
+          "name": "Fabián Balbuena"
+        },
+        {
+          "id": "383983",
+          "name": "Wallace"
+        },
+        {
+          "id": "314603",
+          "name": "Gustavo Martins"
+        },
+        {
+          "id": "238449",
+          "name": "Mathías Villasanti"
+        },
+        {
+          "id": "303030",
+          "name": "Erick Noriega"
+        },
+        {
+          "id": "229121",
+          "name": "Marlon"
+        },
+        {
+          "id": "213260",
+          "name": "João Pedro"
+        },
+        {
+          "id": "252576",
+          "name": "Carlos Vinícius"
+        },
+        {
+          "id": "269079",
+          "name": "Francis Amuzu"
+        },
+        {
+          "id": "286714",
+          "name": "José Enamorado"
+        }
+      ]
+    },
+    {
+      "round": 35,
+      "players": [
+        {
+          "id": "198983",
+          "name": "Weverton"
+        },
+        {
+          "id": "199101",
+          "name": "Fabián Balbuena"
+        },
+        {
+          "id": "383983",
+          "name": "Wallace"
+        },
+        {
+          "id": "314603",
+          "name": "Gustavo Martins"
+        },
+        {
+          "id": "213879",
+          "name": "Dodi"
+        },
+        {
+          "id": "303030",
+          "name": "Erick Noriega"
+        },
+        {
+          "id": "229121",
+          "name": "Marlon"
+        },
+        {
+          "id": "213260",
+          "name": "João Pedro"
+        },
+        {
+          "id": "252576",
+          "name": "Carlos Vinícius"
+        },
+        {
+          "id": "269079",
+          "name": "Francis Amuzu"
+        },
+        {
+          "id": "24388",
+          "name": "Cristian Pavón"
+        }
+      ]
+    },
+    {
+      "round": 36,
+      "players": [
+        {
+          "id": "198983",
+          "name": "Weverton"
+        },
+        {
+          "id": "146109",
+          "name": "Wálter Kannemann"
+        },
+        {
+          "id": "383983",
+          "name": "Wallace"
+        },
+        {
+          "id": "303030",
+          "name": "Erick Noriega"
+        },
+        {
+          "id": "229121",
+          "name": "Marlon"
+        },
+        {
+          "id": "358811",
+          "name": "Diego Caito"
+        },
+        {
+          "id": "213879",
+          "name": "Dodi"
+        },
+        {
+          "id": "238449",
+          "name": "Mathías Villasanti"
+        },
+        {
+          "id": "269079",
+          "name": "Francis Amuzu"
+        },
+        {
+          "id": "24388",
+          "name": "Cristian Pavón"
+        },
+        {
+          "id": "252576",
+          "name": "Carlos Vinícius"
+        }
+      ]
+    },
+    {
+      "round": 37,
+      "players": [
+        {
+          "id": "198983",
+          "name": "Weverton"
+        },
+        {
+          "id": "199101",
+          "name": "Fabián Balbuena"
+        },
+        {
+          "id": "383983",
+          "name": "Wallace"
+        },
+        {
+          "id": "314603",
+          "name": "Gustavo Martins"
+        },
+        {
+          "id": "238449",
+          "name": "Mathías Villasanti"
+        },
+        {
+          "id": "213879",
+          "name": "Dodi"
+        },
+        {
+          "id": "229121",
+          "name": "Marlon"
+        },
+        {
+          "id": "213260",
+          "name": "João Pedro"
+        },
+        {
+          "id": "252576",
+          "name": "Carlos Vinícius"
+        },
+        {
+          "id": "269079",
+          "name": "Francis Amuzu"
+        },
+        {
+          "id": "24388",
+          "name": "Cristian Pavón"
+        }
+      ]
+    }
+  ],
+  "7632": [
+    {
+      "round": 33,
+      "players": [
+        {
+          "id": "318191",
+          "name": "Gabriel Delfim"
+        },
+        {
+          "id": "220747",
+          "name": "Lyanco"
+        },
+        {
+          "id": "398934",
+          "name": "Vitão"
+        },
+        {
+          "id": "245858",
+          "name": "Renan Lodi"
+        },
+        {
+          "id": "304699",
+          "name": "Natanael"
+        },
+        {
+          "id": "334382",
+          "name": "Victor Hugo"
+        },
+        {
+          "id": "307756",
+          "name": "Kevin Castaño"
+        },
+        {
+          "id": "262111",
+          "name": "Alan Franco"
+        },
+        {
+          "id": "286703",
+          "name": "Reiner"
+        },
+        {
+          "id": "268472",
+          "name": "Igor Gomes"
+        },
+        {
+          "id": "205074",
+          "name": "Gustavo Scarpa"
+        }
+      ]
+    },
+    {
+      "round": 37,
+      "players": [
+        {
+          "id": "223953",
+          "name": "Éverson"
+        },
+        {
+          "id": "268693",
+          "name": "Ruan"
+        },
+        {
+          "id": "398934",
+          "name": "Vitão"
+        },
+        {
+          "id": "245858",
+          "name": "Renan Lodi"
+        },
+        {
+          "id": "304699",
+          "name": "Natanael"
+        },
+        {
+          "id": "161559",
+          "name": "Fred"
+        },
+        {
+          "id": "307756",
+          "name": "Kevin Castaño"
+        },
+        {
+          "id": "262111",
+          "name": "Alan Franco"
+        },
+        {
+          "id": "334382",
+          "name": "Victor Hugo"
+        },
+        {
+          "id": "158272",
+          "name": "Bernard"
+        },
+        {
+          "id": "252197",
+          "name": "Tomás Cuello"
+        }
+      ]
+    },
+    {
+      "round": 36,
+      "players": [
+        {
+          "id": "223953",
+          "name": "Éverson"
+        },
+        {
+          "id": "268693",
+          "name": "Ruan"
+        },
+        {
+          "id": "234015",
+          "name": "Léo Duarte"
+        },
+        {
+          "id": "361299",
+          "name": "Tomás Pérez"
+        },
+        {
+          "id": "245858",
+          "name": "Renan Lodi"
+        },
+        {
+          "id": "304699",
+          "name": "Natanael"
+        },
+        {
+          "id": "307756",
+          "name": "Kevin Castaño"
+        },
+        {
+          "id": "417570",
+          "name": "Mamady Cissé"
+        },
+        {
+          "id": "252197",
+          "name": "Tomás Cuello"
+        },
+        {
+          "id": "158272",
+          "name": "Bernard"
+        },
+        {
+          "id": "302628",
+          "name": "Thiago Borbas"
+        }
+      ]
+    },
+    {
+      "round": 35,
+      "players": [
+        {
+          "id": "223953",
+          "name": "Éverson"
+        },
+        {
+          "id": "268693",
+          "name": "Ruan"
+        },
+        {
+          "id": "234015",
+          "name": "Léo Duarte"
+        },
+        {
+          "id": "245858",
+          "name": "Renan Lodi"
+        },
+        {
+          "id": "304699",
+          "name": "Natanael"
+        },
+        {
+          "id": "161559",
+          "name": "Fred"
+        },
+        {
+          "id": "307756",
+          "name": "Kevin Castaño"
+        },
+        {
+          "id": "268472",
+          "name": "Igor Gomes"
+        },
+        {
+          "id": "215934",
+          "name": "Mateo Casierra"
+        },
+        {
+          "id": "158272",
+          "name": "Bernard"
+        },
+        {
+          "id": "252197",
+          "name": "Tomás Cuello"
+        }
+      ]
+    },
+    {
+      "round": 34,
+      "players": [
+        {
+          "id": "223953",
+          "name": "Éverson"
+        },
+        {
+          "id": "234015",
+          "name": "Léo Duarte"
+        },
+        {
+          "id": "398934",
+          "name": "Vitão"
+        },
+        {
+          "id": "417569",
+          "name": "Kauã Pascini"
+        },
+        {
+          "id": "256560",
+          "name": "Ángelo Preciado"
+        },
+        {
+          "id": "336386",
+          "name": "Alexsander"
+        },
+        {
+          "id": "417570",
+          "name": "Mamady Cissé"
+        },
+        {
+          "id": "361299",
+          "name": "Tomás Pérez"
+        },
+        {
+          "id": "417568",
+          "name": "Cauã Soares"
+        },
+        {
+          "id": "178349",
+          "name": "Dudu"
+        },
+        {
+          "id": "205074",
+          "name": "Gustavo Scarpa"
+        }
+      ]
+    }
+  ],
+  "9169": [
+    {
+      "round": 36,
+      "players": [
+        {
+          "id": "196851",
+          "name": "Walter"
+        },
+        {
+          "id": "233888",
+          "name": "Lucas Oliveira"
+        },
+        {
+          "id": "250899",
+          "name": "João Victor"
+        },
+        {
+          "id": "115379",
+          "name": "Reinaldo"
+        },
+        {
+          "id": "299967",
+          "name": "Igor Marques"
+        },
+        {
+          "id": "290092",
+          "name": "José Aldo"
+        },
+        {
+          "id": "325101",
+          "name": "Denilson"
+        },
+        {
+          "id": "250388",
+          "name": "Alesson"
+        },
+        {
+          "id": "269848",
+          "name": "Wallison Luiz"
+        },
+        {
+          "id": "314915",
+          "name": "Bruno Santos"
+        },
+        {
+          "id": "174782",
+          "name": "Carlos Eduardo"
+        }
+      ]
+    },
+    {
+      "round": 37,
+      "players": [
+        {
+          "id": "196851",
+          "name": "Walter"
+        },
+        {
+          "id": "233888",
+          "name": "Lucas Oliveira"
+        },
+        {
+          "id": "250899",
+          "name": "João Victor"
+        },
+        {
+          "id": "115379",
+          "name": "Reinaldo"
+        },
+        {
+          "id": "299967",
+          "name": "Igor Marques"
+        },
+        {
+          "id": "174782",
+          "name": "Carlos Eduardo"
+        },
+        {
+          "id": "325101",
+          "name": "Denilson"
+        },
+        {
+          "id": "203715",
+          "name": "Neto Moura"
+        },
+        {
+          "id": "201623",
+          "name": "Zé Roberto"
+        },
+        {
+          "id": "250388",
+          "name": "Alesson"
+        },
+        {
+          "id": "94310",
+          "name": "Edson Carioca"
+        }
+      ]
+    },
+    {
+      "round": 35,
+      "players": [
+        {
+          "id": "196851",
+          "name": "Walter"
+        },
+        {
+          "id": "233888",
+          "name": "Lucas Oliveira"
+        },
+        {
+          "id": "250899",
+          "name": "João Victor"
+        },
+        {
+          "id": "115379",
+          "name": "Reinaldo"
+        },
+        {
+          "id": "299967",
+          "name": "Igor Marques"
+        },
+        {
+          "id": "252610",
+          "name": "Shaylon"
+        },
+        {
+          "id": "325101",
+          "name": "Denilson"
+        },
+        {
+          "id": "203715",
+          "name": "Neto Moura"
+        },
+        {
+          "id": "314915",
+          "name": "Bruno Santos"
+        },
+        {
+          "id": "250388",
+          "name": "Alesson"
+        },
+        {
+          "id": "218974",
+          "name": "Carlos Eduardo"
+        }
+      ]
+    },
+    {
+      "round": 33,
+      "players": [
+        {
+          "id": "196851",
+          "name": "Walter"
+        },
+        {
+          "id": "270797",
+          "name": "Willian Machado"
+        },
+        {
+          "id": "250899",
+          "name": "João Victor"
+        },
+        {
+          "id": "115379",
+          "name": "Reinaldo"
+        },
+        {
+          "id": "299967",
+          "name": "Igor Marques"
+        },
+        {
+          "id": "174782",
+          "name": "Carlos Eduardo"
+        },
+        {
+          "id": "203715",
+          "name": "Neto Moura"
+        },
+        {
+          "id": "269848",
+          "name": "Wallison Luiz"
+        },
+        {
+          "id": "314915",
+          "name": "Bruno Santos"
+        },
+        {
+          "id": "250388",
+          "name": "Alesson"
+        },
+        {
+          "id": "94310",
+          "name": "Edson Carioca"
+        }
+      ]
+    },
+    {
+      "round": 34,
+      "players": [
+        {
+          "id": "196851",
+          "name": "Walter"
+        },
+        {
+          "id": "233888",
+          "name": "Lucas Oliveira"
+        },
+        {
+          "id": "250899",
+          "name": "João Victor"
+        },
+        {
+          "id": "115379",
+          "name": "Reinaldo"
+        },
+        {
+          "id": "299967",
+          "name": "Igor Marques"
+        },
+        {
+          "id": "174782",
+          "name": "Carlos Eduardo"
+        },
+        {
+          "id": "203715",
+          "name": "Neto Moura"
+        },
+        {
+          "id": "325101",
+          "name": "Denilson"
+        },
+        {
+          "id": "205448",
+          "name": "André Luis"
+        },
+        {
+          "id": "250388",
+          "name": "Alesson"
+        },
+        {
+          "id": "252610",
+          "name": "Shaylon"
+        }
+      ]
+    }
+  ],
+  "9318": [
+    {
+      "round": 37,
+      "players": [
+        {
+          "id": "269645",
+          "name": "Matheus"
+        },
+        {
+          "id": "319649",
+          "name": "Eduardo Doma"
+        },
+        {
+          "id": "338663",
+          "name": "Kauan"
+        },
+        {
+          "id": "250918",
+          "name": "Victor Caetano"
+        },
+        {
+          "id": "396967",
+          "name": "David"
+        },
+        {
+          "id": "285089",
+          "name": "Camilo"
+        },
+        {
+          "id": "236283",
+          "name": "Bruno Pacheco"
+        },
+        {
+          "id": "285446",
+          "name": "Heitor"
+        },
+        {
+          "id": "3108270",
+          "name": "Túlio Eduardo Silva De Oliveira"
+        },
+        {
+          "id": "140012",
+          "name": "Giovanni Augusto"
+        },
+        {
+          "id": "287768",
+          "name": "Max"
+        }
+      ]
+    },
+    {
+      "round": 36,
+      "players": [
+        {
+          "id": "338662",
+          "name": "Gabriel Werner"
+        },
+        {
+          "id": "319649",
+          "name": "Eduardo Doma"
+        },
+        {
+          "id": "338663",
+          "name": "Kauan"
+        },
+        {
+          "id": "250918",
+          "name": "Victor Caetano"
+        },
+        {
+          "id": "236283",
+          "name": "Bruno Pacheco"
+        },
+        {
+          "id": "285446",
+          "name": "Heitor"
+        },
+        {
+          "id": "396967",
+          "name": "David"
+        },
+        {
+          "id": "285089",
+          "name": "Camilo"
+        },
+        {
+          "id": "287768",
+          "name": "Max"
+        },
+        {
+          "id": "234012",
+          "name": "Bruno"
+        },
+        {
+          "id": "3108270",
+          "name": "Túlio Eduardo Silva De Oliveira"
+        }
+      ]
+    },
+    {
+      "round": 33,
+      "players": [
+        {
+          "id": "276217",
+          "name": "Anderson Paixão"
+        },
+        {
+          "id": "302533",
+          "name": "João Paulo"
+        },
+        {
+          "id": "338663",
+          "name": "Kauan"
+        },
+        {
+          "id": "236283",
+          "name": "Bruno Pacheco"
+        },
+        {
+          "id": "234012",
+          "name": "Bruno"
+        },
+        {
+          "id": "396967",
+          "name": "David"
+        },
+        {
+          "id": "157066",
+          "name": "Bruno Matias"
+        },
+        {
+          "id": "301225",
+          "name": "Fernando"
+        },
+        {
+          "id": "64671",
+          "name": "Marcinho"
+        },
+        {
+          "id": "121921",
+          "name": "Yannick Bolasie"
+        },
+        {
+          "id": "140012",
+          "name": "Giovanni Augusto"
+        }
+      ]
+    },
+    {
+      "round": 34,
+      "players": [
+        {
+          "id": "276217",
+          "name": "Anderson Paixão"
+        },
+        {
+          "id": "319649",
+          "name": "Eduardo Doma"
+        },
+        {
+          "id": "338663",
+          "name": "Kauan"
+        },
+        {
+          "id": "236283",
+          "name": "Bruno Pacheco"
+        },
+        {
+          "id": "285446",
+          "name": "Heitor"
+        },
+        {
+          "id": "140012",
+          "name": "Giovanni Augusto"
+        },
+        {
+          "id": "202554",
+          "name": "Yago Felipe"
+        },
+        {
+          "id": "285089",
+          "name": "Camilo"
+        },
+        {
+          "id": "3108270",
+          "name": "Túlio Eduardo Silva De Oliveira"
+        },
+        {
+          "id": "121921",
+          "name": "Yannick Bolasie"
+        },
+        {
+          "id": "64671",
+          "name": "Marcinho"
+        }
+      ]
+    },
+    {
+      "round": 35,
+      "players": [
+        {
+          "id": "338662",
+          "name": "Gabriel Werner"
+        },
+        {
+          "id": "338663",
+          "name": "Kauan"
+        },
+        {
+          "id": "319649",
+          "name": "Eduardo Doma"
+        },
+        {
+          "id": "301225",
+          "name": "Fernando"
+        },
+        {
+          "id": "234012",
+          "name": "Bruno"
+        },
+        {
+          "id": "140012",
+          "name": "Giovanni Augusto"
+        },
+        {
+          "id": "396967",
+          "name": "David"
+        },
+        {
+          "id": "285089",
+          "name": "Camilo"
+        },
+        {
+          "id": "3108270",
+          "name": "Túlio Eduardo Silva De Oliveira"
+        },
+        {
+          "id": "287368",
+          "name": "Dylan Borrero"
+        },
+        {
+          "id": "287768",
+          "name": "Max"
+        }
+      ]
+    }
+  ],
+  "9967": [
+    {
+      "round": 34,
+      "players": [
+        {
+          "id": "224106",
+          "name": "Ronaldo"
+        },
+        {
+          "id": "252973",
+          "name": "Kanu"
+        },
+        {
+          "id": "219090",
+          "name": "David Duarte"
+        },
+        {
+          "id": "304757",
+          "name": "Luciano Juba"
+        },
+        {
+          "id": "334243",
+          "name": "Marcos Victor"
+        },
+        {
+          "id": "199017",
+          "name": "Éverton Ribeiro"
+        },
+        {
+          "id": "285757",
+          "name": "Nicolás Acevedo"
+        },
+        {
+          "id": "253796",
+          "name": "Erick"
+        },
+        {
+          "id": "318291",
+          "name": "Alejo Veliz"
+        },
+        {
+          "id": "266664",
+          "name": "Rodrigo Nestor"
+        },
+        {
+          "id": "124439",
+          "name": "Cristian Olivera"
+        }
+      ]
+    },
+    {
+      "round": 37,
+      "players": [
+        {
+          "id": "224106",
+          "name": "Ronaldo"
+        },
+        {
+          "id": "252973",
+          "name": "Kanu"
+        },
+        {
+          "id": "219090",
+          "name": "David Duarte"
+        },
+        {
+          "id": "304757",
+          "name": "Luciano Juba"
+        },
+        {
+          "id": "381149",
+          "name": "Román Gómez"
+        },
+        {
+          "id": "299932",
+          "name": "Caio Alexandre"
+        },
+        {
+          "id": "266664",
+          "name": "Rodrigo Nestor"
+        },
+        {
+          "id": "269910",
+          "name": "Jean Lucas"
+        },
+        {
+          "id": "318291",
+          "name": "Alejo Veliz"
+        },
+        {
+          "id": "333907",
+          "name": "Erick Pulga"
+        },
+        {
+          "id": "124439",
+          "name": "Cristian Olivera"
+        }
+      ]
+    },
+    {
+      "round": 36,
+      "players": [
+        {
+          "id": "224106",
+          "name": "Ronaldo"
+        },
+        {
+          "id": "252973",
+          "name": "Kanu"
+        },
+        {
+          "id": "219090",
+          "name": "David Duarte"
+        },
+        {
+          "id": "304757",
+          "name": "Luciano Juba"
+        },
+        {
+          "id": "334243",
+          "name": "Marcos Victor"
+        },
+        {
+          "id": "285757",
+          "name": "Nicolás Acevedo"
+        },
+        {
+          "id": "266664",
+          "name": "Rodrigo Nestor"
+        },
+        {
+          "id": "253796",
+          "name": "Erick"
+        },
+        {
+          "id": "318291",
+          "name": "Alejo Veliz"
+        },
+        {
+          "id": "333907",
+          "name": "Erick Pulga"
+        },
+        {
+          "id": "124439",
+          "name": "Cristian Olivera"
+        }
+      ]
+    },
+    {
+      "round": 35,
+      "players": [
+        {
+          "id": "224106",
+          "name": "Ronaldo"
+        },
+        {
+          "id": "252973",
+          "name": "Kanu"
+        },
+        {
+          "id": "219090",
+          "name": "David Duarte"
+        },
+        {
+          "id": "304757",
+          "name": "Luciano Juba"
+        },
+        {
+          "id": "334243",
+          "name": "Marcos Victor"
+        },
+        {
+          "id": "285757",
+          "name": "Nicolás Acevedo"
+        },
+        {
+          "id": "253796",
+          "name": "Erick"
+        },
+        {
+          "id": "266664",
+          "name": "Rodrigo Nestor"
+        },
+        {
+          "id": "269910",
+          "name": "Jean Lucas"
+        },
+        {
+          "id": "318291",
+          "name": "Alejo Veliz"
+        },
+        {
+          "id": "333907",
+          "name": "Erick Pulga"
+        }
+      ]
+    },
+    {
+      "round": 33,
+      "players": [
+        {
+          "id": "224106",
+          "name": "Ronaldo"
+        },
+        {
+          "id": "219090",
+          "name": "David Duarte"
+        },
+        {
+          "id": "294932",
+          "name": "Marco Moreno"
+        },
+        {
+          "id": "334243",
+          "name": "Marcos Victor"
+        },
+        {
+          "id": "304757",
+          "name": "Luciano Juba"
+        },
+        {
+          "id": "124439",
+          "name": "Cristian Olivera"
+        },
+        {
+          "id": "285757",
+          "name": "Nicolás Acevedo"
+        },
+        {
+          "id": "266664",
+          "name": "Rodrigo Nestor"
+        },
+        {
+          "id": "269910",
+          "name": "Jean Lucas"
+        },
+        {
+          "id": "333907",
+          "name": "Erick Pulga"
+        },
+        {
+          "id": "318291",
+          "name": "Alejo Veliz"
+        }
+      ]
+    }
+  ]
+}
