@@ -42,7 +42,7 @@ Os comandos equivalentes sem npm, com dependências instaladas, são `node serve
 
 ## Uso
 
-- **Simular** abre o placar editável de uma partida. Os botões +/− e os campos numéricos alteram a classificação imediatamente. Várias partidas podem ser simuladas juntas, inclusive antes do início.
+- **Simular** abre o placar editável de uma partida. A simulação é iniciada no placar real mais recente. Os botões +/− e os campos numéricos alteram a classificação imediatamente, sem permitir placar abaixo do real atual. O botão − fica desabilitado no limite do placar real; a mesma proteção vale para digitação e para novos gols reais recebidos durante a simulação. Várias partidas podem ser simuladas juntas, inclusive antes do início.
 - **Restaurar** remove uma alteração individual; **Restaurar todos os placares reais** encerra a simulação e mostra os resultados reais mais recentes.
 - Os resultados reais continuam atualizando durante as simulações. Nunca sobrescrevem um placar simulado.
 - Clique no nome de um clube para consultar seus onze titulares e os indicadores. Sem escalação oficial aparece **PENDENTE**. Não se presume motivo de ausência.
@@ -101,7 +101,7 @@ npm test
 npm run build
 ```
 
-55 testes automatizados cobrem classificação, cenários coletivos, Grêmio/Mirassol, redistribuição de vagas, desempates, não acumulação de pontos, gol/anulação, não duplicação de eventos, separação real/simulado, escalações pendentes, IDs, titulares, limiar de três jogos, cache, falha temporária e HTTP 429.
+58 testes automatizados cobrem classificação, cenários coletivos, Grêmio/Mirassol, redistribuição de vagas, desempates, não acumulação de pontos, gol/anulação, não duplicação de eventos, separação real/simulado, escalações pendentes, IDs, titulares, limiar de três jogos, cache, falha temporária e HTTP 429.
 
 A interface foi verificada em Full HD: dez partidas e vinte clubes simultâneos, simulação individual, atualização real durante simulação, restauração, mudança de posição e situação, destaque de células, detalhes de escalação e temas claro/escuro. Várias simulações abertas  podem exigir rolagem. O cadastro foi validado nos três arquivos da central e em seus dois registros de aplicativos.
 

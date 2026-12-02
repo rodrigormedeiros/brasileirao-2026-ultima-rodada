@@ -1,4 +1,4 @@
-import{test}from'node:test';import assert from'node:assert/strict';import fs from'node:fs';import{defaultRules,effective,lineupMetrics,scoreEvents,standings}from'../src/model.ts';import type{Team,Match,Rules,HistoryRound}from'../src/model.ts';
+import{test}from'node:test';import assert from'node:assert/strict';import fs from'node:fs';import{defaultRules,effective,lineupMetrics,scoreEvents,simulationScore,standings}from'../src/model.ts';import type{Team,Match,Rules,HistoryRound}from'../src/model.ts';
 const base:Team[]=JSON.parse(fs.readFileSync('data/base.json','utf8')).teams;
 const raw=JSON.parse(fs.readFileSync('data/scoreboard-snapshot.json','utf8'));
 const matches:Match[]=raw.events.map((e:any)=>{const c=e.competitions[0],h=c.competitors.find((x:any)=>x.homeAway==='home'),a=c.competitors.find((x:any)=>x.homeAway==='away');return{id:e.id,home:h.team.id,away:a.team.id,hg:0,ag:0,state:'pre',status:'Não iniciado',minute:'0',date:e.date}});
@@ -36,3 +36,8 @@ test('cartões desconhecidos em partida iniciada não viram zero na simulação'
 
 test('pré-jogo não gera gol ou anulação no histórico real',()=>{const fake=matches.map((m,i)=>i?m:{...m,hg:1});assert.equal(scoreEvents(matches,fake,'real').length,0);assert.equal(scoreEvents(fake,matches,'real').length,0)});
 test('simulação não é acontecimento real',()=>assert.equal(scoreEvents(matches,all(1,0),'real').length,0));
+
+test('simulação inicia no placar real atual, inclusive após atualização',()=>{assert.deepEqual(simulationScore({hg:2,ag:1}),{hg:2,ag:1});assert.deepEqual(simulationScore({hg:3,ag:2}),{hg:3,ag:2});assert.deepEqual(simulationScore({hg:null,ag:null}),{hg:0,ag:0})});
+test('simulação permite acrescentar gols, mas não remover gols reais',()=>{assert.deepEqual(simulationScore({hg:2,ag:1},3,1),{hg:3,ag:1});assert.deepEqual(simulationScore({hg:2,ag:1},0,-1),{hg:2,ag:1})});
+
+test('avanço do placar real mantém simulação exibida no mínimo real sem apagar a escolha salva',()=>{const m=matches[0],sim={[m.id]:{hg:0,ag:0}};const live=matches.map(x=>x.id===m.id?{...x,hg:2,ag:1,state:'in'}:x);const shown=effective(live,sim)[0];assert.equal(shown.hg,2);assert.equal(shown.ag,1);assert.deepEqual(sim[m.id],{hg:0,ag:0})});

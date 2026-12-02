@@ -1,6 +1,10 @@
 export type Team={id:string;name:string;logo:string;pts:number;wins:number;gf:number;ga:number;played:number;rank:number;red?:number;yellow?:number};
 export type Match={id:string;home:string;away:string;hg:number|null;ag:number|null;state:string;status:string;minute:string;date:string;redHome?:number;redAway?:number;yellowHome?:number;yellowAway?:number;cardState?:string;scoreSource?:string;scoreObservedAt?:string;conflict?:{source:string;hg:number|null;ag:number|null;reason:string}};
 export type Score={hg:number;ag:number};
+export function simulationScore(real:Pick<Match,'hg'|'ag'>,hg=real.hg??0,ag=real.ag??0):Score{
+ const clamp=(value:number,floor:number)=>Math.max(floor,Math.min(99,Number.isFinite(value)?Math.trunc(value):floor));
+ return {hg:clamp(hg,real.hg??0),ag:clamp(ag,real.ag??0)};
+}
 export type Rules={groups:number;pre:number;sula:number;continental:string[];cupChampion:string;cupRunner:string;provisional:boolean;ineligible:string[]};
 export type Row=Team & {pos:number;delta:number;situation:string;provisional:boolean;cardAssumption?:boolean;tieBreak?:string};
 export type Player={id:string;name:string};
@@ -8,7 +12,7 @@ export type Lineup={official:boolean;players:Player[]};
 export type HistoryRound={round:number;players:Player[]};
 export type H2H={home:string;away:string;hg:number;ag:number};
 export const defaultRules:Rules={groups:4,pre:1,sula:6,continental:['2029'],cupChampion:'2029',cupRunner:'6273',provisional:true,ineligible:[]};
-export function effective(matches:Match[],sim:Record<string,Score>):Match[]{return matches.map(m=>sim[m.id]?{...m,...sim[m.id],cardState:m.state,state:'sim'}:m)}
+export function effective(matches:Match[],sim:Record<string,Score>):Match[]{return matches.map(m=>sim[m.id]?{...m,...simulationScore(m,sim[m.id].hg,sim[m.id].ag),cardState:m.state,state:'sim'}:m)}
 export function standings(base:Team[],matches:Match[],rules:Rules,h2h:H2H[]=[]):Row[]{
  const rows:Row[]=base.map(t=>({...t,pos:0,delta:0,situation:'',provisional:false}));const by=new Map(rows.map(t=>[t.id,t]));
  for(const m of matches){if(!['in','post','sim','interrupted'].includes(m.state)||m.hg===null||m.ag===null)continue;const h=by.get(m.home),a=by.get(m.away);if(!h||!a)continue;
