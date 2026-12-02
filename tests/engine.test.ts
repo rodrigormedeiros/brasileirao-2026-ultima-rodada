@@ -41,3 +41,5 @@ test('simulação inicia no placar real atual, inclusive após atualização',()
 test('simulação permite acrescentar gols, mas não remover gols reais',()=>{assert.deepEqual(simulationScore({hg:2,ag:1},3,1),{hg:3,ag:1});assert.deepEqual(simulationScore({hg:2,ag:1},0,-1),{hg:2,ag:1})});
 
 test('avanço do placar real mantém simulação exibida no mínimo real sem apagar a escolha salva',()=>{const m=matches[0],sim={[m.id]:{hg:0,ag:0}};const live=matches.map(x=>x.id===m.id?{...x,hg:2,ag:1,state:'in'}:x);const shown=effective(live,sim)[0];assert.equal(shown.hg,2);assert.equal(shown.ag,1);assert.deepEqual(sim[m.id],{hg:0,ag:0})});
+
+test('0 x 0 iniciado soma um ponto por clube sem acumular',()=>{const m=matches[0];const live=matches.map(x=>x.id===m.id?{...x,state:'in'}:x);const result=standings(base,live,blank);for(const id of [m.home,m.away])assert.equal(result.find(t=>t.id===id)!.pts,base.find(t=>t.id===id)!.pts+1);assert.deepEqual(result,standings(base,live,blank))});

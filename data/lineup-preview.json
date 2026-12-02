@@ -1,0 +1,54 @@
+{
+  "active": true,
+  "teamId": "874",
+  "official": false,
+  "simulated": true,
+  "source": "Escalação de teste enviada pelo usuário; não oficial",
+  "note": "Usados André Luiz e Vitinho, os primeiros nomes da imagem. Raniele e Dieguinho aparecem como alternativas e não estão entre estes onze.",
+  "players": [
+    {
+      "id": "257051",
+      "name": "Hugo Souza"
+    },
+    {
+      "id": "168981",
+      "name": "Gustavo Henrique"
+    },
+    {
+      "id": "194090",
+      "name": "André Ramalho"
+    },
+    {
+      "id": "287774",
+      "name": "Matheus Bidu"
+    },
+    {
+      "id": "272533",
+      "name": "Matheuzinho"
+    },
+    {
+      "id": "409662",
+      "name": "André Luiz"
+    },
+    {
+      "id": "338898",
+      "name": "Breno Bidon"
+    },
+    {
+      "id": "270562",
+      "name": "Rodrigo Garro"
+    },
+    {
+      "id": "171652",
+      "name": "Vitinho"
+    },
+    {
+      "id": "347456",
+      "name": "Kaio César"
+    },
+    {
+      "id": "266666",
+      "name": "Yuri Alberto"
+    }
+  ]
+}

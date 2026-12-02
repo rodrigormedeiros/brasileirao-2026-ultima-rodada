@@ -1,3 +1,5 @@
+// @ts-expect-error Shared cards adapter is unit tested.
+import {extractCards} from '../shared/cards.mjs';
 import base from '../data/base.json';
 import h2h from '../data/h2h.json';
 import histories from '../data/lineup-history.json';
@@ -32,6 +34,12 @@ export async function clientApi(path:string):Promise<any>{
   if(path==='/api/bootstrap')return {base,h2h,...hub.snapshot(),minInterval:30000};
   if(path==='/api/histories')return histories;
   if(path.startsWith('/api/history/'))return {history:(histories as Record<string,unknown>)[path.split('/').pop()!]||[],note:'Rodadas 33–37 conferidas com a CBF.'};
+  if(path.startsWith('/api/cards/')){
+    const id=path.split('/').pop();const match=hub.snapshot().matches.find((m:any)=>m.id===id);if(!match)throw Error('Partida inválida');
+    if(!['in','post','interrupted'].includes(match.state))return {skipped:true};
+    const url=espnRoot+'/summary?event='+id,data=await onlineJSON(url,30000);
+    return hub.updateCards(id,extractCards(data),new Date(cache.get(url)!.at).toISOString());
+  }
   if(path.startsWith('/api/lineups/')){
     const id=path.split('/').pop();if(!expected.some((m:any)=>m.id===id))throw Error('Partida inválida');
     return {lineups:rosters(await onlineJSON(espnRoot+'/summary?event='+id,60000))};

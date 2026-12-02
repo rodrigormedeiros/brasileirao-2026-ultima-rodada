@@ -1,3 +1,4 @@
+import {mergeMatchCards} from '../shared/cards.mjs';
 const rank={pre:0,in:1,interrupted:1,post:2};
 const sameScore=(a,b)=>a?.hg===b?.hg&&a?.ag===b?.ag;
 
@@ -70,7 +71,7 @@ export function createScoresHub({providers,initial,expected,persist=async()=>{}}
     await persistence;
     return snapshot();
   }
-  return {snapshot,async refresh(listener){
+  return {snapshot,updateCards(id,cards,at){current=mergeMatchCards(current,id,cards,at);const data=structuredClone(snapshot());persistence=persistence.then(()=>persist(data)).catch(()=>{});emit();return snapshot()},async refresh(listener){
     if(listener){listeners.add(listener);if(inflight)listener(snapshot())}
     if(!inflight)inflight=run().finally(()=>{inflight=null});
     try{return await inflight}finally{if(listener)listeners.delete(listener)}
