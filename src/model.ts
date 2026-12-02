@@ -23,18 +23,9 @@ export function standings(base:Team[],matches:Match[],rules:Rules,h2h:H2H[]=[]):
  if(a.red==null||b.red==null){a.provisional=b.provisional=true;a.tieBreak=b.tieBreak='Cartões vermelhos da rodada indisponíveis: ordem não confirmada';return a.rank-b.rank}if(a.red!==b.red){a.tieBreak=b.tieBreak='Menor número de cartões vermelhos';return a.red-b.red;}
  if(a.yellow==null||b.yellow==null){a.provisional=b.provisional=true;a.tieBreak=b.tieBreak='Cartões amarelos da rodada indisponíveis: ordem não confirmada';return a.rank-b.rank}if(a.yellow!==b.yellow){a.tieBreak=b.tieBreak='Menor número de cartões amarelos';return a.yellow-b.yellow;}a.provisional=b.provisional=true;return a.rank-b.rank});rows.splice(i,group.length,...group);i=end}
  rows.forEach((t,i)=>{t.pos=i+1;t.delta=t.rank-t.pos;if(i>=rows.length-4)t.situation='REBAIXADO'});
- const eligible=(id:string)=>!!by.get(id)&&by.get(id)!.situation!=='REBAIXADO'&&!rules.ineligible.includes(id);
- const assigned=new Map<string,string>();for(const id of rules.continental)if(eligible(id))assigned.set(id,'LIBERTA');
- const allocate=(kind:string)=>{const t=rows.find(t=>eligible(t.id)&&(kind==='LIBERTA'?assigned.get(t.id)!=='LIBERTA':!assigned.has(t.id)));if(t){const old=assigned.get(t.id);assigned.set(t.id,kind);if(kind==='LIBERTA'&&old==='PRÉ-LIBERTA')allocate('PRÉ-LIBERTA')}};
- // League slots are redistributed when their original holder qualified as continental champion.
- for(let i=0;i<rules.groups;i++)allocate('LIBERTA');
- for(let i=0;i<rules.pre;i++)allocate('PRÉ-LIBERTA');
- const c=rules.cupChampion,v=rules.cupRunner;
- if(c){const championAlready=assigned.get(c)==='LIBERTA';if(eligible(c)&&!championAlready){const old=assigned.get(c);assigned.set(c,'LIBERTA');if(old)allocate(old)}else if(v&&eligible(v)&&assigned.get(v)!=='LIBERTA'){const old=assigned.get(v);assigned.set(v,'LIBERTA');if(old)allocate(old)}else allocate('LIBERTA');
- if(v){if(eligible(v)&&!assigned.has(v))assigned.set(v,'PRÉ-LIBERTA');else allocate('PRÉ-LIBERTA')}}
- for(let i=0;i<rules.sula;i++)allocate('SULA');
- for(const t of rows){if(t.situation!=='REBAIXADO')t.situation=assigned.get(t.id)||''}return rows;
+ const qualifications=qualificationForOrder(rows.map(t=>t.id),rules);for(const t of rows)t.situation=qualifications.get(t.id)||'';return rows;
 }
+
 export function lineupMetrics(current:Lineup|undefined,history:HistoryRound[]){
  const valid=history.filter(h=>h.round>=33&&h.round<=37&&h.players.length===11&&new Set(h.players.map(p=>p.id)).size===11);const counts=new Map<string,number>();for(const h of valid)for(const p of h.players)counts.set(p.id,(counts.get(p.id)||0)+1);
  const previous=valid.find(h=>h.round===37);const pending=!current?.official||current.players.length!==11||new Set(current.players.map(p=>p.id)).size!==11;
@@ -44,3 +35,58 @@ export function lineupMetrics(current:Lineup|undefined,history:HistoryRound[]){
 }
 export type Log={id:string;time:string;text:string;kind:'real'|'sim'};
 export function scoreEvents(old:Match[],next:Match[],kind:'real'|'sim',time=new Date().toISOString()):Log[]{return next.flatMap(m=>{if(kind==='real'&&!['in','post','interrupted'].includes(m.state))return [];const p=old.find(x=>x.id===m.id);if(!p||p.hg===null||p.ag===null||m.hg===null||m.ag===null||(p.hg===m.hg&&p.ag===m.ag))return [];const correction=m.hg<p.hg||m.ag<p.ag;return [{id:`${time}-${m.id}-${m.hg}-${m.ag}-${kind}`,time,kind,text:`${correction?'Gol anulado / correção':'Gol / alteração de placar'}: ${m.home} ${p.hg} × ${p.ag} ${m.away} → ${m.hg} × ${m.ag}`} ]})}
+
+export function qualificationForOrder(order:string[],rules:Rules):Map<string,string>{
+ const result=new Map<string,string>();for(const id of order.slice(-4))result.set(id,'REBAIXADO');
+ const eligible=(id:string)=>order.includes(id)&&result.get(id)!=='REBAIXADO'&&!rules.ineligible.includes(id);
+ const assigned=new Map<string,string>();for(const id of rules.continental)if(eligible(id))assigned.set(id,'LIBERTA');
+ const allocate=(kind:string)=>{const id=order.find(id=>eligible(id)&&(kind==='LIBERTA'?assigned.get(id)!=='LIBERTA':!assigned.has(id)));if(id){const old=assigned.get(id);assigned.set(id,kind);if(kind==='LIBERTA'&&old==='PRÉ-LIBERTA')allocate('PRÉ-LIBERTA')}};
+ for(let i=0;i<rules.groups;i++)allocate('LIBERTA');for(let i=0;i<rules.pre;i++)allocate('PRÉ-LIBERTA');
+ const c=rules.cupChampion,v=rules.cupRunner;
+ if(c){if(eligible(c)&&assigned.get(c)!=='LIBERTA'){const old=assigned.get(c);assigned.set(c,'LIBERTA');if(old)allocate(old)}else if(v&&eligible(v)&&assigned.get(v)!=='LIBERTA'){const old=assigned.get(v);assigned.set(v,'LIBERTA');if(old)allocate(old)}else allocate('LIBERTA');if(v){if(eligible(v)&&!assigned.has(v))assigned.set(v,'PRÉ-LIBERTA');else allocate('PRÉ-LIBERTA')}}
+ for(let i=0;i<rules.sula;i++)allocate('SULA');for(const[id,situation]of assigned)result.set(id,situation);return result;
+}
+export type Certainty={minPosition:number;maxPosition:number;positionGuaranteed:boolean;situations:Set<string>;situationGuaranteed:boolean};
+type FinalOption={pts:number;wins:number;minSG:number;maxSG:number;minGF:number;maxGF:number;game:string;result:string};
+/** Conservative mathematical bounds, with no assumed maximum score or invented cards.
+ * Unfinished games may end with any legal score; only concluded games are fixed.
+ * Unresolved ties are allowed in either order. This may leave extra provisional
+ * marks, but cannot claim a guarantee from an arbitrary 1-0 score assumption.
+ */
+export function analyzeCertainty(base:Team[],matches:Match[],rules:Rules,h2h:H2H[]=[]):Map<string,Certainty>{
+ const answer=new Map<string,Certainty>();if(!base.length)return answer;
+ const finished=matches.filter(m=>m.state==='post'&&m.hg!==null&&m.ag!==null);
+ const current=standings(base,finished,rules,h2h);
+ const options=new Map<string,FinalOption[]>();
+ for(const team of current){const game=matches.find(m=>m.home===team.id||m.away===team.id);const sg=team.gf-team.ga;
+ if(game?.state==='post'&&game.hg!==null&&game.ag!==null){options.set(team.id,[{pts:team.pts,wins:team.wins,minSG:sg,maxSG:sg,minGF:team.gf,maxGF:team.gf,game:game.id,result:'F'}]);continue}
+ options.set(team.id,[
+ {pts:team.pts,wins:team.wins,minSG:-Infinity,maxSG:sg-1,minGF:team.gf,maxGF:Infinity,game:game?.id||team.id,result:'L'},
+ {pts:team.pts+1,wins:team.wins,minSG:sg,maxSG:sg,minGF:team.gf,maxGF:Infinity,game:game?.id||team.id,result:'D'},
+ {pts:team.pts+3,wins:team.wins+1,minSG:sg+1,maxSG:Infinity,minGF:team.gf+1,maxGF:Infinity,game:game?.id||team.id,result:'W'}]);
+ }
+ const couldFinishAhead=(a:string,b:string)=>options.get(a)!.some(x=>options.get(b)!.some(y=>{
+ if(x.game===y.game&&x.result!=='F'&&y.result!=='F'&&!((x.result==='W'&&y.result==='L')||(x.result==='L'&&y.result==='W')||(x.result==='D'&&y.result==='D')))return false;
+ if(x.pts!==y.pts)return x.pts>y.pts;if(x.wins!==y.wins)return x.wins>y.wins;
+ if(x.maxSG!==y.minSG)return x.maxSG>y.minSG;if(x.maxGF!==y.minGF)return x.maxGF>y.minGF;
+ // A tie may depend on direct meetings, cards or drawing lots: never invent its winner.
+ return true;
+ }));
+ for(const t of base){const others=base.filter(o=>o.id!==t.id);const min=1+others.filter(o=>!couldFinishAhead(t.id,o.id)).length,max=1+others.filter(o=>couldFinishAhead(o.id,t.id)).length;answer.set(t.id,{minPosition:min,maxPosition:max,positionGuaranteed:min===max,situations:new Set(),situationGuaranteed:false})}
+ // Only externally qualified clubs can alter how league berths are redistributed.
+ // Enumerate their bounded positions and the target position. Other clubs are
+ // interchangeable for qualification allocation; impossible orders are included
+ // conservatively, never removed to manufacture certainty.
+ const special=[...new Set([...rules.continental,rules.cupChampion,rules.cupRunner])].filter(id=>answer.has(id));
+ const ids=base.map(t=>t.id);
+ for(const target of ids){const info=answer.get(target)!;let attempts=0,overflow=false;
+ for(let pos=info.minPosition;pos<=info.maxPosition;pos++){
+ const placed=new Map<number,string>([[pos,target]]);
+ const rest=special.filter(id=>id!==target);
+ const visit=(index:number)=>{if(++attempts>20000){overflow=true;return}if(index<rest.length){const id=rest[index],bound=answer.get(id)!;for(let rank=bound.minPosition;rank<=bound.maxPosition;rank++)if(!placed.has(rank)){placed.set(rank,id);visit(index+1);placed.delete(rank);if(overflow)return}return}
+ const remaining=ids.filter(id=>![...placed.values()].includes(id));const order=ids.map((_,i)=>placed.get(i+1)||remaining.shift()!);info.situations.add(qualificationForOrder(order,rules).get(target)||'');};visit(0);if(overflow)break;
+ }
+ info.situationGuaranteed=!overflow&&info.situations.size===1;
+ }
+ return answer;
+}

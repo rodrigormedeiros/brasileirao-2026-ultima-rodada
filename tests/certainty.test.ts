@@ -1,0 +1,13 @@
+import{test}from'node:test';import assert from'node:assert/strict';import fs from'node:fs';import{analyzeCertainty,defaultRules,standings}from'../src/model.ts';import type{Team,Match}from'../src/model.ts';
+// @ts-expect-error Shared normalizer is pure JavaScript.
+import{normalize}from'../shared/espn.mjs';
+const base:Team[]=JSON.parse(fs.readFileSync('data/base.json','utf8')).teams;
+const matches:Match[]=normalize(JSON.parse(fs.readFileSync('data/scoreboard-snapshot.json','utf8')));
+const h2h=JSON.parse(fs.readFileSync('data/h2h.json','utf8'));
+const certainty=analyzeCertainty(base,matches,defaultRules,h2h);
+test('Flamengo, Palmeiras, Cruzeiro e Fluminense têm posições e fase de grupos garantidas',()=>{for(const[id,pos]of[['819',1],['2029',2],['2022',3],['3445',4]]as const){const c=certainty.get(id)!;assert(c.positionGuaranteed);assert.equal(c.minPosition,pos);assert.equal(c.maxPosition,pos);assert(c.situationGuaranteed);assert.deepEqual([...c.situations],['LIBERTA'])}});
+test('Remo e Chapecoense: posições e rebaixamento garantidos',()=>{for(const[id,pos]of[['4936',19],['9318',20]]as const){const c=certainty.get(id)!;assert(c.positionGuaranteed);assert.equal(c.minPosition,pos);assert(c.situationGuaranteed);assert.deepEqual([...c.situations],['REBAIXADO'])}});
+test('posição variável não é anunciada como garantida',()=>{assert(!certainty.get('6273')!.positionGuaranteed);assert(!certainty.get('9967')!.positionGuaranteed);assert(!certainty.get('6273')!.situationGuaranteed)});
+test('vaga garantida independe de posição fixa: São Paulo na Sula',()=>{const c=certainty.get('2026')!;assert(!c.positionGuaranteed);assert(c.situationGuaranteed);assert.deepEqual([...c.situations],['SULA'])});
+test('garantias resistem a placares variados, inclusive goleadas',()=>{let seed=42;const random=()=>{seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed};for(let i=0;i<250;i++){const scenario=matches.map(m=>({...m,state:'post',hg:random()%20,ag:random()%20,redHome:0,redAway:0,yellowHome:0,yellowAway:0}));const rows=standings(base,scenario,defaultRules,h2h);for(const row of rows){const c=certainty.get(row.id)!;assert(row.pos>=c.minPosition&&row.pos<=c.maxPosition);if(c.positionGuaranteed)assert.equal(row.pos,c.minPosition);if(c.situationGuaranteed)assert(c.situations.has(row.situation))}}});
+test('partidas encerradas tornam definitivas as posições resolvidas',()=>{const final=matches.map(m=>({...m,state:'post',hg:0,ag:0,redHome:0,redAway:0,yellowHome:0,yellowAway:0}));const c=analyzeCertainty(base,final,defaultRules,h2h);assert([...c.values()].every(c=>c.positionGuaranteed&&c.situationGuaranteed))});

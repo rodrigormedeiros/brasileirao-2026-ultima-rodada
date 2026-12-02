@@ -70,7 +70,9 @@ O motor aplica pontos, vitórias, saldo, gols pró, confronto direto entre exata
 
 As regras ficam em `src/model.ts`, separadas do componente de interface. A distribuição considera quatro vagas diretas e uma preliminar da liga, os títulos continentais, campeão/vice da Copa do Brasil, sobreposições e inelegibilidade dos rebaixados. As seis vagas de Sula são dos melhores ainda não classificados à Libertadores. Não existe G8 fixo.
 
-Com os resultados e títulos configurados, os testes confirmam: Grêmio rebaixado leva Libertadores até o 8º e Sula até o 14º; permanecendo, sua vaga direta fica com ele e a faixa de Sula alcança o 13º. Essas faixas são consequências do cenário, não constantes do motor. Etiquetas continentais têm asterisco provisório até o encerramento das condições esportivas.
+Com os resultados e títulos configurados, os testes confirmam: Grêmio rebaixado leva Libertadores até o 8º e Sula até o 14º; permanecendo, sua vaga direta fica com ele e a faixa de Sula alcança o 13º. Essas faixas são consequências do cenário, não constantes do motor. As etiquetas recebem asterisco somente quando a situação não está matematicamente garantida. ✓ ao lado da posição indica posição garantida; ? ao lado do clube indica desempate pendente. Posição fixa e vaga garantida são calculadas separadamente. A análise considera os jogos ainda não encerrados, todos os resultados possíveis, gols sem limite artificial e a redistribuição de vagas conforme os clubes classificados por outras competições. Limites conservadores podem manter uma situação como não confirmada, mas não transformam uma suposição sobre placares ou cartões em garantia.
+
+Na base da 37ª rodada, Flamengo, Palmeiras, Cruzeiro e Fluminense têm posições 1–4 fixas e vaga direta garantida; Remo e Chapecoense têm posições 19–20 e rebaixamento garantidos. O São Paulo tem Sula garantida apesar de posição variável. Os jogos concluídos reduzem o conjunto de possibilidades. Simulações não transformam projeções em garantias reais.
 
 `data/h2h.json` contém os 370 resultados oficiais anteriores à rodada final. `data/official-fixtures.json` registra referências e confrontos da tabela CBF. O número de referência identifica a rodada, evitando confundir jogos remarcados com outra rodada.
 
@@ -99,7 +101,7 @@ npm test
 npm run build
 ```
 
-49 testes automatizados cobrem classificação, cenários coletivos, Grêmio/Mirassol, redistribuição de vagas, desempates, não acumulação de pontos, gol/anulação, não duplicação de eventos, separação real/simulado, escalações pendentes, IDs, titulares, limiar de três jogos, cache, falha temporária e HTTP 429.
+55 testes automatizados cobrem classificação, cenários coletivos, Grêmio/Mirassol, redistribuição de vagas, desempates, não acumulação de pontos, gol/anulação, não duplicação de eventos, separação real/simulado, escalações pendentes, IDs, titulares, limiar de três jogos, cache, falha temporária e HTTP 429.
 
 A interface foi verificada em Full HD: dez partidas e vinte clubes simultâneos, simulação individual, atualização real durante simulação, restauração, mudança de posição e situação, destaque de células, detalhes de escalação e temas claro/escuro. Várias simulações abertas  podem exigir rolagem. O cadastro foi validado nos três arquivos da central e em seus dois registros de aplicativos.
 
