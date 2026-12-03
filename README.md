@@ -122,3 +122,5 @@ A prévia de teste do Corinthians está desativada. Com o app aberto, as escala�
 Ensaio isolado da rodada validado: início em 0×0, gol, correção pelo VAR, cartões, falha, recuperação e encerramento. Respostas de placar com horário anterior à consulta de cartões não sobrescrevem esses cartões. Nenhum resultado fictício do ensaio é gravado no app ou no histórico real.
 
 Os titulares são exibidos por posição informada pela ESPN: goleiro, lateral direito, zagueiros da direita para a esquerda, lateral esquerdo, volantes, meias e atacantes. Formações diferentes mantêm suas posições reais; posições ausentes ficam ao final, sem atribuição presumida.
+
+Atualização ao vivo: consultas de placar no navegador ignoram o cache HTTP, mantendo somente cache interno de 30 segundos. O agendamento conta desde o início da consulta, sem acrescentar a duração da resposta ao intervalo escolhido. Ao voltar para a aba, o app consulta novamente se a atualização automática estiver ativa. O statusGroup 3 do 365Scores foi validado com resposta real de partidas em andamento. O intervalo de consulta não garante o prazo de publicação do evento pelas fontes.

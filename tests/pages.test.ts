@@ -23,3 +23,5 @@ test('365Scores final e jogo iniciado pontuam; negativo em jogo iniciado é reje
   g.statusGroup=1;g.gameTime=35;assert.equal(normalize365(data,expected,ids)[0].minute,"35'");
   g.homeCompetitor.score=-1;assert.throws(()=>normalize365(data,expected,ids));
 });
+
+test('365Scores ao vivo real: statusGroup 3 é aceito e Santos 1 x 0 é aproveitado',()=>{const live=JSON.parse(fs.readFileSync('tests/fixtures/365-live.json','utf8'));const result=normalize365(live,expected,ids);const santos=result.find((m:any)=>m.home==='2674');assert.equal(santos.state,'in');assert.equal(santos.hg,1);assert.equal(santos.ag,0);assert.equal(result.length,10)});

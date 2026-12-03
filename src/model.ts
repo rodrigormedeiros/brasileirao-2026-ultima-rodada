@@ -103,3 +103,5 @@ export function analyzeCertainty(base:Team[],matches:Match[],rules:Rules,h2h:H2H
  }
  return answer;
 }
+
+export function nextRefreshAt(started:number,finished:number,seconds:number):number{return Math.max(finished+1000,started+Math.max(seconds,30)*1000)}

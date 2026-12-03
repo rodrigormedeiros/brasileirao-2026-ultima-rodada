@@ -1,0 +1,204 @@
+{
+  "games": [
+    {
+      "id": 4632567,
+      "competitionId": 113,
+      "roundNum": 38,
+      "startTime": "2026-12-02T21:30:00-03:00",
+      "statusGroup": 3,
+      "statusText": "1st Half",
+      "gameTime": 9.0,
+      "gameTimeDisplay": "9'",
+      "homeCompetitor": {
+        "id": 7383,
+        "name": "Remo",
+        "score": 0.0
+      },
+      "awayCompetitor": {
+        "id": 1267,
+        "name": "Corinthians",
+        "score": 0.0
+      }
+    },
+    {
+      "id": 4632568,
+      "competitionId": 113,
+      "roundNum": 38,
+      "startTime": "2026-12-02T21:30:00-03:00",
+      "statusGroup": 3,
+      "statusText": "1st Half",
+      "gameTime": 9.0,
+      "gameTimeDisplay": "9'",
+      "homeCompetitor": {
+        "id": 1218,
+        "name": "Gremio",
+        "score": 0.0
+      },
+      "awayCompetitor": {
+        "id": 1269,
+        "name": "Mirassol",
+        "score": 0.0
+      }
+    },
+    {
+      "id": 4632569,
+      "competitionId": 113,
+      "roundNum": 38,
+      "startTime": "2026-12-02T21:30:00-03:00",
+      "statusGroup": 3,
+      "statusText": "1st Half",
+      "gameTime": 9.0,
+      "gameTimeDisplay": "9'",
+      "homeCompetitor": {
+        "id": 1213,
+        "name": "Cruzeiro",
+        "score": 0.0
+      },
+      "awayCompetitor": {
+        "id": 1219,
+        "name": "Internacional",
+        "score": 0.0
+      }
+    },
+    {
+      "id": 4632570,
+      "competitionId": 113,
+      "roundNum": 38,
+      "startTime": "2026-12-02T21:30:00-03:00",
+      "statusGroup": 3,
+      "statusText": "1st Half",
+      "gameTime": 9.0,
+      "gameTimeDisplay": "9'",
+      "homeCompetitor": {
+        "id": 1210,
+        "name": "Athletico Paranaense",
+        "score": 0.0
+      },
+      "awayCompetitor": {
+        "id": 1225,
+        "name": "São Paulo",
+        "score": 0.0
+      }
+    },
+    {
+      "id": 4632571,
+      "competitionId": 113,
+      "roundNum": 38,
+      "startTime": "2026-12-02T21:30:00-03:00",
+      "statusGroup": 3,
+      "statusText": "1st Half",
+      "gameTime": 9.0,
+      "gameTimeDisplay": "9'",
+      "homeCompetitor": {
+        "id": 1767,
+        "name": "Bahia",
+        "score": 1.0
+      },
+      "awayCompetitor": {
+        "id": 1209,
+        "name": "Atlético Mineiro",
+        "score": 0.0
+      }
+    },
+    {
+      "id": 4632572,
+      "competitionId": 113,
+      "roundNum": 38,
+      "startTime": "2026-12-02T21:30:00-03:00",
+      "statusGroup": 3,
+      "statusText": "1st Half",
+      "gameTime": 9.0,
+      "gameTimeDisplay": "9'",
+      "homeCompetitor": {
+        "id": 1273,
+        "name": "RB Bragantino",
+        "score": 0.0
+      },
+      "awayCompetitor": {
+        "id": 1216,
+        "name": "Fluminense",
+        "score": 0.0
+      }
+    },
+    {
+      "id": 4632573,
+      "competitionId": 113,
+      "roundNum": 38,
+      "startTime": "2026-12-02T21:30:00-03:00",
+      "statusGroup": 3,
+      "statusText": "1st Half",
+      "gameTime": 9.0,
+      "gameTimeDisplay": "9'",
+      "homeCompetitor": {
+        "id": 1222,
+        "name": "Palmeiras",
+        "score": 0.0
+      },
+      "awayCompetitor": {
+        "id": 1212,
+        "name": "Coritiba",
+        "score": 0.0
+      }
+    },
+    {
+      "id": 4632574,
+      "competitionId": 113,
+      "roundNum": 38,
+      "startTime": "2026-12-02T21:30:00-03:00",
+      "statusGroup": 3,
+      "statusText": "1st Half",
+      "gameTime": 9.0,
+      "gameTimeDisplay": "9'",
+      "homeCompetitor": {
+        "id": 1224,
+        "name": "Santos",
+        "score": 1.0
+      },
+      "awayCompetitor": {
+        "id": 1211,
+        "name": "Botafogo",
+        "score": 0.0
+      }
+    },
+    {
+      "id": 4632575,
+      "competitionId": 113,
+      "roundNum": 38,
+      "startTime": "2026-12-02T21:30:00-03:00",
+      "statusGroup": 3,
+      "statusText": "1st Half",
+      "gameTime": 9.0,
+      "gameTimeDisplay": "9'",
+      "homeCompetitor": {
+        "id": 1227,
+        "name": "Vasco da Gama",
+        "score": 0.0
+      },
+      "awayCompetitor": {
+        "id": 1228,
+        "name": "Vitoria",
+        "score": 0.0
+      }
+    },
+    {
+      "id": 4632576,
+      "competitionId": 113,
+      "roundNum": 38,
+      "startTime": "2026-12-02T21:30:00-03:00",
+      "statusGroup": 3,
+      "statusText": "1st Half",
+      "gameTime": 9.0,
+      "gameTimeDisplay": "9'",
+      "homeCompetitor": {
+        "id": 1215,
+        "name": "Flamengo",
+        "score": 0.0
+      },
+      "awayCompetitor": {
+        "id": 7387,
+        "name": "Chapecoense",
+        "score": 0.0
+      }
+    }
+  ]
+}

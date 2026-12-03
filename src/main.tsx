@@ -1,7 +1,7 @@
 import teamAbbreviations from '../data/team-abbreviations.json';
 import lineupPreview from '../data/lineup-preview.json';
 import {clientApi as api,refreshScores,pagesMode} from './api';
-import React,{useEffect,useMemo,useRef,useState} from 'react';import{createRoot}from'react-dom/client';import{analyzeCertainty,defaultRules,effective,lineupMetrics,orderedLineup,positionAbbreviation,scoreEvents,simulationScore,standings}from'./model';import type{Team,Match,Score,Rules,Log,Lineup,HistoryRound,Row,H2H}from'./model';import './style.css';
+import React,{useEffect,useMemo,useRef,useState} from 'react';import{createRoot}from'react-dom/client';import{analyzeCertainty,defaultRules,effective,lineupMetrics,orderedLineup,positionAbbreviation,nextRefreshAt,scoreEvents,simulationScore,standings}from'./model';import type{Team,Match,Score,Rules,Log,Lineup,HistoryRound,Row,H2H}from'./model';import './style.css';
 const read=<T,>(key:string,fallback:T):T=>{try{return JSON.parse(localStorage.getItem(key)||'null')??fallback}catch{return fallback}};
 function useSaved<T>(key:string,initial:T){const [value,set]=useState<T>(()=>read(key,initial));useEffect(()=>{try{localStorage.setItem(key,JSON.stringify(value))}catch{}},[key,value]);return[value,set]as const}
 const time=(s:string|null)=>s?new Date(s).toLocaleString('pt-BR',{timeZone:'America/Sao_Paulo',hour12:false}):'Ainda não atualizou';
@@ -19,14 +19,15 @@ function App(){
  lastAction.current='real';liveRef.current=d.matches;setMatches(d.matches);setUpdated(d.updatedAt);
  if(d.sources.some(s=>s.status==='ok')){setFlash(old=>({...old,'refresh':Date.now()+5000}));setError('')}
  }
- async function refresh(){if(lock.current)return;lock.current=true;setBusy(true);try{
+ async function refresh(){if(lock.current)return;lock.current=true;const started=Date.now();setBusy(true);try{
  await refreshScores(applyFeed);
- }catch(e){setError((e as Error).message)}finally{lock.current=false;setBusy(false);setDue(Date.now()+Math.max(interval,30)*1000)}}updateRef.current=refresh;
+ }catch(e){setError((e as Error).message)}finally{lock.current=false;setBusy(false);setDue(nextRefreshAt(started,Date.now(),interval))}}updateRef.current=refresh;
  useEffect(()=>{api('/api/bootstrap').then(d=>{setBase(d.base.teams);setH2h(d.h2h||[]);localStorage.setItem('br26-h2h',JSON.stringify(d.h2h||[]));api('/api/histories').then(setHistories).catch(()=>{});localStorage.setItem('br26-base',JSON.stringify(d.base));if(!liveRef.current.length)setMatches(d.matches);setSource(d.source);setFeedStatus(d.sources||[]);updateRef.current()}).catch(e=>{const stored=read<{teams:Team[]}|null>('br26-base',null);if(stored)setBase(stored.teams);setH2h(read('br26-h2h',[]));setError(e.message)})},[]);
  useEffect(()=>{document.documentElement.dataset.theme=theme;document.documentElement.dataset.effects=String(effects)},[theme,effects]);
  useEffect(()=>{setDue(Date.now()+Math.max(interval,30)*1000)},[interval,paused]);
  useEffect(()=>{const id=window.setInterval(()=>{setNow(Date.now())},1000);return()=>window.clearInterval(id)},[]);
  useEffect(()=>{if(interval>0&&!paused&&now>=due&&!busy)updateRef.current()},[now,due,interval,paused,busy]);
+ useEffect(()=>{const resume=()=>{if(document.visibilityState==='visible'&&interval>0&&!paused)updateRef.current()};document.addEventListener('visibilitychange',resume);return()=>document.removeEventListener('visibilitychange',resume)},[interval,paused]);
  useEffect(()=>{const prev=rowsRef.current;const nextFlash:Record<string,number>={};for(const row of rows){const old=prev.find(p=>p.id===row.id);if(!old)continue;for(const field of ['pts','wins','gf','ga','pos','situation']as const)if(old[field]!==row[field])nextFlash[row.id+'-'+field]=Date.now()+5000}if(Object.keys(nextFlash).length)setFlash(old=>({...old,...nextFlash}));rowsRef.current=rows},[JSON.stringify(rows)]);
  useEffect(()=>{if(!selected)return;const prior=document.activeElement as HTMLElement|null;const close=(e:KeyboardEvent)=>{if(e.key==='Escape')setSelected(null)};document.addEventListener('keydown',close);document.querySelector<HTMLButtonElement>('.modal .close')?.focus();return()=>{document.removeEventListener('keydown',close);prior?.focus()}},[selected]);
  const lineupRef=useRef(lineups);lineupRef.current=lineups;const oldDisplayed=useRef<Match[]>([]);useEffect(()=>{const f:Record<string,number>={};for(const m of displayed){const p=oldDisplayed.current.find(p=>p.id===m.id);if(!p)continue;if(p.hg!==m.hg)f[m.id+'-hg']=Date.now()+5000;if(p.ag!==m.ag)f[m.id+'-ag']=Date.now()+5000}if(Object.keys(f).length)setFlash(old=>({...old,...f}));oldDisplayed.current=displayed},[JSON.stringify(displayed)]);

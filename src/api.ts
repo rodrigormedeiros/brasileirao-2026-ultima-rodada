@@ -18,7 +18,7 @@ const cache=new Map<string,{data:any;at:number}>(),pending=new Map<string,Promis
 async function onlineJSON(url:string,ttl=30000){
   const cached=cache.get(url);if(cached&&Date.now()-cached.at<ttl)return cached.data;
   if(pending.has(url))return pending.get(url);
-  const request=(async()=>{const r=await fetch(url,{signal:AbortSignal.timeout(15000)});if(!r.ok)throw Error(`HTTP ${r.status}`);const data=await r.json();cache.set(url,{data,at:Date.now()});return data})();
+  const request=(async()=>{const r=await fetch(url,{cache:'no-store',signal:AbortSignal.timeout(15000)});if(!r.ok)throw Error(`HTTP ${r.status}`);const data=await r.json();cache.set(url,{data,at:Date.now()});return data})();
   pending.set(url,request);try{return await request}finally{pending.delete(url)}
 }
 const expected=normalize(seed);

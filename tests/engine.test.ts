@@ -1,4 +1,4 @@
-import{test}from'node:test';import assert from'node:assert/strict';import fs from'node:fs';import{defaultRules,effective,lineupMetrics,orderedLineup,scoreEvents,simulationScore,standings}from'../src/model.ts';import type{Team,Match,Rules,HistoryRound}from'../src/model.ts';
+import{test}from'node:test';import assert from'node:assert/strict';import fs from'node:fs';import{defaultRules,effective,lineupMetrics,orderedLineup,nextRefreshAt,scoreEvents,simulationScore,standings}from'../src/model.ts';import type{Team,Match,Rules,HistoryRound}from'../src/model.ts';
 const base:Team[]=JSON.parse(fs.readFileSync('data/base.json','utf8')).teams;
 const raw=JSON.parse(fs.readFileSync('data/scoreboard-snapshot.json','utf8'));
 const matches:Match[]=raw.events.map((e:any)=>{const c=e.competitions[0],h=c.competitors.find((x:any)=>x.homeAway==='home'),a=c.competitors.find((x:any)=>x.homeAway==='away');return{id:e.id,home:h.team.id,away:a.team.id,hg:0,ag:0,state:'pre',status:'Não iniciado',minute:'0',date:e.date}});
@@ -48,3 +48,5 @@ test('escalação segue goleiro, lateral direito, zagueiros, lateral esquerdo, v
 test('ordenação preserva formação diferente e posições desconhecidas sem inventar funções',()=>{const players=['CF-L','CD','G','CD-R','CD-L','F','CF-R',undefined].map((position,i)=>({id:String(i),name:String(i),position}));const result=orderedLineup(players);assert.deepEqual(result.map(p=>p.position),['G','CD-R','CD','CD-L','CF-R','F','CF-L',undefined]);assert.equal(new Set(result.map(p=>p.id)).size,players.length)});
 
 test('perfis nos limites exatos: 0–3 reserva, 4–6 misto, 7–10 titular e 11 força máxima',()=>{for(let count=0;count<=11;count++){const m=lineupMetrics({official:true,players:players(11-count)},history);assert.equal(m.core,count);assert.equal(m.profile,count===11?'FORÇA MÁXIMA':count>=7?'TITULAR':count>=4?'MISTO':'RESERVA')}});
+
+test('consulta de 30 s conta desde o início, sem somar o tempo de resposta',()=>{assert.equal(nextRefreshAt(0,15000,30),30000);assert.equal(nextRefreshAt(0,45000,30),46000);assert.equal(nextRefreshAt(0,500,60),60000)});

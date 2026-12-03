@@ -6,7 +6,7 @@ export function normalize365(data,expected,teamIds){
     const home=teamIds[g.homeCompetitor?.id],away=teamIds[g.awayCompetitor?.id];
     const canonical=expected.find(m=>m.home===home&&m.away===away);
     if(!canonical||Date.parse(g.startTime)!==Date.parse(canonical.date))throw Error('365Scores: confronto ou data divergente');
-    const state=g.statusGroup===2?'pre':g.statusGroup===4?'post':g.statusGroup===1?'in':null;
+    const state=g.statusGroup===2?'pre':g.statusGroup===4?'post':[1,3].includes(g.statusGroup)?'in':null;
     if(!state)throw Error('365Scores: status não reconhecido');
     const score=value=>{
       if(state==='pre'&&(value===-1||value==null))return null;
