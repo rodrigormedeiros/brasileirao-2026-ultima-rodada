@@ -105,3 +105,5 @@ export function analyzeCertainty(base:Team[],matches:Match[],rules:Rules,h2h:H2H
 }
 
 export function nextRefreshAt(started:number,finished:number,seconds:number):number{return Math.max(finished+1000,started+Math.max(seconds,30)*1000)}
+
+export function hasNewRealGoal(previous:Match[],next:Match[]):boolean{return next.some(m=>{const old=previous.find(p=>p.id===m.id);return ['in','post','interrupted'].includes(m.state)&&!!old&&old.hg!==null&&old.ag!==null&&m.hg!==null&&m.ag!==null&&m.hg>=old.hg&&m.ag>=old.ag&&(m.hg>old.hg||m.ag>old.ag)})}
