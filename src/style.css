@@ -23,3 +23,6 @@
 .position-label{display:inline-block;min-width:38px;font-size:11px;color:var(--muted)}
 
 .wake-status{display:block;text-align:right;font-size:10px;color:var(--muted);margin:3px 0}
+
+/* Eixo de posições fixo durante a rolagem horizontal; o SVG original mantém o eixo na exportação PNG. */
+.chart-canvas{position:relative;min-width:780px}.chart-scroll .chart-canvas>svg{min-width:0}.chart-fixed-axis{position:sticky;left:0;width:3.3333333333%;height:0;z-index:2;pointer-events:none}.chart-scroll .chart-fixed-axis svg{width:100%;min-width:0;display:block;overflow:hidden}
