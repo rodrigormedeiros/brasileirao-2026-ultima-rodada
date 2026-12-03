@@ -9,6 +9,9 @@ function rosterPosition(p,formation){
  const place=Number(p.formationPlace),backs=Number(formation?.split('-')[0]);
  const slots=backs===3?{1:0,2:10,6:20,5:25,4:30,3:40,7:50,8:51,10:62,11:64,9:71}:backs===4?{1:0,2:10,5:20,6:30,3:40,4:50,8:51,7:62,10:63,11:64,9:71}:null;
  const fallback=p.athlete.position?.abbreviation;
- return {position:position==='SUB'?fallback:position||fallback,...(slots&&slots[place]!==undefined?{lineupOrder:slots[place]}:{})};
+ const defense=backs===4?{1:'G',2:'RB',5:'CD-R',6:'CD-L',3:'LB'}:backs===3?{1:'G',2:'RWB',6:'CD-R',5:'CD',4:'CD-L',3:'LWB'}:{};
+ const midfield=formation==='4-2-3-1'?{4:'DM-R',8:'DM-L',7:'AM-R',10:'AM',11:'AM-L',9:'F'}:{};
+ const tactical=defense[place]||midfield[place];
+ return {position:tactical||(position==='SUB'?fallback:position||fallback),...(slots&&slots[place]!==undefined?{lineupOrder:slots[place]}:{})};
 }
 export function rosters(d){return Object.fromEntries((d.rosters||[]).map(r=>{const players=(r.roster||[]).filter(p=>p.starter===true).map(p=>({id:String(p.athlete.id),name:p.athlete.displayName,...rosterPosition(p,r.formation)}));return [String(r.team.id),{official:players.length===11,players}]}))}
