@@ -20,3 +20,5 @@
 .sim-score-actions{position:absolute;top:0;display:flex;gap:3px}.sim-score-actions .add-goal{position:static;width:22px;height:24px}.home-actions{right:calc(100% + 5px)}.away-actions{left:calc(100% + 5px)}.sim-score-actions .add-goal:disabled{cursor:not-allowed;opacity:.3}
 
 .position-label{display:inline-block;min-width:38px;font-size:11px;color:var(--muted)}
+
+.wake-status{display:block;text-align:right;font-size:10px;color:var(--muted);margin:3px 0}

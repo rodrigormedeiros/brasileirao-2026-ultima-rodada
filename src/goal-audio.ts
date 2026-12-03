@@ -1,7 +1,8 @@
-// Created/resumed only by an explicit tap, as mobile browsers require.
+// First enable uses a tap. Later resumes are attempted without losing the preference.
 let context:AudioContext|undefined;
 function getContext(){const Constructor=window.AudioContext||(window as typeof window & {webkitAudioContext?:typeof AudioContext}).webkitAudioContext;if(!Constructor)throw Error('Áudio não disponível neste navegador');if(!context||context.state==='closed')context=new Constructor();return context}
-export async function enableGoalAudio(){const audio=getContext();await audio.resume();if(audio.state!=='running')throw Error('Toque novamente para liberar o áudio');playGoalAudio()}
+export async function resumeGoalAudio():Promise<boolean>{try{const audio=getContext();if(audio.state==='running')return true;await Promise.race([audio.resume(),new Promise(resolve=>setTimeout(resolve,1200))]);return (audio.state as string)==='running'}catch{return false}}
+export async function enableGoalAudio(){if(!await resumeGoalAudio())throw Error('Toque novamente para liberar o áudio');playGoalAudio()}
 export function playGoalAudio():boolean{
  if(!context||context.state!=='running')return false;
  const audio=context,start=audio.currentTime;
