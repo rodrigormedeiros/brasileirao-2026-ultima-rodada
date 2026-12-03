@@ -33,7 +33,7 @@ try{
  await page.locator('.milestone-item').filter({has:page.getByRole('checkbox',{name:/Marco editado/})}).getByRole('button',{name:'Excluir',exact:true}).click();assert.equal(await page.getByRole('checkbox',{name:/Marco editado/}).count(),0);
  await page.getByRole('button',{name:'Restaurar zoom'}).click();await page.getByRole('button',{name:'Limpar todos os marcos'}).click();assert.equal(await page.locator('.milestone-groups input:checked').count(),0);assert(await club('Palmeiras').isChecked());
  await page.screenshot({path:'research/evolution-verified.png',fullPage:true});
- await page.getByRole('button',{name:'☀ Claro',exact:true}).click();await page.screenshot({path:'research/evolution-light.png',fullPage:true});
+ await page.getByRole('button',{name:'☀ Claro',exact:true}).click();assert.equal(await page.locator('.chart-scroll svg>rect').first().getAttribute('fill'),'#ffffff');await page.screenshot({path:'research/evolution-light.png',fullPage:true});
  await page.getByRole('button',{name:'Resultados e classificação final'}).click();await page.locator('.match').first().getByRole('button',{name:'Simular',exact:true}).click();await page.getByRole('button',{name:'Restaurar todos os placares reais'}).click();assert.equal(await page.locator('.simulation-banner').count(),0);
  await page.clock.install();await page.clock.fastForward(125000);
  assert(!requests.some(url=>/\/api\/(scores|cards|lineups)|site\.api\.espn|api\.globoesporte|webws\.365/.test(url)),'Não deve haver consultas aos provedores');
