@@ -42,7 +42,7 @@ Os comandos equivalentes sem npm, com dependências instaladas, são `node serve
 
 ## Evolução do Campeonato — 03/12/2026
 
-A nova aba oferece seleção de clubes com escudos, Corinthians selecionado inicialmente, atalhos, destaque por hover, gráfico SVG interativo por rodada, zoom, pontos opcionais, linha de referência e faixa de rebaixamento. Sem nova dependência de gráficos. As preferências são restauradas do localStorage.
+A nova aba oferece seleção de clubes com escudos, Corinthians selecionado inicialmente, atalhos, destaque por hover, gráfico SVG interativo por rodada, zoom, eixo de posições fixo na rolagem horizontal, pontos e sombreamento sempre ativados, linha de referência e faixa de rebaixamento. Sem nova dependência de gráficos. As preferências são restauradas do localStorage.
 
 Marcos predefinidos: Tite/Cruzeiro 1–6; Tite/Botafogo 28–38; Dorival 1–10; Diniz 11–29 (validação parcial); Seedorf 32–38; Vojvoda/Santos 1–7; Cuca/Santos 8–38; Santos com reforços 27–38. Os três marcos do Santos (Vojvoda, Cuca e reforços) ficam em um único quadro chamado **Santos**, com seleção individual e atalho para ativar os três. William Batista e Léo Porto não têm marcos, conforme solicitado. Ativar um marco adiciona o clube sem remover os demais; desativá-lo mantém o clube. Desmarcar manualmente o clube mantém os marcos. Marcos personalizados podem ser criados, editados, removidos e exportados/importados.
 
