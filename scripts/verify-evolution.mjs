@@ -1,0 +1,41 @@
+import {chromium} from '@playwright/test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs/promises';
+const browser=await chromium.launch({headless:true,executablePath:'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe'});
+const context=await browser.newContext({viewport:{width:1920,height:1080},acceptDownloads:true});
+const page=await context.newPage(),errors=[],requests=[];
+page.on('pageerror',e=>errors.push(e.message));page.on('request',r=>requests.push(r.url()));
+try{
+ await page.goto(process.env.VERIFY_URL||'http://127.0.0.1:8787',{waitUntil:'domcontentloaded'});
+ assert.equal(await page.getByRole('button',{name:/Ativar som|Testar som|Retomar som|Atualizar agora/}).count(),0);
+ await page.getByRole('heading',{name:'Classificação final',exact:true}).waitFor();
+ assert.equal(await page.locator('.match').count(),10);
+ await page.getByRole('button',{name:'Evolução do Campeonato',exact:true}).click();
+ const club=name=>page.getByRole('checkbox',{name:'Exibir '+name,exact:true});
+ assert(await club('Corinthians').isChecked());assert.equal(await page.locator('.evolution-clubs input:checked').count(),1);
+ for(const box of await page.locator('.evolution-clubs input').all()){const before=await box.isChecked();await box.setChecked(!before);assert.equal(await box.isChecked(),!before);await box.setChecked(before)}
+ await page.getByRole('checkbox',{name:/Tite — Cruzeiro/}).check();assert(await club('Cruzeiro').isChecked());
+ await page.getByRole('checkbox',{name:/Tite — Cruzeiro/}).uncheck();assert(await club('Cruzeiro').isChecked());
+ await page.getByRole('button',{name:'Todas as passagens',exact:true}).click();assert(await club('Cruzeiro').isChecked());assert(await club('Botafogo').isChecked());
+ await club('Botafogo').uncheck();assert(await page.getByRole('checkbox',{name:/Tite — Botafogo/}).isChecked());
+ await page.getByRole('checkbox',{name:/Tite — Botafogo/}).uncheck();await page.getByRole('checkbox',{name:/Tite — Botafogo/}).check();assert(await club('Botafogo').isChecked());
+ await page.locator('.milestone-groups section').filter({has:page.getByRole('heading',{name:'Treinadores do Corinthians',exact:true})}).getByRole('button',{name:'Todos os treinadores'}).click();
+ for(const name of ['Dorival Júnior','Fernando Diniz','Clarence Seedorf'])assert(await page.getByRole('checkbox',{name:new RegExp(name)}).isChecked());
+ await page.locator('.milestone-groups section').filter({has:page.getByRole('heading',{name:'Treinadores do Santos',exact:true})}).getByRole('button',{name:'Todos os treinadores'}).click();assert(await club('Santos').isChecked());
+ await page.getByRole('checkbox',{name:/Santos com reforços/}).check();assert.equal(await page.locator('tbody tr').count(),9);
+ await page.getByRole('checkbox',{name:'Sombrear períodos'}).check();await page.getByRole('checkbox',{name:'Exibir pontos'}).uncheck();
+ await page.getByRole('button',{name:'Adicionar marco',exact:true}).click();const dialog=page.locator('dialog');await dialog.getByLabel('Nome',{exact:true}).fill('Marco de teste');await dialog.getByLabel('Clube associado').selectOption('2029');await dialog.getByLabel('Rodada inicial',{exact:true}).fill('12');await dialog.getByLabel('Rodada final',{exact:true}).fill('12');await dialog.getByRole('button',{name:'Salvar e ativar'}).click();assert(await club('Palmeiras').isChecked());
+ await page.getByLabel('Rodada inicial do gráfico').fill('10');await page.getByLabel('Rodada final do gráfico').fill('35');
+ const pngPromise=page.waitForEvent('download');await page.getByRole('button',{name:'Exportar PNG'}).click();const png=await pngPromise;await png.saveAs('research/test-evolution.png');const buffer=await fs.readFile('research/test-evolution.png');assert.equal(buffer.subarray(1,4).toString(),'PNG');assert(buffer.length>10000);
+ const csvPromise=page.waitForEvent('download');await page.getByRole('button',{name:'Indicadores CSV'}).click();const csv=await csvPromise;await csv.saveAs('research/test-indicators.csv');const csvBytes=await fs.readFile('research/test-indicators.csv');assert.equal(csvBytes.subarray(0,3).toString('hex'),'efbbbf');assert(csvBytes.toString().includes(';'));
+ await page.reload({waitUntil:'domcontentloaded'});await page.getByRole('button',{name:'Evolução do Campeonato',exact:true}).click();assert(await club('Palmeiras').isChecked());assert(await page.getByRole('checkbox',{name:'Sombrear períodos'}).isChecked());assert.equal(await page.getByLabel('Rodada inicial do gráfico').inputValue(),'10');assert(await page.getByRole('checkbox',{name:/Marco de teste/}).isChecked());
+ const custom=page.locator('.milestone-item').filter({has:page.getByRole('checkbox',{name:/Marco de teste/})});await custom.locator('summary').click();await custom.getByRole('button',{name:'Editar',exact:true}).click();await dialog.getByLabel('Nome',{exact:true}).fill('Marco editado');await dialog.getByRole('button',{name:'Salvar e ativar'}).click();assert(await page.getByRole('checkbox',{name:/Marco editado/}).isChecked());await custom.getByRole('button',{name:'Excluir',exact:true}).count().catch(()=>{});
+ await page.locator('.milestone-item').filter({has:page.getByRole('checkbox',{name:/Marco editado/})}).getByRole('button',{name:'Excluir',exact:true}).click();assert.equal(await page.getByRole('checkbox',{name:/Marco editado/}).count(),0);
+ await page.getByRole('button',{name:'Restaurar zoom'}).click();await page.getByRole('button',{name:'Limpar todos os marcos'}).click();assert.equal(await page.locator('.milestone-groups input:checked').count(),0);assert(await club('Palmeiras').isChecked());
+ await page.screenshot({path:'research/evolution-verified.png',fullPage:true});
+ await page.getByRole('button',{name:'☀ Claro',exact:true}).click();await page.screenshot({path:'research/evolution-light.png',fullPage:true});
+ await page.getByRole('button',{name:'Resultados e classificação final'}).click();await page.locator('.match').first().getByRole('button',{name:'Simular',exact:true}).click();await page.getByRole('button',{name:'Restaurar todos os placares reais'}).click();assert.equal(await page.locator('.simulation-banner').count(),0);
+ await page.clock.install();await page.clock.fastForward(125000);
+ assert(!requests.some(url=>/\/api\/(scores|cards|lineups)|site\.api\.espn|api\.globoesporte|webws\.365/.test(url)),'Não deve haver consultas aos provedores');
+ assert.deepEqual(errors,[]);console.log('Interface validada: seleção dos 20 clubes, marcos automáticos, Santos, CRUD, período único, CSV, PNG, zoom, temas, persistência e simulação; nenhum polling ou erro de página.');
+}finally{await context.close();await browser.close()}

@@ -1,12 +1,12 @@
 # Brasileirão 2026
 
-Aplicação local em React, TypeScript, Vite e Node.js, em português. Os dez confrontos e a classificação dos vinte clubes foram conferidos em 02/12/2026. Não usa IA, tokens, servidor contratado ou chave de API.
+Aplicação em React, TypeScript, Vite e Node.js, em português. Campeonato encerrado: resultados finais e evolução histórica das 38 rodadas. Sem IA durante o uso, consultas a provedores, avisos sonoros ou atualização automática.
 
 ## Abrir sem instalar nada
 
 **[Acessar o aplicativo online](https://rodrigormedeiros.github.io/brasileirao-2026-ultima-rodada/)**
 
-Hospedado gratuitamente no GitHub Pages. Basta abrir o link no navegador, inclusive no celular. Não é necessário instalar Node.js nem manter o computador do autor ligado. Cada visitante tem suas próprias simulações e preferências. O site consulta ESPN e 365Scores diretamente pelo navegador; a versão local consulta ESPN e ge.
+Hospedado gratuitamente no GitHub Pages. Basta abrir o link no navegador, inclusive no celular. Não é necessário instalar Node.js nem manter o computador do autor ligado. Cada visitante tem suas próprias simulações e preferências. Todas as análises usam arquivos JSON locais incluídos no aplicativo. Os escudos usam as imagens já adotadas pelo projeto.
 
 Para publicar alterações: `npm run build:pages`, manter `docs/.nojekyll`, adicionar a pasta `docs` ao commit e enviar à branch `main`. O GitHub Pages publica o diretório `/docs`.
 
@@ -18,7 +18,7 @@ O endereço `127.0.0.1` é do computador de quem executa o programa. A versão p
 
 ## Abrir no Windows
 
-Na **Central de Aplicativos → Projetos pessoais**, abra **Brasileirão 2026 — Última rodada**. A central inicia o backend sob demanda. O cadastro usa a porta **8786**, sem conflito com o Bolão da Copa.
+Na **Central de Aplicativos → Projetos pessoais**, abra **Brasileirão 2026 — Análise histórica**. O cadastro abre diretamente o GitHub Pages, sem iniciar o backend local. `node server/register-central.mjs` atualiza os registros e as cópias do menu, preservando backups.
 
 Também é possível dar dois cliques em **iniciar.bat** nesta pasta. Mantenha a janela aberta; Ctrl+C encerra o processo. No computador original, as dependências já foram instaladas. Em uma cópia nova, o iniciador instala as dependências com npm. O iniciador reconhece o Node do runtime do Codex ou um Node instalado normalmente.
 
@@ -39,6 +39,28 @@ npm start
 ```
 
 Os comandos equivalentes sem npm, com dependências instaladas, são `node server/index.mjs`, `node node_modules/typescript/bin/tsc --noEmit`, `node node_modules/vite/bin/vite.js build` e `node node_modules/tsx/dist/cli.mjs --test tests/*.test.ts`.
+
+## Evolução do Campeonato — 03/12/2026
+
+A nova aba oferece seleção de clubes com escudos, Corinthians selecionado inicialmente, atalhos, destaque por hover, gráfico SVG interativo por rodada, zoom, pontos opcionais, linha de referência e faixa de rebaixamento. Sem nova dependência de gráficos. As preferências são restauradas do localStorage.
+
+Marcos predefinidos: Tite/Cruzeiro 1–6; Tite/Botafogo 28–38; Dorival 1–10; Diniz 11–29 (validação parcial); Seedorf 32–38; Vojvoda/Santos 1–7; Cuca/Santos 8–38; Santos com reforços 27–38. William Batista e Léo Porto não têm marcos, conforme solicitado. Ativar um marco adiciona o clube sem remover os demais; desativá-lo mantém o clube. Desmarcar manualmente o clube mantém os marcos. Marcos personalizados podem ser criados, editados, removidos e exportados/importados.
+
+Tabela ordenável: jogos, vitórias, empates, derrotas, gols, saldo, pontos, média, aproveitamento, posição anterior/final, variação e melhor/pior posição. O Santos com reforços gera duas linhas (1–26 e 27–38). PNG preserva seleção, zoom, cores e marcos. CSV usa UTF-8 com BOM, ponto e vírgula e vírgula decimal.
+
+Base: 370 resultados CBF existentes e dez resultados encerrados ESPN, cruzados com ge em 03/12/2026 (sem divergências). Totais finais dos 20 clubes foram conferidos com o endpoint de classificação da ESPN. Classificação **retrospectiva por rodada oficial**, com todos os jogos de rodadas até R, inclusive adiados. Não equivale à classificação cronológica publicada em cada data. Desempates sem cartões históricos são sinalizados como provisórios; a rodada 38 usa a ordem publicada pela ESPN.
+
+Limitações: cartões históricos por rodada não estão completos; presença efetiva de cada treinador em todas as súmulas e exceções por suspensão ainda não foram auditadas. Os indicadores representam a gestão por rodada. Diniz e os detalhes dos reforços têm validação parcial. Em 11/09, Coutinho ainda fazia exames: a rodada 27 é referência analítica, não uma afirmação de que todos os reforços já jogavam. Não há comprovação de financiamento pessoal de Neymar. Vagas continentais seguem as regras existentes e os resultados de outras competições.
+
+A base histórica pode ser exportada e atualizada **manualmente por JSON** na interface. O importador exige fonte/link, 380 partidas válidas, dez jogos/vinte clubes por rodada, confrontos sem duplicidade e ordem final dos vinte clubes. Alterações ficam no navegador; exporte backups para transportá-las. Importação valida estrutura, não substitui a conferência jornalística/oficial dos resultados. As datas dos marcos personalizados são descritivas; os cálculos usam rodadas.
+
+Arquivos centrais: `src/evolution.tsx`, `src/evolution-model.ts`, `src/historical-source.ts`, `data/final-results.json`, `data/final-standings.json`, `tests/evolution.test.ts`, `scripts/verify-evolution.mjs`. Frontend anterior adaptado em `src/main.tsx`, arquivo local em `src/api.ts`, backend sem provedores em `server/index.mjs`, estilos em `src/style.css`, cadastro online em `server/register-central.mjs`.
+
+Validação: 81 testes automatizados (71 existentes + 10 históricos), TypeScript e build de produção. Interface verificada em Edge/Playwright: seleção individual dos 20 clubes, marcos e seleção automática, Santos antes/depois, marco de uma rodada, CRUD, persistência, zoom, PNG, CSV, temas, simulação anterior e ausência de consultas aos provedores por mais de dois minutos simulados. Execute `npm test`, `npm run build` e `node scripts/verify-evolution.mjs` (Edge instalado; URL padrão http://127.0.0.1:8787).
+
+## Histórico da implementação ao vivo (até 02/12/2026)
+
+As seções abaixo documentam o funcionamento anterior. Integrações e temporizadores foram desativados em 03/12/2026.
 
 ## Uso
 

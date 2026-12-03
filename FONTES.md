@@ -1,3 +1,16 @@
+# Arquivo final e evolução — 03/12/2026
+
+- Resultados 1–37: `data/official-fixtures.json`, extraídos da tabela detalhada CBF já citada abaixo.
+- Resultados 38: [ESPN](https://site.api.espn.com/apis/site/v2/sports/soccer/bra.1/scoreboard?dates=20261202&limit=100), dez partidas com status encerrado, consulta única durante a implementação.
+- Conferência dos dez resultados: [ge](https://api.globoesporte.globo.com/tabela/d1a37fa4-e948-43a6-ba53-ab24ab3a45b1/fase/fase-unica-campeonato-brasileiro-2026/rodada/38/jogos/), sem divergências com ESPN. Bahia 2 × 1 Atlético-MG e Corinthians 12º (47 pontos): notícias encontradas com 2 × 2 e 13º foram descartadas por divergirem dos dois placares estruturados e da tabela ESPN.
+- Ordem final e totais: [classificação ESPN](https://site.web.api.espn.com/apis/v2/sports/soccer/bra.1/standings?season=2026), arquivada em `data/final-standings.json`. Os 20 totais de pontos, jogos, vitórias e gols conferem com a soma dos 380 resultados.
+- Marcos: links de evidência registrados individualmente em `src/evolution-model.ts` e disponíveis na interface, incluindo contratação/estreia de Cuca, saída de Vojvoda e início efetivo de Seedorf na rodada 32. Rodadas 30 e 31 do Corinthians continuam na série, sem marcos dos interinos.
+- Santos: [ge de 11/09](https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/09/11/everton-cebolinha-treina-para-reforcar-santos-contra-cruzeiro-coutinho-chega-para-exames.ghtml) confirma Arthur, Lima e Rodinei já estreados e Cebolinha regularizado desde 10/09; Coutinho ainda faria exames. A referência analítica 27–38 foi mantida com a ressalva. Datas de registro/estreia de todos os reforços e eventual financiamento de Neymar não foram integralmente confirmados.
+
+O aplicativo não consulta essas APIs durante seu uso. Escudos continuam usando URLs de imagem existentes. Rodadas históricas são retrospectivas por número oficial; cartões por rodada e presenças individuais de treinadores não foram integralmente auditados. Posições dependentes desses desempates são provisórias, e as estatísticas são por gestão, não certificação de presença à beira do campo.
+
+# Fontes da versão ao vivo (histórico)
+
 # Fontes e validação — 02/12/2026
 
 ## ESPN — integração de placares e detalhes
