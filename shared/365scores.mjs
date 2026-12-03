@@ -20,3 +20,6 @@ export function normalize365(data,expected,teamIds){
   if(new Set(matches.map(m=>m.id)).size!==10)throw Error('365Scores: jogos duplicados');
   return matches;
 }
+
+// Rotate the URL with the polling window: the provider CDN otherwise caches games for an hour.
+export const live365URL=(now=Date.now())=>SCORES365_URL+'&_live='+Math.floor(now/30000);

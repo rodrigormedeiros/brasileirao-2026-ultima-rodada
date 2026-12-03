@@ -10,7 +10,7 @@ import {normalize,rosters} from '../shared/espn.mjs';
 // @ts-expect-error Shared JavaScript source merger.
 import {createScoresHub} from '../server/scores-hub.mjs';
 // @ts-expect-error Shared JavaScript 365Scores normalizer.
-import {normalize365,SCORES365_URL} from '../shared/365scores.mjs';
+import {normalize365,live365URL} from '../shared/365scores.mjs';
 
 export const pagesMode=import.meta.env.MODE==='pages';
 const espnRoot='https://site.api.espn.com/apis/site/v2/sports/soccer/bra.1';
@@ -18,13 +18,13 @@ const cache=new Map<string,{data:any;at:number}>(),pending=new Map<string,Promis
 async function onlineJSON(url:string,ttl=30000){
   const cached=cache.get(url);if(cached&&Date.now()-cached.at<ttl)return cached.data;
   if(pending.has(url))return pending.get(url);
-  const request=(async()=>{const r=await fetch(url,{cache:'no-store',signal:AbortSignal.timeout(15000)});if(!r.ok)throw Error(`HTTP ${r.status}`);const data=await r.json();cache.set(url,{data,at:Date.now()});return data})();
+  const request=(async()=>{const r=await fetch(url,{cache:'no-store',signal:AbortSignal.timeout(15000)});if(!r.ok)throw Error(`HTTP ${r.status}`);const data=await r.json();cache.set(url,{data,at:Date.now()});for(const [key,value] of cache)if(Date.now()-value.at>300000)cache.delete(key);return data})();
   pending.set(url,request);try{return await request}finally{pending.delete(url)}
 }
 const expected=normalize(seed);
 const browserProviders=[
   {id:'espn',name:'ESPN',updatedAt:null as string|null,async scores(){const url=espnRoot+'/scoreboard?dates=20261202&limit=100';const data=await onlineJSON(url);const result=normalize(data);this.updatedAt=new Date(cache.get(url)!.at).toISOString();return result}},
-  {id:'365',name:'365Scores',updatedAt:null as string|null,async scores(){const data=await onlineJSON(SCORES365_URL);const result=normalize365(data,expected,teamIds);this.updatedAt=new Date(cache.get(SCORES365_URL)!.at).toISOString();return result}}
+  {id:'365',name:'365Scores',updatedAt:null as string|null,async scores(){const url=live365URL(),data=await onlineJSON(url);const result=normalize365(data,expected,teamIds);this.updatedAt=new Date(cache.get(url)!.at).toISOString();return result}}
 ];
 let persisted;try{persisted=JSON.parse(localStorage.getItem('br26-online-latest')||'null')}catch{}
 const hub=pagesMode?createScoresHub({providers:browserProviders,expected,initial:persisted?.matches?.length===10?persisted:{matches:expected,updatedAt:null},persist:async(data:any)=>{localStorage.setItem('br26-online-latest',JSON.stringify(data))}}):null;

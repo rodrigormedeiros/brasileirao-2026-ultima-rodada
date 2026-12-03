@@ -2,7 +2,7 @@ import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 // @ts-expect-error Shared adapter is pure JavaScript.
-import {normalize365} from '../shared/365scores.mjs';
+import {normalize365,live365URL} from '../shared/365scores.mjs';
 // @ts-expect-error Shared ESPN adapter is pure JavaScript.
 import {normalize} from '../shared/espn.mjs';
 const expected=normalize(JSON.parse(fs.readFileSync('data/scoreboard-snapshot.json','utf8')));
@@ -25,3 +25,5 @@ test('365Scores final e jogo iniciado pontuam; negativo em jogo iniciado é reje
 });
 
 test('365Scores ao vivo real: statusGroup 3 é aceito e Santos 1 x 0 é aproveitado',()=>{const live=JSON.parse(fs.readFileSync('tests/fixtures/365-live.json','utf8'));const result=normalize365(live,expected,ids);const santos=result.find((m:any)=>m.home==='2674');assert.equal(santos.state,'in');assert.equal(santos.hg,1);assert.equal(santos.ag,0);assert.equal(result.length,10)});
+
+test('365Scores muda URL a cada janela de consulta para evitar cache antigo no CDN',()=>{assert.equal(live365URL(30000),live365URL(59999));assert.notEqual(live365URL(59999),live365URL(60000));assert.match(live365URL(60000),/&_live=2$/)});
