@@ -7,11 +7,11 @@ export function simulationScore(real:Pick<Match,'hg'|'ag'>,hg=real.hg??0,ag=real
 }
 export type Rules={groups:number;pre:number;sula:number;continental:string[];cupChampion:string;cupRunner:string;provisional:boolean;ineligible:string[]};
 export type Row=Team & {pos:number;delta:number;situation:string;provisional:boolean;cardAssumption?:boolean;cardsUncertain?:boolean;tieBreak?:string};
-export type Player={id:string;name:string;position?:string};
+export type Player={id:string;name:string;position?:string;lineupOrder?:number};
 // Presentation only: preserve the actual formation and never assign invented roles.
 export function orderedLineup(players:Player[]):Player[]{
- const order:Record<string,number>={G:0,GK:0,RB:10,RWB:10,'CD-R':20,RCB:20,CD:25,CB:25,'CD-L':30,LCB:30,LB:40,LWB:40,DM:50,'DM-R':50,'DM-L':51,CDM:50,'CM-R':52,CM:53,'CM-L':54,RM:60,LM:61,'AM-R':62,AM:63,'AM-L':64,CAM:63,RW:70,'CF-R':70,F:71,CF:71,ST:71,'CF-L':72,LW:72};
- return players.map((player,index)=>({player,index})).sort((a,b)=>(order[a.player.position||'']??100)-(order[b.player.position||'']??100)||a.index-b.index).map(x=>x.player);
+ const order:Record<string,number>={G:0,GK:0,RB:10,RWB:10,'CD-R':20,RCB:20,CD:25,CB:25,D:25,'CD-L':30,LCB:30,LB:40,LWB:40,DM:50,'DM-R':50,'DM-L':51,CDM:50,'CM-R':52,CM:53,'CM-L':54,M:55,RM:60,LM:61,'AM-R':62,AM:63,'AM-L':64,CAM:63,RW:70,'CF-R':70,F:71,CF:71,ST:71,'CF-L':72,LW:72};
+ return players.map((player,index)=>({player,index})).sort((a,b)=>(a.player.lineupOrder??order[a.player.position||'']??100)-(b.player.lineupOrder??order[b.player.position||'']??100)||a.index-b.index).map(x=>x.player);
 }
 export type Lineup={official:boolean;simulated?:boolean;players:Player[]};
 export type HistoryRound={round:number;players:Player[]};

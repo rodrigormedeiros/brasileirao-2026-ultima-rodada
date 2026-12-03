@@ -32,3 +32,6 @@ test('limite HTTP 429 nunca vira placar zero',async()=>{
   globalThis.fetch=(async()=>new Response('{}',{status:429})) as typeof fetch;
   try{await assert.rejects(()=>getJSON('https://example.invalid/rate',0),/429/)}finally{globalThis.fetch=original}
 });
+
+import{orderedLineup}from'../src/model.ts';
+test('Cruzeiro real: SUB nos titulares usa lugares do esquema para ordenar',()=>{const snapshot=JSON.parse(fs.readFileSync('tests/fixtures/cruzeiro-lineup.json','utf8'));const players=orderedLineup(rosters(snapshot)['2022'].players);assert.deepEqual(players.map(p=>p.name),['Cássio','Kauã Moraes Silva','Fabrício Bruno','Lucas Villalba','Matías Viña','Matheus Henrique','Zé Lucas','Felipe Morais','Matheus Pereira','Gerson','Kaio Jorge']);assert.equal(players.length,11)});

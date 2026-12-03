@@ -1,0 +1,254 @@
+{
+  "rosters": [
+    {
+      "team": {
+        "id": "2022"
+      },
+      "formation": "4-2-3-1",
+      "roster": [
+        {
+          "starter": true,
+          "position": {
+            "id": "27",
+            "name": "Substitute",
+            "displayName": "Substitute",
+            "abbreviation": "SUB"
+          },
+          "formationPlace": "1",
+          "athlete": {
+            "id": "108347",
+            "displayName": "Cássio",
+            "position": {
+              "$ref": "http://sports.core.api.espn.pvt/v2/sports/soccer/leagues/bra.1/positions/1?lang=en&region=us",
+              "id": "1",
+              "name": "Goalkeeper",
+              "displayName": "Goalkeeper",
+              "abbreviation": "G",
+              "leaf": false
+            }
+          }
+        },
+        {
+          "starter": true,
+          "position": {
+            "id": "27",
+            "name": "Substitute",
+            "displayName": "Substitute",
+            "abbreviation": "SUB"
+          },
+          "formationPlace": "9",
+          "athlete": {
+            "id": "280978",
+            "displayName": "Kaio Jorge",
+            "position": {
+              "$ref": "http://sports.core.api.espn.pvt/v2/sports/soccer/leagues/bra.1/positions/19?lang=en&region=us",
+              "id": "19",
+              "name": "Forward",
+              "displayName": "Forward",
+              "abbreviation": "F",
+              "leaf": false
+            }
+          }
+        },
+        {
+          "starter": true,
+          "position": {
+            "id": "27",
+            "name": "Substitute",
+            "displayName": "Substitute",
+            "abbreviation": "SUB"
+          },
+          "formationPlace": "5",
+          "athlete": {
+            "id": "236111",
+            "displayName": "Fabrício Bruno",
+            "position": {
+              "$ref": "http://sports.core.api.espn.pvt/v2/sports/soccer/leagues/bra.1/positions/2?lang=en&region=us",
+              "id": "2",
+              "name": "Defender",
+              "displayName": "Defender",
+              "abbreviation": "D",
+              "leaf": false
+            }
+          }
+        },
+        {
+          "starter": true,
+          "position": {
+            "id": "27",
+            "name": "Substitute",
+            "displayName": "Substitute",
+            "abbreviation": "SUB"
+          },
+          "formationPlace": "10",
+          "athlete": {
+            "id": "216098",
+            "displayName": "Matheus Pereira",
+            "position": {
+              "$ref": "http://sports.core.api.espn.pvt/v2/sports/soccer/leagues/bra.1/positions/10?lang=en&region=us",
+              "id": "10",
+              "name": "Midfielder",
+              "displayName": "Midfielder",
+              "abbreviation": "M",
+              "leaf": false
+            }
+          }
+        },
+        {
+          "starter": true,
+          "position": {
+            "id": "27",
+            "name": "Substitute",
+            "displayName": "Substitute",
+            "abbreviation": "SUB"
+          },
+          "formationPlace": "6",
+          "athlete": {
+            "id": "176810",
+            "displayName": "Lucas Villalba",
+            "position": {
+              "$ref": "http://sports.core.api.espn.pvt/v2/sports/soccer/leagues/bra.1/positions/2?lang=en&region=us",
+              "id": "2",
+              "name": "Defender",
+              "displayName": "Defender",
+              "abbreviation": "D",
+              "leaf": false
+            }
+          }
+        },
+        {
+          "starter": true,
+          "position": {
+            "id": "27",
+            "name": "Substitute",
+            "displayName": "Substitute",
+            "abbreviation": "SUB"
+          },
+          "formationPlace": "8",
+          "athlete": {
+            "id": "402423",
+            "displayName": "Zé Lucas",
+            "position": {
+              "$ref": "http://sports.core.api.espn.pvt/v2/sports/soccer/leagues/bra.1/positions/10?lang=en&region=us",
+              "id": "10",
+              "name": "Midfielder",
+              "displayName": "Midfielder",
+              "abbreviation": "M",
+              "leaf": false
+            }
+          }
+        },
+        {
+          "starter": true,
+          "position": {
+            "id": "27",
+            "name": "Substitute",
+            "displayName": "Substitute",
+            "abbreviation": "SUB"
+          },
+          "formationPlace": "3",
+          "athlete": {
+            "id": "254032",
+            "displayName": "Matías Viña",
+            "position": {
+              "$ref": "http://sports.core.api.espn.pvt/v2/sports/soccer/leagues/bra.1/positions/2?lang=en&region=us",
+              "id": "2",
+              "name": "Defender",
+              "displayName": "Defender",
+              "abbreviation": "D",
+              "leaf": false
+            }
+          }
+        },
+        {
+          "starter": true,
+          "position": {
+            "id": "27",
+            "name": "Substitute",
+            "displayName": "Substitute",
+            "abbreviation": "SUB"
+          },
+          "formationPlace": "7",
+          "athlete": {
+            "id": "404202",
+            "displayName": "Felipe Morais",
+            "position": {
+              "$ref": "http://sports.core.api.espn.pvt/v2/sports/soccer/leagues/bra.1/positions/10?lang=en&region=us",
+              "id": "10",
+              "name": "Midfielder",
+              "displayName": "Midfielder",
+              "abbreviation": "M",
+              "leaf": false
+            }
+          }
+        },
+        {
+          "starter": true,
+          "position": {
+            "id": "27",
+            "name": "Substitute",
+            "displayName": "Substitute",
+            "abbreviation": "SUB"
+          },
+          "formationPlace": "2",
+          "athlete": {
+            "id": "403572",
+            "displayName": "Kauã Moraes Silva",
+            "position": {
+              "$ref": "http://sports.core.api.espn.pvt/v2/sports/soccer/leagues/bra.1/positions/2?lang=en&region=us",
+              "id": "2",
+              "name": "Defender",
+              "displayName": "Defender",
+              "abbreviation": "D",
+              "leaf": false
+            }
+          }
+        },
+        {
+          "starter": true,
+          "position": {
+            "id": "27",
+            "name": "Substitute",
+            "displayName": "Substitute",
+            "abbreviation": "SUB"
+          },
+          "formationPlace": "4",
+          "athlete": {
+            "id": "268221",
+            "displayName": "Matheus Henrique",
+            "position": {
+              "$ref": "http://sports.core.api.espn.pvt/v2/sports/soccer/leagues/bra.1/positions/10?lang=en&region=us",
+              "id": "10",
+              "name": "Midfielder",
+              "displayName": "Midfielder",
+              "abbreviation": "M",
+              "leaf": false
+            }
+          }
+        },
+        {
+          "starter": true,
+          "position": {
+            "id": "27",
+            "name": "Substitute",
+            "displayName": "Substitute",
+            "abbreviation": "SUB"
+          },
+          "formationPlace": "11",
+          "athlete": {
+            "id": "210135",
+            "displayName": "Gerson",
+            "position": {
+              "$ref": "http://sports.core.api.espn.pvt/v2/sports/soccer/leagues/bra.1/positions/10?lang=en&region=us",
+              "id": "10",
+              "name": "Midfielder",
+              "displayName": "Midfielder",
+              "abbreviation": "M",
+              "leaf": false
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
