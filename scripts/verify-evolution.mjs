@@ -21,7 +21,7 @@ try{
  await page.getByRole('checkbox',{name:/Tite — Botafogo/}).uncheck();await page.getByRole('checkbox',{name:/Tite — Botafogo/}).check();assert(await club('Botafogo').isChecked());
  await page.locator('.milestone-groups section').filter({has:page.getByRole('heading',{name:'Treinadores do Corinthians',exact:true})}).getByRole('button',{name:'Todos os treinadores'}).click();
  for(const name of ['Dorival Júnior','Fernando Diniz','Clarence Seedorf'])assert(await page.getByRole('checkbox',{name:new RegExp(name)}).isChecked());
- await page.locator('.milestone-groups section').filter({has:page.getByRole('heading',{name:'Treinadores do Santos',exact:true})}).getByRole('button',{name:'Todos os treinadores'}).click();assert(await club('Santos').isChecked());
+ await page.locator('.milestone-groups section').filter({has:page.getByRole('heading',{name:'Santos',exact:true})}).getByRole('button',{name:'Todos os marcos do Santos'}).click();assert(await club('Santos').isChecked());
  await page.getByRole('checkbox',{name:/Santos com reforços/}).check();assert.equal(await page.locator('tbody tr').count(),9);
  await page.getByRole('checkbox',{name:'Sombrear períodos'}).check();await page.getByRole('checkbox',{name:'Exibir pontos'}).uncheck();
  await page.getByRole('button',{name:'Adicionar marco',exact:true}).click();const dialog=page.locator('dialog');await dialog.getByLabel('Nome',{exact:true}).fill('Marco de teste');await dialog.getByLabel('Clube associado').selectOption('2029');await dialog.getByLabel('Rodada inicial',{exact:true}).fill('12');await dialog.getByLabel('Rodada final',{exact:true}).fill('12');await dialog.getByRole('button',{name:'Salvar e ativar'}).click();assert(await club('Palmeiras').isChecked());
